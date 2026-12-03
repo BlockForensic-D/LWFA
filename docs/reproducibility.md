@@ -84,7 +84,7 @@ npm ci --ignore-scripts --prefix evaluation/storm0558/runtime/kit/disclosure
 node evaluation/storm0558/check.js
 CORE_CHAINCODE_LOGGING_LEVEL=error CORE_CHAINCODE_LOGGING_SHIM=error \
 node evaluation/storm0558/storm.js run-local --mode local \
-  --out "$PWD/out/storm-local" --run-id local-reproduction
+  --out "$PWD/out/storm-local" --run-id local001
 ```
 
 Expected: 74/74 expected-outcome matches. This local path is not a new Fabric

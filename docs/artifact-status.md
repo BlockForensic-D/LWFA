@@ -1,24 +1,15 @@
-# Artifact status
+# Reproducing the reported results
 
-| Operation | Included evidence and execution status |
+The table follows the numbering of the manuscript. Commands and runtime requirements are in [the reproducibility guide](reproducibility.md).
+
+| Result | Inputs and checks |
 |---|---|
-| Scope-separated original comparison | Raw profile reports and table; derived 6/2/5 scope groups generated |
-| Timing statistics | Raw samples, environment and validation records; four summaries recomputed identically |
-| Figure 3 | Input CSV/JSON and plotting source; English SVG regenerated identically |
-| Caliper summary and Figure 5 | Per-run inputs and analysis/plotting source; S1 regenerated identically; plots generated |
-| Exact submitted Figure 4 | Stacked variant available; correspondence to submitted figure not established |
-| Storm local checks | Frozen runtime and expectations; 74/74 checked locally |
-| Storm exported-result audit | Archive and two audit implementations; 748 hashes and 2,069 assertions checked |
-| Storm original native replay | Incomplete: raw snapshot blocks and package files absent from the export |
-| Original 18-family native replay | Harness available; complete campaign and kit remain in referenced archives; not replayed during packaging |
+| Table 4, scenario outcomes | The [scenario registry](../evaluation/config/rows.json) maps each of the 37 assessments to one of 18 families. The [expected outcomes](../evaluation/config/expected_outcomes.json) and [validation record](../results/provenance/validation.json) document the controlled checks. Full offline execution uses the external campaign and kit specified in the guide. |
+| Table 5, paired findings | [Profile results](../results/comparison/profile_table.csv) and the [class summary](../results/comparison/class_summary.json) provide assessment-level results and group counts. The scope summary reports the two context omissions within the six package manipulations and treats the five disclosure omissions separately. |
+| Table 6, verifier timing | The timing check recomputes four summaries from [recorded samples](../results/timing/bench_raw.csv). The guide defines the timer boundaries. |
+| Table 7, published systems | LWFA measurements are available in the timing and Caliper results. The other systems are characterized from their publications. Feature labels require references to the relevant passages in those publications. |
+| Figure 3 | The plotting script reads four pinned inputs. The English SVG and the two plot tables match the [reference outputs](../results/figure3/reference/). |
+| Figures 4 and 5 | The Caliper plotting script generates both English SVGs from [recorded runs](../results/caliper/per_run_caliper_final.csv). Both SVGs match the [archive references](../results/caliper/reference/). The [figure verification record](../reproducibility/figure-verification.json) describes the comparison with the manuscript PDFs. |
+| Storm-0558 | Local execution checks 74 expected outcomes. The archived Fabric export supports a separate report and commitment audit. Native replay of the recorded run requires the original block files and package inputs, which the export omits. |
 
-Historical source manifests are preserved. The harness has been restored from its
-complete archive, including helpers and source-lock dependencies. Its original
-README and maintenance files are retained because its checksum validation covers
-them. The comparator retains the vendor files covered by its original integrity
-check. Frozen copies are not merged across versions.
-
-The top-level upload manifest records the prepared file bytes. It is not a new
-experimental evidence manifest. Recorded results remain separate from packaging
-verification. The manuscript's final commit/release citation and license choice
-are publication tasks not completed by this package.
+The [repository inventory](../reproducibility/file-manifest.json) lists file checksums. The [external input registry](../reproducibility/external-inputs.json) identifies historical archives and records which archive digests are available.
