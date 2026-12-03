@@ -1,0 +1,146 @@
+{
+ "format": "LWFA_RAW_OUTPUT_2",
+ "runID": "lwfa-v2.2-20261005T185348Z-840a665b",
+ "rowID": "SR-00/normal",
+ "checker": "T0",
+ "checkerVersion": "harness-SHA256SUMS:c605e9c61bb811431bb53ba350f97c36785ca538ffbc64436919a5de635edac0",
+ "serialization": "CANON_VALUE_1: object keys sorted; Map -> {$map}, Buffer -> {$bytes:{sha256,length}}, BigInt -> {$bigint}; field values otherwise unchanged",
+ "execution": "COMPLETED",
+ "error": null,
+ "output": {
+  "format": "T0_HASH_ONLY_CUSTODY_1",
+  "manifestAnchored": true,
+  "materialResults": [
+   {
+    "blobRef": {
+     "ownerVersionRef": {
+      "caseID": "SR-pc20261002T014736-SR-00",
+      "commitment": "8d86d901e95d64484759ab085750d9f5c709e0177e75470daadc40774e791bf0",
+      "objectID": "artifact-bashrc",
+      "version": 1
+     },
+     "sha256": "d7e9b8beb94ff9f73771ac565847ba029bc97f5dcf97ad0520b632cd33207943",
+     "slotID": "source"
+    },
+    "relativePath": "files/blob-0.bin",
+    "status": "HASH_MATCH"
+   },
+   {
+    "blobRef": {
+     "ownerVersionRef": {
+      "caseID": "SR-pc20261002T014736-SR-00",
+      "commitment": "1567d1f5d39343bf967c74b374037b9dd1cdcb2d64e9d44b20cf8c76550b5ff6",
+      "objectID": "artifact-cron",
+      "version": 1
+     },
+     "sha256": "159ea317ea7585c4c308478a4cb1653f9597e995770ca963562d2a0784169e73",
+     "slotID": "source"
+    },
+    "relativePath": "files/blob-1.bin",
+    "status": "HASH_MATCH"
+   },
+   {
+    "blobRef": {
+     "ownerVersionRef": {
+      "caseID": "SR-pc20261002T014736-SR-00",
+      "commitment": "f20d2b9786891ec4ba0bb111b32ac1c11c7d61364c2c28ecd26c3d01f2befce8",
+      "objectID": "artifact-systemd",
+      "version": 1
+     },
+     "sha256": "d6e81e92755cac6fea74bfea12695079667fb72905cd15aa010dda0f9a0c0574",
+     "slotID": "source"
+    },
+    "relativePath": "files/blob-2.bin",
+    "status": "HASH_MATCH"
+   },
+   {
+    "blobRef": {
+     "ownerVersionRef": {
+      "caseID": "SR-pc20261002T014736-SR-00",
+      "commitment": "6d5d391a1a61b0224be589674a277f78520b29ce1dfde6fa048312ab450f9b84",
+      "objectID": "exam-bashrc",
+      "version": 1
+     },
+     "sha256": "7461f444de90ed75ec312a7403dc21ca685d06ea747ce77e05f2620bc29bf5b3",
+     "slotID": "parsed"
+    },
+    "relativePath": "files/blob-3.bin",
+    "status": "HASH_MATCH"
+   },
+   {
+    "blobRef": {
+     "ownerVersionRef": {
+      "caseID": "SR-pc20261002T014736-SR-00",
+      "commitment": "f5bbde9fa2e22670a950ffc498b45c1f65e6d12d17525b1de6fe7deb829c98bc",
+      "objectID": "exam-cron",
+      "version": 1
+     },
+     "sha256": "9c35b5bb90c23811ee551bd94c2ee642eb1f2f1c24704f5babe90564ccbf9319",
+     "slotID": "parsed"
+    },
+    "relativePath": "files/blob-4.bin",
+    "status": "HASH_MATCH"
+   },
+   {
+    "blobRef": {
+     "ownerVersionRef": {
+      "caseID": "SR-pc20261002T014736-SR-00",
+      "commitment": "3fb0db5b6ba4fc47ec026c07a51af4c1c7ac3a4d02799ef0ec247bd68138cd34",
+      "objectID": "exam-systemd",
+      "version": 1
+     },
+     "sha256": "e0f1b630759df6f438eb90213705cc110e7268476296465b74cbc11743f08d85",
+     "slotID": "parsed"
+    },
+    "relativePath": "files/blob-5.bin",
+    "status": "HASH_MATCH"
+   },
+   {
+    "blobRef": {
+     "ownerVersionRef": {
+      "caseID": "SR-pc20261002T014736-SR-00",
+      "commitment": "58cba7fc5323c65dd137de2200c18c5f06d07538ffd513a153a340151eae0d3a",
+      "objectID": "report-v1",
+      "version": 1
+     },
+     "sha256": "232ac9e51d2196f0a6e04cfac8c42556371e1ccf1de4676eb73c663d3bcdc8d1",
+     "slotID": "report"
+    },
+    "relativePath": "files/blob-6.bin",
+    "status": "HASH_MATCH"
+   }
+  ],
+  "toolResults": [
+   {
+    "processRef": {
+     "caseID": "SR-pc20261002T014736-SR-00",
+     "commitment": "f5bbde9fa2e22670a950ffc498b45c1f65e6d12d17525b1de6fe7deb829c98bc",
+     "objectID": "exam-cron",
+     "version": 1
+    },
+    "relativePath": "files/tool-0.js",
+    "status": "HASH_MATCH"
+   },
+   {
+    "processRef": {
+     "caseID": "SR-pc20261002T014736-SR-00",
+     "commitment": "6d5d391a1a61b0224be589674a277f78520b29ce1dfde6fa048312ab450f9b84",
+     "objectID": "exam-bashrc",
+     "version": 1
+    },
+    "relativePath": "files/tool-1.js",
+    "status": "HASH_MATCH"
+   },
+   {
+    "processRef": {
+     "caseID": "SR-pc20261002T014736-SR-00",
+     "commitment": "3fb0db5b6ba4fc47ec026c07a51af4c1c7ac3a4d02799ef0ec247bd68138cd34",
+     "objectID": "exam-systemd",
+     "version": 1
+    },
+    "relativePath": "files/tool-2.js",
+    "status": "HASH_MATCH"
+   }
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-02",
+  "type": "PACKAGING_AND_OFFLINE_VALIDATION",
+  "baseRepository": "https://github.com/BlockForensic-D/LWFA",
+  "baseCommit": "344ff9ed26269a461f615381ab7afc54cb165925",
+  "validationEnvironment": {
+    "node": "v24.22.3",
+    "python": "3.12.16",
+    "system": "Linux"
+  },
+  "checks": {
+    "stormSourceIntegrity": "MATCH",
+    "stormLocalExpectedOutcomes": "74/74",
+    "stormExportHashes": 748,
+    "stormOriginalManifestHashes": 744,
+    "stormAuditExpectedOutcomes": "74/74",
+    "stormCrosscheckAssertions": 2069,
+    "historicalRegistryAssessments": 37,
+    "harnessChecksums": "MATCH",
+    "comparatorVendorHashes": 86,
+    "timingSummariesRecomputedIdentically": 4,
+    "figure3EnglishSVG": "BYTE_IDENTICAL_TO_ARCHIVE_REFERENCE",
+    "caliperTableS1": "BYTE_IDENTICAL_TO_ARCHIVE_REFERENCE",
+    "caliperFigures": "GENERATED_WITHOUT_TEXT_OVERLAPS",
+    "standaloneVerifierModuleLoading": "PASS",
+    "comparatorModuleLoading": "PASS"
+  },
+  "notPerformed": [
+    "New Fabric transactions",
+    "Deployment or enrollment",
+    "Byzantine-failure injection",
+    "Full historical campaign replay",
+    "Native replay of the recorded Storm block files",
+    "Exact submitted Figure 4 comparison"
+  ],
+  "interpretation": "Local and exported-result checks do not replace the recorded Fabric experiment or independent scenario validation."
+}

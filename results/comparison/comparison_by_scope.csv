@@ -1,0 +1,4 @@
+scope,assessments,HB,T2,T3,rowIDs
+package_manipulation,6,4/6,6/6,6/6,SR-01/substituted-byte;SR-03/wrong-version;SR-04/omitted-limitation;SR-05/omitted-challenge;SR-09/stale-checkpoint;SR-10/missing-bytes
+package_context_omission_subset,2,0/2,2/2,2/2,SR-04/omitted-limitation;SR-05/omitted-challenge
+disclosure_omission,5,N/E,N/E,5/5,SR-05/omitted-observation;SR-13b/sr13b-omission;SR-16/sr16-omission-sr16-prior-request;SR-16/sr16-omission-sr16-prior-observation;SR-16/sr16-omission-sr16-prior-review-challenge

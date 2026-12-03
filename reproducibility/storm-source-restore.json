@@ -1,0 +1,16 @@
+{
+  "source": "LWFA_Storm0558_Runtime_v1.1.zip",
+  "patch": "LWFA_Storm0558_FixACL_Run_v1.1.1.sh",
+  "patchExecution": false,
+  "method": "Hash-checked extraction of replacement bytes; deployment script was not executed.",
+  "files": {
+    "lib/adapters.js": {
+      "beforeSHA256": "69a3fae71a3d92b0f37391aa0bac096f952c7fbee42dcbb5035855287d451dc6",
+      "afterSHA256": "74415eba21a290540f6fa131563c09375568ce385f7d42be0b9ecfe5a8a7b33a"
+    },
+    "RELEASE_SHA256.json": {
+      "beforeSHA256": "29720a78dc8c8e81fae156fe97623256a1cfb73442b3485881222e99d6627a0c",
+      "afterSHA256": "d4dce9b21e55f52b5cf2d3d6cf7aaf77862d9cef35a94e7cacc9ea757c22d79e"
+    }
+  }
+}
