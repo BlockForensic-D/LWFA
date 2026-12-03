@@ -1,0 +1,201 @@
+{
+  "status": "FROZEN_PRE_IMPLEMENTATION_AUTHOR_EXPECTATIONS",
+  "version": "1.1",
+  "sets": {
+    "A": {
+      "request": "QA",
+      "basis": "CHI_A",
+      "cutoff": "K_A",
+      "materials": [
+        "I",
+        "A0",
+        "P0",
+        "F1"
+      ],
+      "issues": [
+        "L0"
+      ],
+      "issueEvents": [],
+      "disclosure": [
+        "CFG",
+        "I",
+        "A0",
+        "P0",
+        "F1",
+        "L0",
+        "QA",
+        "PKA"
+      ],
+      "flags": []
+    },
+    "B": {
+      "request": "QA",
+      "basis": "CHI_A",
+      "cutoff": "K_B",
+      "materials": [
+        "I",
+        "A0",
+        "P0",
+        "F1"
+      ],
+      "issues": [
+        "L0"
+      ],
+      "issueEvents": [],
+      "disclosure": [
+        "CFG",
+        "I",
+        "A0",
+        "P0",
+        "F1",
+        "L0",
+        "QA",
+        "PKA",
+        "C1"
+      ],
+      "flags": [
+        "POST_REQUEST_BASIS_ISSUE_UNLINKED"
+      ]
+    },
+    "C": {
+      "request": "QB",
+      "basis": "CHI_A",
+      "cutoff": "K_C",
+      "materials": [
+        "I",
+        "A0",
+        "P0",
+        "F1"
+      ],
+      "issues": [
+        "L0"
+      ],
+      "issueEvents": [],
+      "disclosure": [
+        "CFG",
+        "I",
+        "A0",
+        "P0",
+        "F1",
+        "L0",
+        "QA",
+        "PKA",
+        "C1",
+        "R1",
+        "C2",
+        "QB",
+        "PKB",
+        "PKB-no-I",
+        "PKB-no-A0",
+        "PKB-no-P0",
+        "PKB-no-L0"
+      ],
+      "flags": [
+        "POST_BASIS_ISSUE_BEFORE_REQUEST",
+        "UNRESOLVED_CHALLENGE_EXCLUDED_BY_CHI",
+        "UNRESOLVED_PRIOR_REVIEW_CHALLENGE"
+      ]
+    },
+    "D": {
+      "request": "QC",
+      "basis": "CHI_D",
+      "cutoff": "K_D",
+      "materials": [
+        "I",
+        "A1",
+        "P1",
+        "A2",
+        "P2",
+        "F2"
+      ],
+      "issues": [],
+      "issueEvents": [],
+      "disclosure": [
+        "CFG",
+        "I",
+        "A1",
+        "P1",
+        "A2",
+        "P2",
+        "F2",
+        "F1",
+        "L0",
+        "C1",
+        "R1",
+        "QC",
+        "PKC",
+        "PKC-no-I",
+        "PKC-no-A1",
+        "PKC-no-P1",
+        "PKC-no-A2",
+        "PKC-no-P2",
+        "PKC-wrong-target"
+      ],
+      "flags": [
+        "UNRESOLVED_PREDECESSOR_CHALLENGE"
+      ]
+    },
+    "B10": {
+      "request": "QA",
+      "basis": "CHI_A",
+      "cutoff": "K_A",
+      "materials": [
+        "I",
+        "A0",
+        "P0",
+        "F1"
+      ],
+      "issues": [],
+      "issueEvents": [],
+      "disclosure": [
+        "CFG",
+        "I",
+        "A0",
+        "P0",
+        "F1",
+        "QA",
+        "PKA"
+      ],
+      "flags": []
+    },
+    "B11": {
+      "request": "QC",
+      "basis": "CHI_D",
+      "cutoff": "K_D",
+      "materials": [
+        "I",
+        "A1",
+        "P1",
+        "A2",
+        "P2",
+        "F2"
+      ],
+      "issues": [],
+      "issueEvents": [],
+      "disclosure": [
+        "CFG",
+        "I",
+        "A1",
+        "P1",
+        "A2",
+        "P2",
+        "F2",
+        "F1",
+        "L0",
+        "C1",
+        "R1",
+        "QC",
+        "PKC",
+        "PKC-no-I",
+        "PKC-no-A1",
+        "PKC-no-P1",
+        "PKC-no-A2",
+        "PKC-no-P2",
+        "PKC-wrong-target"
+      ],
+      "flags": [
+        "UNRESOLVED_PREDECESSOR_CHALLENGE"
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "alias": "A1",
+  "origin": "AUTHOR_DERIVED_NOTE_FROM_PUBLISHER_TEXT",
+  "source_url": "https://www.microsoft.com/en-us/msrc/blog/2023/09/results-of-major-technical-investigations-for-storm-0558-key-acquisition/",
+  "publisher_update_date": "2024-03-12",
+  "locator": "March 12, 2024 update: unchanged findings item 1 and updated findings item 1",
+  "statement": "The March 2024 clarification retained an operational-error and compromised-account hypothesis for the key’s exposure, while acknowledging that investigators had located no dump with the relevant key. This update did not establish the specific crash-dump mechanism described in the earlier account.",
+  "limitations": [
+    "A source correction is not a formal LWFA disposition.",
+    "The frozen bytes are this authored note; original publisher HTML was not downloaded."
+  ],
+  "corroboration": {
+    "source": "S02",
+    "pdfPage": 21,
+    "printedPage": "16"
+  },
+  "interpretationLimit": "The broader hypothesis and the specific crash-dump mechanism are distinct; neither is established here as the actual key-acquisition route."
+}

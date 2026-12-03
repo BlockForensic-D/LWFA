@@ -1,0 +1,80 @@
+{
+  "version": "1.1",
+  "orderedAliases": [
+    "CFG",
+    "I",
+    "A0",
+    "P0",
+    "F1",
+    "L0",
+    "QA",
+    "PKA",
+    "A1",
+    "P1",
+    "C1",
+    "A2",
+    "P2",
+    "A3",
+    "C2",
+    "R1",
+    "QB",
+    "PKB",
+    "PKB-no-I",
+    "PKB-no-A0",
+    "PKB-no-P0",
+    "PKB-no-L0",
+    "F2",
+    "QC",
+    "PKC",
+    "PKC-no-I",
+    "PKC-no-A1",
+    "PKC-no-P1",
+    "PKC-no-A2",
+    "PKC-no-P2",
+    "PKC-wrong-target"
+  ],
+  "checkpoints": {
+    "CHI_A": {
+      "after": "L0",
+      "before": "QA"
+    },
+    "K_A": {
+      "after": "PKA",
+      "before": "A1"
+    },
+    "K_B": {
+      "after": "C1",
+      "before": "A2"
+    },
+    "K_C": {
+      "after": "PKB-no-L0",
+      "before": "F2"
+    },
+    "CHI_D": {
+      "after": "F2",
+      "before": "QC"
+    },
+    "K_D": {
+      "after": "PKC-wrong-target",
+      "before": null
+    }
+  },
+  "rules": [
+    "Wait for valid transaction commit before resolving its reference.",
+    "Every request block is strictly greater than its basis block.",
+    "Package transaction position is strictly after its request and no later than the selected cutoff.",
+    "Cutoff block is strictly greater than basis block.",
+    "Acquire complete block sequence 0..kappa and match independently selected channel and checkpoint header.",
+    "Snapshot endpoint is the selected cutoff, not a silently truncated current snapshot.",
+    "Do not submit later-phase records until the preceding snapshot is captured.",
+    "All packages for a request are committed before its final scored cutoff."
+  ],
+  "missingBlockFault": {
+    "operation": "REMOVE_FILE",
+    "target": "block-{K_D.blockNumber}.pb",
+    "stage": "before snapshot construction",
+    "normalizerError": "BLOCK_FILE_MISSING",
+    "verifiersCalled": false,
+    "stopBeforeScoringReport": true
+  }
+}

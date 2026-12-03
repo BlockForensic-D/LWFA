@@ -1,0 +1,30 @@
+{
+  "A0": {
+    "path": "inputs/A0-prior-account.json",
+    "sha256": "dff04518ee8ab6b77063aceb6bcfd02ecda68ac31c33f4afefe4391f8f8388aa",
+    "byteLength": 912,
+    "slotID": "document",
+    "mediaType": "application/json"
+  },
+  "A1": {
+    "path": "inputs/A1-public-update.json",
+    "sha256": "7d989537dac1d3ddbbc7301eb33f6634bf75bd96d5783e7b3f8fdb1d5c8138bd",
+    "byteLength": 1104,
+    "slotID": "document",
+    "mediaType": "application/json"
+  },
+  "A2": {
+    "path": "sources/S02-csrb-mirror.pdf",
+    "sha256": "c4d3f2160e64016215564dc501f6eeb087e15a3bc199c365cc20eeeac24805db",
+    "byteLength": 2493580,
+    "slotID": "document",
+    "mediaType": "application/pdf"
+  },
+  "A3": {
+    "path": "sources/S03-usfa-release.html",
+    "sha256": "1e947967bea77a8cbfdf1ae2eb41bc00f59a2ec660f085a9e88cc6c1c0d9f199",
+    "byteLength": 88099,
+    "slotID": "document",
+    "mediaType": "text/html"
+  }
+}

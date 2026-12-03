@@ -1,9 +1,9 @@
 'use strict';
-// Shared profile entrypoints for capability evaluation, diagnostics, and benchmarking.
-// All three paths use the same profile invocation logic.
+// One place that knows how each profile is called. The capability run, the diagnostics and the
+// benchmark all use these entrypoints, so a status is never interpreted differently on two paths.
 //   T0  hash-only custody (harness function below, unchanged semantics from tier_replay.js)
 //   T1  REF-LIFECYCLE         KIT/adapter/reference/verifier.js assessPackage
-//   HB  HASH_COC_REFERENCE_1  HC/lib/baseline.js assessHashCoC (HashCoC baseline)
+//   HB  HASH_COC_REFERENCE_1  HC/lib/baseline.js assessHashCoC (researcher's baseline, unmodified)
 //   T2  PCC core              KIT/adapter/vendor/lwfa-v0.5.1/client/package.js assessPackage
 //   T3  full PCC              KIT/disclosure/lib/assurance.js assessResearchPackage
 const fs = require('node:fs'), path = require('node:path');

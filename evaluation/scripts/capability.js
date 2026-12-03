@@ -1,8 +1,9 @@
 'use strict';
-// Offline capability evaluation of 37 fixed assessment rows across five verification profiles.
-// Outputs include raw assessments, LWFA_COMPARISON_2 records, profile tables, class summaries,
-// diagnostic cumulative unions, requirement checks, T3 reproduction receipts, and legacy exports.
-// The complete experimental harness checks exact expected outcomes separately through gate.py.
+// Capability run (FIX-03, FIX-04): replay the 37 locked rows offline, call the five independent
+// profiles through one adapter, keep every raw output, normalise to LWFA_COMPARISON_2, and write
+// the profile table, class summary, cumulative_union (diagnostic only), author-requirement check,
+// T3 canonical reproduction receipt and legacy compatibility exports.
+// Exact expected outcomes are checked afterwards by gate.py (independent implementation).
 // Usage: node capability.js --kit KIT --hc HC --camp CAMPAIGN --out RUN_DIR --run-id RUN_ID
 const fs = require('node:fs'), path = require('node:path');
 const C = require('./lib/common'), kit = require('./lib/kit'), Prof = require('./lib/profiles');
@@ -26,7 +27,7 @@ const CAP = path.join(OUT, 'capability');
 fs.mkdirSync(CAP); // fails if a previous capability directory exists
 const K = kit.load(KIT, HC), net = kit.network(CAMP);
 
-// 1. Snapshot replay and registry-reference validation before profile evaluation.
+// 1. Replay every distinct snapshot and validate every registry reference before any checker runs.
 const snaps = new Map(), refProblems = [];
 for (const row of reg.rows) {
   const key = row.snapshotPath + '|' + row.requestRef.caseID;
@@ -42,7 +43,7 @@ for (const row of reg.rows) {
 }
 if (refProblems.length) { console.error('STOP: registry references do not match the campaign\n' + refProblems.join('\n')); process.exit(1); }
 
-// 2. Five-profile evaluation, raw-output retention, and normalization for each row.
+// 2. Evaluate the five profiles on every row; keep raw output; normalise.
 const records = [], rawT3 = new Map(), rawAll = new Map(), perRow = [], diffs = [];
 const snapOf = row => snaps.get(row.snapshotPath + '|' + row.requestRef.caseID);
 for (const row of reg.rows) {
@@ -69,7 +70,7 @@ for (const row of reg.rows) {
   perRow.push({rowID: row.rowID, t3CanonicalSHA256: got === null ? null : C.sha(Buffer.from(got)), archivedCanonicalSHA256: C.sha(Buffer.from(want)), identical});
 }
 
-// 3. Evaluation of kit v0.8.1 requirement assertions against raw T3 output.
+// 3. Author requirements (kit v0.8.1 suite assertions) on raw T3 output.
 const reqResults = evaluate(reqDoc, rawT3);
 
 // 4. Outputs.
@@ -180,7 +181,7 @@ const cmpCsv = (name, ours) => {
 };
 WJ('compat/compat_check.json', {format: 'LWFA_COMPAT_CHECK_1', runID, checks: [cmpCsv('rq2_tier_ablation_offline_replay.csv', e1), cmpCsv('hashcoc_vs_tiers.csv', hb)]});
 
-// 6. HB and T3 comparison against the frozen 24-pair HashCoC v010 results.
+// 6. HB and T3 against the researcher's frozen 24-pair comparison (HashCoC v010 results, read only).
 const frozenPath = path.join(HC, 'results/offline-20261005/comparison.csv');
 const frozen = C.parseCsv(fs.readFileSync(frozenPath, 'utf8'));
 const status = rs => rs?.length ? rs.map(x => x.status).join('|') : 'NOT_ASSESSED';

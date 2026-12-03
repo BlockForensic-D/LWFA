@@ -48,8 +48,8 @@ function loadShim() {
   if (shim !== undefined) return shim;
   // Same library/version as the chaincode (fabric-shim 2.5.8), so clientID strings
   // are derived exactly as ctx.clientIdentity.getID() derived them at endorsement.
-  // fabric-shim installs winston process handlers that can suppress verifier errors.
-  // Handlers introduced by the import are removed to preserve error propagation.
+  // fabric-shim's logger installs winston handlers with exitOnError:false, which would
+  // swallow verifier errors and exit 0. Remove any process handlers added by the import.
   const events = ['uncaughtException', 'unhandledRejection', 'uncaughtExceptionMonitor'];
   const before = Object.fromEntries(events.map(e => [e, new Set(process.listeners(e))]));
   try { shim = createRequire(path.join(__dirname, '..', 'package.json'))('fabric-shim'); }

@@ -1,13 +1,13 @@
 'use strict';
 // Raw profile output -> LWFA_COMPARISON_2 record. Raw output is never modified; this file only
 // translates it into a shared vocabulary and keeps rawStatus, reason, subject and scope next to it.
-// Normalization rules:
+// Rules that matter (guide §6.2-6.4):
 //  - an empty materialResults/toolResults list is never PASS; it is NOT_ASSESSED with the reason;
 //  - NOT_OBTAINED and HASH_MISMATCH stay distinct codes;
 //  - a dimension outside a profile is NOT_EVALUATED, an unreported one NOT_REPORTED;
 //  - hard findings and advisories are separate lists; unknown T3 flags stop normalisation;
 //  - a T3 creator/authority result of NOT_EVALUATED (prerequisite missing) is NOT_ASSESSED with the
-//    raw reason, never a hard finding and never PASS;
+//    raw reason, never a hard finding and never PASS (v2.1, audit A04);
 //  - a presented disclosure that HB never reached (input rejected first) is NOT_ASSESSED, not NOT_PRESENTED (v2.1).
 const path = require('node:path');
 const SCHEMA = require(path.join(__dirname, '..', '..', 'config', 'schema_comparison_2.json'));

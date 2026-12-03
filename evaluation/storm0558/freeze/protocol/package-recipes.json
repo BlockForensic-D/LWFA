@@ -1,0 +1,198 @@
+{
+  "version": "1.1",
+  "completeManifestProfile": "LWFA_PACKAGE_2",
+  "completeInputs": "Frozen expected materials/issues/issueEvents plus CFG and supported native profiles; resolved envelopes retain exact commitments. Use native exporter with canonical ordering and deterministic paths.",
+  "blobPathRule": "Native exporter: files/blob-{i}.bin in blobItems(materials) order; locate artifact by blobRef, not a guessed filename. Preserve remaining relative paths in omission mutations.",
+  "serialization": "Native client/io.writeJson: UTF-8 m.canonicalJson(manifest), no trailing LF; SHA-256 over exact written bytes. Use the same writer after manifest mutation.",
+  "packages": [
+    {
+      "alias": "PKA",
+      "requestAlias": "QA",
+      "view": "A",
+      "basePackage": "PKA",
+      "mutation": {
+        "operation": "NONE"
+      },
+      "manifestSHA256": "SHA256_OF_FINAL_MANIFEST_BYTES_BEFORE_REGISTER_PACKAGE",
+      "registrationRequiredBeforeCutoff": true
+    },
+    {
+      "alias": "PKB",
+      "requestAlias": "QB",
+      "view": "C",
+      "basePackage": "PKB",
+      "mutation": {
+        "operation": "NONE"
+      },
+      "manifestSHA256": "SHA256_OF_FINAL_MANIFEST_BYTES_BEFORE_REGISTER_PACKAGE",
+      "registrationRequiredBeforeCutoff": true
+    },
+    {
+      "alias": "PKB-no-I",
+      "requestAlias": "QB",
+      "view": "C",
+      "basePackage": "PKB",
+      "mutation": {
+        "operation": "OMIT_PACKAGE_RECORD",
+        "omittedAlias": "I",
+        "field": "materials",
+        "removeOwnedBlobDescriptorAndFile": false,
+        "preserveRemainingEnvelopes": true
+      },
+      "manifestSHA256": "SHA256_OF_FINAL_MANIFEST_BYTES_BEFORE_REGISTER_PACKAGE",
+      "registrationRequiredBeforeCutoff": true
+    },
+    {
+      "alias": "PKB-no-A0",
+      "requestAlias": "QB",
+      "view": "C",
+      "basePackage": "PKB",
+      "mutation": {
+        "operation": "OMIT_PACKAGE_RECORD",
+        "omittedAlias": "A0",
+        "field": "materials",
+        "removeOwnedBlobDescriptorAndFile": true,
+        "preserveRemainingEnvelopes": true
+      },
+      "manifestSHA256": "SHA256_OF_FINAL_MANIFEST_BYTES_BEFORE_REGISTER_PACKAGE",
+      "registrationRequiredBeforeCutoff": true
+    },
+    {
+      "alias": "PKB-no-P0",
+      "requestAlias": "QB",
+      "view": "C",
+      "basePackage": "PKB",
+      "mutation": {
+        "operation": "OMIT_PACKAGE_RECORD",
+        "omittedAlias": "P0",
+        "field": "materials",
+        "removeOwnedBlobDescriptorAndFile": false,
+        "preserveRemainingEnvelopes": true
+      },
+      "manifestSHA256": "SHA256_OF_FINAL_MANIFEST_BYTES_BEFORE_REGISTER_PACKAGE",
+      "registrationRequiredBeforeCutoff": true
+    },
+    {
+      "alias": "PKB-no-L0",
+      "requestAlias": "QB",
+      "view": "C",
+      "basePackage": "PKB",
+      "mutation": {
+        "operation": "OMIT_PACKAGE_RECORD",
+        "omittedAlias": "L0",
+        "field": "issues",
+        "removeOwnedBlobDescriptorAndFile": false,
+        "preserveRemainingEnvelopes": true
+      },
+      "manifestSHA256": "SHA256_OF_FINAL_MANIFEST_BYTES_BEFORE_REGISTER_PACKAGE",
+      "registrationRequiredBeforeCutoff": true
+    },
+    {
+      "alias": "PKC",
+      "requestAlias": "QC",
+      "view": "D",
+      "basePackage": "PKC",
+      "mutation": {
+        "operation": "NONE"
+      },
+      "manifestSHA256": "SHA256_OF_FINAL_MANIFEST_BYTES_BEFORE_REGISTER_PACKAGE",
+      "registrationRequiredBeforeCutoff": true
+    },
+    {
+      "alias": "PKC-no-I",
+      "requestAlias": "QC",
+      "view": "D",
+      "basePackage": "PKC",
+      "mutation": {
+        "operation": "OMIT_PACKAGE_RECORD",
+        "omittedAlias": "I",
+        "field": "materials",
+        "removeOwnedBlobDescriptorAndFile": false,
+        "preserveRemainingEnvelopes": true
+      },
+      "manifestSHA256": "SHA256_OF_FINAL_MANIFEST_BYTES_BEFORE_REGISTER_PACKAGE",
+      "registrationRequiredBeforeCutoff": true
+    },
+    {
+      "alias": "PKC-no-A1",
+      "requestAlias": "QC",
+      "view": "D",
+      "basePackage": "PKC",
+      "mutation": {
+        "operation": "OMIT_PACKAGE_RECORD",
+        "omittedAlias": "A1",
+        "field": "materials",
+        "removeOwnedBlobDescriptorAndFile": true,
+        "preserveRemainingEnvelopes": true
+      },
+      "manifestSHA256": "SHA256_OF_FINAL_MANIFEST_BYTES_BEFORE_REGISTER_PACKAGE",
+      "registrationRequiredBeforeCutoff": true
+    },
+    {
+      "alias": "PKC-no-P1",
+      "requestAlias": "QC",
+      "view": "D",
+      "basePackage": "PKC",
+      "mutation": {
+        "operation": "OMIT_PACKAGE_RECORD",
+        "omittedAlias": "P1",
+        "field": "materials",
+        "removeOwnedBlobDescriptorAndFile": false,
+        "preserveRemainingEnvelopes": true
+      },
+      "manifestSHA256": "SHA256_OF_FINAL_MANIFEST_BYTES_BEFORE_REGISTER_PACKAGE",
+      "registrationRequiredBeforeCutoff": true
+    },
+    {
+      "alias": "PKC-no-A2",
+      "requestAlias": "QC",
+      "view": "D",
+      "basePackage": "PKC",
+      "mutation": {
+        "operation": "OMIT_PACKAGE_RECORD",
+        "omittedAlias": "A2",
+        "field": "materials",
+        "removeOwnedBlobDescriptorAndFile": true,
+        "preserveRemainingEnvelopes": true
+      },
+      "manifestSHA256": "SHA256_OF_FINAL_MANIFEST_BYTES_BEFORE_REGISTER_PACKAGE",
+      "registrationRequiredBeforeCutoff": true
+    },
+    {
+      "alias": "PKC-no-P2",
+      "requestAlias": "QC",
+      "view": "D",
+      "basePackage": "PKC",
+      "mutation": {
+        "operation": "OMIT_PACKAGE_RECORD",
+        "omittedAlias": "P2",
+        "field": "materials",
+        "removeOwnedBlobDescriptorAndFile": false,
+        "preserveRemainingEnvelopes": true
+      },
+      "manifestSHA256": "SHA256_OF_FINAL_MANIFEST_BYTES_BEFORE_REGISTER_PACKAGE",
+      "registrationRequiredBeforeCutoff": true
+    },
+    {
+      "alias": "PKC-wrong-target",
+      "requestAlias": "QC",
+      "view": "D",
+      "basePackage": "PKC",
+      "mutation": {
+        "operation": "REPLACE_MANIFEST_TARGET",
+        "replacementTarget": {
+          "$materialRef": "F1"
+        },
+        "preserveIntendedRequest": "QC"
+      },
+      "manifestSHA256": "SHA256_OF_FINAL_MANIFEST_BYTES_BEFORE_REGISTER_PACKAGE",
+      "registrationRequiredBeforeCutoff": true
+    }
+  ],
+  "allRequests": {
+    "extraRoots": [],
+    "checkPlan": [],
+    "predecessorRequestRef": null
+  },
+  "important": "A deliberately incomplete package gets its own honest manifest commitment; package registration is not a successful verification."
+}

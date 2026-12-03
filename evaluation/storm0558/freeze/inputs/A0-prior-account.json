@@ -1,0 +1,14 @@
+{
+  "alias": "A0",
+  "origin": "AUTHOR_DERIVED_RECONSTRUCTION",
+  "historical_original_available": false,
+  "modeled_publication_date": "2023-09-06",
+  "source_url": "https://www.microsoft.com/en-us/msrc/blog/2023/09/results-of-major-technical-investigations-for-storm-0558-key-acquisition/",
+  "corroboration": "S02, printed p.15 / PDF p.20, section 1.4, paragraph beginning On September 6",
+  "locator": "Key acquisition, last paragraph",
+  "statement": "The earlier public account described a crash-dump and compromised-engineering-account route as the most probable key-acquisition mechanism, while acknowledging the absence of logs showing the specific exfiltration.",
+  "limitations": [
+    "This is an authored representation of the earlier account, not September 2023 HTML, a crash dump, or a victim log.",
+    "The mechanism remains a hypothesis; absence of logs does not prove that it occurred."
+  ]
+}

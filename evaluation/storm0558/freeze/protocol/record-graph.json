@@ -1,0 +1,1063 @@
+{
+  "version": "1.1",
+  "status": "FROZEN_INPUT_TEMPLATES_NOT_LEDGER_RECORDS",
+  "caseIDRule": "storm0558-v11-{runID}-{branch}; runID is 1..16 ASCII letters/digits/hyphen, branch is main/b10/b11",
+  "actorsFile": "protocol/actor-map.json",
+  "records": [
+    {
+      "alias": "CFG",
+      "kind": "CASE_CONFIG",
+      "operation": "InitializeCase",
+      "creatorAlias": "ACT-AR",
+      "recordID": "CFG",
+      "inputField": "config",
+      "body": {
+        "title": "Storm-0558 documentary conformance case; authored research reconstruction",
+        "members": [
+          {
+            "actor": {
+              "$actor": "ACT-AR"
+            },
+            "roles": [
+              "AssuranceReviewer"
+            ]
+          },
+          {
+            "actor": {
+              "$actor": "ACT-AO"
+            },
+            "roles": [
+              "AcquisitionOperator"
+            ]
+          },
+          {
+            "actor": {
+              "$actor": "ACT-FI"
+            },
+            "roles": [
+              "ForensicInvestigator"
+            ]
+          },
+          {
+            "actor": {
+              "$actor": "ACT-IR"
+            },
+            "roles": [
+              "IndependentReviewer"
+            ]
+          }
+        ],
+        "leadInvestigator": {
+          "$actor": "ACT-FI"
+        },
+        "reviewers": [
+          {
+            "$actor": "ACT-IR"
+          }
+        ],
+        "profileRefs": [
+          {
+            "profileKind": "ADMISSION",
+            "profileID": "alpha0",
+            "version": 5,
+            "sha256": "79b6429892f09946c1d8ee10bb3b5e2d9e10f6edc3b26daece2f193f22a66d92"
+          },
+          {
+            "profileKind": "POLICY",
+            "profileID": "pi0-m2",
+            "version": 5,
+            "sha256": "7dc4fb3f803c947b14d984931696bff13c15c8b81001639ae372a6d78645d674"
+          },
+          {
+            "profileKind": "VERIFIER",
+            "profileID": "nu0-m2",
+            "version": 5,
+            "sha256": "8aed66e0f802ca0f6b1caff2028cb86f069f102898ebd5f83c5d1d2ff4df2558"
+          }
+        ]
+      }
+    },
+    {
+      "alias": "I",
+      "kind": "MATERIAL_VERSION",
+      "operation": "RegisterMaterial",
+      "creatorAlias": "ACT-AO",
+      "recordID": "I",
+      "inputField": "material",
+      "body": {
+        "objectID": "storm-i",
+        "materialType": "CONTEXT",
+        "predecessorRef": null,
+        "formationContext": {
+          "purpose": "Documentary conformance reconstruction of Storm-0558; no original incident telemetry.",
+          "declaredRecordedTime": {
+            "$recordedTime": "SELF"
+          }
+        },
+        "directDeps": [],
+        "data": {
+          "subtype": "INCIDENT",
+          "reportedSource": "Public Microsoft account and CSRB review; authored mapping documented in source-map.json.",
+          "incidentSummary": "Documentary evolution of the account of signing-key acquisition in the 2023 Microsoft Exchange Online intrusion.",
+          "affectedAssets": [
+            "Microsoft Exchange Online documentary case context"
+          ],
+          "initialScope": "Published accounts, qualifications and later documentary review; no victim email, crash dump, token or private telemetry.",
+          "claimedEventTime": {
+            "status": "UNKNOWN",
+            "reason": "No single exact event timestamp is assigned to this documentary case."
+          },
+          "declaredRecordedTime": {
+            "$recordedTime": "SELF"
+          },
+          "gaps": [
+            "Original victim telemetry is unavailable.",
+            "The key-acquisition mechanism is not established by this reconstruction."
+          ]
+        }
+      },
+      "expectedAllocatedVersion": 1
+    },
+    {
+      "alias": "A0",
+      "kind": "MATERIAL_VERSION",
+      "operation": "RegisterMaterial",
+      "creatorAlias": "ACT-AO",
+      "recordID": "A0",
+      "inputField": "material",
+      "body": {
+        "objectID": "storm-a0",
+        "materialType": "ARTIFACT",
+        "predecessorRef": null,
+        "formationContext": {
+          "purpose": "Documentary conformance reconstruction of Storm-0558; no original incident telemetry.",
+          "declaredRecordedTime": {
+            "$recordedTime": "SELF"
+          }
+        },
+        "directDeps": [
+          {
+            "$materialRef": "I"
+          }
+        ],
+        "data": {
+          "incidentRef": {
+            "$materialRef": "I"
+          },
+          "acquisitionMethod": "Frozen authored source note",
+          "sourceDescription": "Authored reconstruction of the September 2023 account.",
+          "collectionBoundary": "Only the file identified in protocol/blob-inventory.json; no underlying incident evidence.",
+          "claimedPerformer": {
+            "status": "VALUE",
+            "value": "Research fixture author; not Microsoft or CSRB"
+          },
+          "blobDescriptor": {
+            "slotID": "document",
+            "sha256": "dff04518ee8ab6b77063aceb6bcfd02ecda68ac31c33f4afefe4391f8f8388aa",
+            "byteLength": 912,
+            "mediaType": "application/json"
+          },
+          "limitations": [
+            "Not an archived original September 2023 webpage.",
+            "An earlier hypothesis is represented without endorsing it."
+          ]
+        }
+      },
+      "expectedAllocatedVersion": 1
+    },
+    {
+      "alias": "P0",
+      "kind": "MATERIAL_VERSION",
+      "operation": "RegisterMaterial",
+      "creatorAlias": "ACT-FI",
+      "recordID": "P0",
+      "inputField": "material",
+      "body": {
+        "objectID": "storm-p0",
+        "materialType": "PROCESS",
+        "predecessorRef": null,
+        "formationContext": {
+          "purpose": "Documentary conformance reconstruction of Storm-0558; no original incident telemetry.",
+          "declaredRecordedTime": {
+            "$recordedTime": "SELF"
+          }
+        },
+        "directDeps": [
+          {
+            "$materialRef": "A0"
+          }
+        ],
+        "data": {
+          "phase": "ANALYSIS",
+          "inputBindings": [
+            {
+              "inputType": "BLOB",
+              "inputID": "source-document",
+              "sourceRef": {
+                "$materialRef": "A0"
+              },
+              "slotID": "document",
+              "sha256": "dff04518ee8ab6b77063aceb6bcfd02ecda68ac31c33f4afefe4391f8f8388aa"
+            }
+          ],
+          "methodSpec": {
+            "mode": "MANUAL",
+            "name": "Documentary claim and limitation mapping",
+            "rationale": "Separate publisher statements, uncertainty and authored workflow interpretation using the frozen source map."
+          },
+          "parameters": {
+            "status": "NOT_APPLICABLE",
+            "reason": "Manual documentary mapping has no executable parameters."
+          },
+          "environment": {
+            "status": "VALUE",
+            "value": {
+              "mode": "MANUAL_DOCUMENT_READING",
+              "sourceMap": "provenance/source-map.json",
+              "protocolVersion": "1.1"
+            }
+          },
+          "outputs": [],
+          "gaps": [
+            "No forensic tool re-execution or validation of original incident evidence."
+          ],
+          "resultSummary": "The earlier account proposed a crash-dump route while acknowledging missing specific exfiltration logs."
+        }
+      },
+      "expectedAllocatedVersion": 1
+    },
+    {
+      "alias": "F1",
+      "kind": "MATERIAL_VERSION",
+      "operation": "RegisterMaterial",
+      "creatorAlias": "ACT-FI",
+      "recordID": "F1",
+      "inputField": "material",
+      "body": {
+        "objectID": "storm-key-account",
+        "materialType": "FINDING",
+        "predecessorRef": null,
+        "formationContext": {
+          "purpose": "Documentary conformance reconstruction of Storm-0558; no original incident telemetry.",
+          "declaredRecordedTime": {
+            "$recordedTime": "SELF"
+          }
+        },
+        "directDeps": [
+          {
+            "$materialRef": "P0"
+          }
+        ],
+        "data": {
+          "statement": "The earlier public account treated a crash-dump and compromised-account route as the most probable explanation, while acknowledging the absence of specific exfiltration logs.",
+          "claimType": "INTERPRETATION",
+          "rationale": "Attribute the documentary account to its source and preserve the stated evidentiary limitations.",
+          "assumptions": [
+            "Frozen source documents accurately represent the selected published statements."
+          ],
+          "interpretationLimits": [
+            "This finding is authored research interpretation, not a verified root-cause determination.",
+            "Declared support does not establish semantic truth."
+          ],
+          "supportRefs": [
+            {
+              "$materialRef": "P0"
+            }
+          ],
+          "supportStatus": "SUPPORT_DECLARED"
+        }
+      },
+      "expectedAllocatedVersion": 1
+    },
+    {
+      "alias": "L0",
+      "kind": "ISSUE",
+      "operation": "RecordIssue",
+      "creatorAlias": "ACT-IR",
+      "recordID": "L0",
+      "inputField": "issue",
+      "body": {
+        "issueType": "LIMITATION",
+        "targetRef": {
+          "$materialRef": "F1"
+        },
+        "reasonCode": "DOCUMENTARY_EVIDENCE_LIMIT",
+        "rationale": "The earlier account lacks specific exfiltration logs; its proposed mechanism is a hypothesis rather than a demonstrated acquisition route.",
+        "supportRefs": [
+          {
+            "$materialRef": "A0"
+          }
+        ],
+        "associatedRequestRef": null
+      }
+    },
+    {
+      "alias": "QA",
+      "kind": "REVIEW_REQUEST",
+      "operation": "OpenReview",
+      "creatorAlias": "ACT-AR",
+      "recordID": "QA",
+      "inputField": "review",
+      "body": {
+        "targetRef": {
+          "$materialRef": "F1"
+        },
+        "reviewerActorRef": {
+          "$actor": "ACT-IR"
+        },
+        "scope": {
+          "purpose": "Assess registered context and scoped history of the documentary finding; no semantic truth or forensic procedure verdict.",
+          "extraRoots": []
+        },
+        "checkpointBasis": {
+          "$checkpoint": "CHI_A"
+        },
+        "policyRef": {
+          "profileKind": "POLICY",
+          "profileID": "pi0-m2",
+          "version": 5,
+          "sha256": "7dc4fb3f803c947b14d984931696bff13c15c8b81001639ae372a6d78645d674"
+        },
+        "verifierSpecRef": {
+          "profileKind": "VERIFIER",
+          "profileID": "nu0-m2",
+          "version": 5,
+          "sha256": "8aed66e0f802ca0f6b1caff2028cb86f069f102898ebd5f83c5d1d2ff4df2558"
+        },
+        "checkPlan": [],
+        "predecessorRequestRef": null
+      }
+    },
+    {
+      "alias": "PKA",
+      "kind": "PACKAGE_RECORD",
+      "operation": "RegisterPackage",
+      "creatorAlias": "ACT-FI",
+      "recordID": "PKA",
+      "inputField": "package",
+      "body": {
+        "requestRef": {
+          "$recordRef": "QA"
+        },
+        "manifestHash": {
+          "$manifestSHA256": "PKA"
+        },
+        "formatVersion": "LWFA_PACKAGE_2",
+        "declaredExporter": {
+          "status": "VALUE",
+          "value": "Storm-0558 authored fixture v1.1"
+        }
+      }
+    },
+    {
+      "alias": "A1",
+      "kind": "MATERIAL_VERSION",
+      "operation": "RegisterMaterial",
+      "creatorAlias": "ACT-AO",
+      "recordID": "A1",
+      "inputField": "material",
+      "body": {
+        "objectID": "storm-a1",
+        "materialType": "ARTIFACT",
+        "predecessorRef": null,
+        "formationContext": {
+          "purpose": "Documentary conformance reconstruction of Storm-0558; no original incident telemetry.",
+          "declaredRecordedTime": {
+            "$recordedTime": "SELF"
+          }
+        },
+        "directDeps": [
+          {
+            "$materialRef": "I"
+          }
+        ],
+        "data": {
+          "incidentRef": {
+            "$materialRef": "I"
+          },
+          "acquisitionMethod": "Frozen authored source note",
+          "sourceDescription": "Authored paraphrase of the March 2024 clarification.",
+          "collectionBoundary": "Only the file identified in protocol/blob-inventory.json; no underlying incident evidence.",
+          "claimedPerformer": {
+            "status": "VALUE",
+            "value": "Research fixture author; not Microsoft or CSRB"
+          },
+          "blobDescriptor": {
+            "slotID": "document",
+            "sha256": "7d989537dac1d3ddbbc7301eb33f6634bf75bd96d5783e7b3f8fdb1d5c8138bd",
+            "byteLength": 1104,
+            "mediaType": "application/json"
+          },
+          "limitations": [
+            "Paraphrase, not original publisher HTML.",
+            "The crash-dump mechanism remains unconfirmed."
+          ]
+        }
+      },
+      "expectedAllocatedVersion": 1
+    },
+    {
+      "alias": "P1",
+      "kind": "MATERIAL_VERSION",
+      "operation": "RegisterMaterial",
+      "creatorAlias": "ACT-FI",
+      "recordID": "P1",
+      "inputField": "material",
+      "body": {
+        "objectID": "storm-p1",
+        "materialType": "PROCESS",
+        "predecessorRef": null,
+        "formationContext": {
+          "purpose": "Documentary conformance reconstruction of Storm-0558; no original incident telemetry.",
+          "declaredRecordedTime": {
+            "$recordedTime": "SELF"
+          }
+        },
+        "directDeps": [
+          {
+            "$materialRef": "A1"
+          }
+        ],
+        "data": {
+          "phase": "ANALYSIS",
+          "inputBindings": [
+            {
+              "inputType": "BLOB",
+              "inputID": "source-document",
+              "sourceRef": {
+                "$materialRef": "A1"
+              },
+              "slotID": "document",
+              "sha256": "7d989537dac1d3ddbbc7301eb33f6634bf75bd96d5783e7b3f8fdb1d5c8138bd"
+            }
+          ],
+          "methodSpec": {
+            "mode": "MANUAL",
+            "name": "Documentary claim and limitation mapping",
+            "rationale": "Separate publisher statements, uncertainty and authored workflow interpretation using the frozen source map."
+          },
+          "parameters": {
+            "status": "NOT_APPLICABLE",
+            "reason": "Manual documentary mapping has no executable parameters."
+          },
+          "environment": {
+            "status": "VALUE",
+            "value": {
+              "mode": "MANUAL_DOCUMENT_READING",
+              "sourceMap": "provenance/source-map.json",
+              "protocolVersion": "1.1"
+            }
+          },
+          "outputs": [],
+          "gaps": [
+            "No forensic tool re-execution or validation of original incident evidence."
+          ],
+          "resultSummary": "The update retained a broader hypothesis and acknowledged that a dump containing the relevant key had not been found."
+        }
+      },
+      "expectedAllocatedVersion": 1
+    },
+    {
+      "alias": "C1",
+      "kind": "ISSUE",
+      "operation": "RecordIssue",
+      "creatorAlias": "ACT-IR",
+      "recordID": "C1",
+      "inputField": "issue",
+      "body": {
+        "issueType": "CHALLENGE",
+        "targetRef": {
+          "$materialRef": "F1"
+        },
+        "reasonCode": "DOCUMENTARY_ACCOUNT_QUALIFIED",
+        "rationale": "The later clarification does not establish the earlier crash-dump mechanism. F1 must not be interpreted as a confirmed root-cause account.",
+        "supportRefs": [
+          {
+            "$materialRef": "A1"
+          }
+        ],
+        "associatedRequestRef": null
+      }
+    },
+    {
+      "alias": "A2",
+      "kind": "MATERIAL_VERSION",
+      "operation": "RegisterMaterial",
+      "creatorAlias": "ACT-AO",
+      "recordID": "A2",
+      "inputField": "material",
+      "body": {
+        "objectID": "storm-a2",
+        "materialType": "ARTIFACT",
+        "predecessorRef": null,
+        "formationContext": {
+          "purpose": "Documentary conformance reconstruction of Storm-0558; no original incident telemetry.",
+          "declaredRecordedTime": {
+            "$recordedTime": "SELF"
+          }
+        },
+        "directDeps": [
+          {
+            "$materialRef": "I"
+          }
+        ],
+        "data": {
+          "incidentRef": {
+            "$materialRef": "I"
+          },
+          "acquisitionMethod": "Downloaded public document; retrieval provenance retained",
+          "sourceDescription": "CSRB report bytes obtained from the documented ISMG mirror.",
+          "collectionBoundary": "Only the file identified in protocol/blob-inventory.json; no underlying incident evidence.",
+          "claimedPerformer": {
+            "status": "VALUE",
+            "value": "Research fixture author; not Microsoft or CSRB"
+          },
+          "blobDescriptor": {
+            "slotID": "document",
+            "sha256": "c4d3f2160e64016215564dc501f6eeb087e15a3bc199c365cc20eeeac24805db",
+            "byteLength": 2493580,
+            "mediaType": "application/pdf"
+          },
+          "limitations": [
+            "Equality with publisher-hosted PDF bytes is not verified."
+          ]
+        }
+      },
+      "expectedAllocatedVersion": 1
+    },
+    {
+      "alias": "P2",
+      "kind": "MATERIAL_VERSION",
+      "operation": "RegisterMaterial",
+      "creatorAlias": "ACT-FI",
+      "recordID": "P2",
+      "inputField": "material",
+      "body": {
+        "objectID": "storm-p2",
+        "materialType": "PROCESS",
+        "predecessorRef": null,
+        "formationContext": {
+          "purpose": "Documentary conformance reconstruction of Storm-0558; no original incident telemetry.",
+          "declaredRecordedTime": {
+            "$recordedTime": "SELF"
+          }
+        },
+        "directDeps": [
+          {
+            "$materialRef": "A2"
+          }
+        ],
+        "data": {
+          "phase": "ANALYSIS",
+          "inputBindings": [
+            {
+              "inputType": "BLOB",
+              "inputID": "source-document",
+              "sourceRef": {
+                "$materialRef": "A2"
+              },
+              "slotID": "document",
+              "sha256": "c4d3f2160e64016215564dc501f6eeb087e15a3bc199c365cc20eeeac24805db"
+            }
+          ],
+          "methodSpec": {
+            "mode": "MANUAL",
+            "name": "Documentary claim and limitation mapping",
+            "rationale": "Separate publisher statements, uncertainty and authored workflow interpretation using the frozen source map."
+          },
+          "parameters": {
+            "status": "NOT_APPLICABLE",
+            "reason": "Manual documentary mapping has no executable parameters."
+          },
+          "environment": {
+            "status": "VALUE",
+            "value": {
+              "mode": "MANUAL_DOCUMENT_READING",
+              "sourceMap": "provenance/source-map.json",
+              "protocolVersion": "1.1"
+            }
+          },
+          "outputs": [],
+          "gaps": [
+            "No forensic tool re-execution or validation of original incident evidence."
+          ],
+          "resultSummary": "The CSRB report questions the prior explanation and delayed correction; the actual key-acquisition route remains unresolved."
+        }
+      },
+      "expectedAllocatedVersion": 1
+    },
+    {
+      "alias": "A3",
+      "kind": "MATERIAL_VERSION",
+      "operation": "RegisterMaterial",
+      "creatorAlias": "ACT-AO",
+      "recordID": "A3",
+      "inputField": "material",
+      "body": {
+        "objectID": "storm-a3",
+        "materialType": "ARTIFACT",
+        "predecessorRef": null,
+        "formationContext": {
+          "purpose": "Documentary conformance reconstruction of Storm-0558; no original incident telemetry.",
+          "declaredRecordedTime": {
+            "$recordedTime": "SELF"
+          }
+        },
+        "directDeps": [
+          {
+            "$materialRef": "I"
+          }
+        ],
+        "data": {
+          "incidentRef": {
+            "$materialRef": "I"
+          },
+          "acquisitionMethod": "Downloaded public document; retrieval provenance retained",
+          "sourceDescription": "Official EMR-ISAC/USFA release bulletin bytes.",
+          "collectionBoundary": "Only the file identified in protocol/blob-inventory.json; no underlying incident evidence.",
+          "claimedPerformer": {
+            "status": "VALUE",
+            "value": "Research fixture author; not Microsoft or CSRB"
+          },
+          "blobDescriptor": {
+            "slotID": "document",
+            "sha256": "1e947967bea77a8cbfdf1ae2eb41bc00f59a2ec660f085a9e88cc6c1c0d9f199",
+            "byteLength": 88099,
+            "mediaType": "text/html"
+          },
+          "limitations": [
+            "Release chronology only; outside required review scope."
+          ]
+        }
+      },
+      "expectedAllocatedVersion": 1
+    },
+    {
+      "alias": "C2",
+      "kind": "ISSUE",
+      "operation": "RecordIssue",
+      "creatorAlias": "ACT-IR",
+      "recordID": "C2",
+      "inputField": "issue",
+      "body": {
+        "issueType": "CHALLENGE",
+        "targetRef": {
+          "$recordRef": "QA"
+        },
+        "reasonCode": "SCOPE_INADEQUATE",
+        "rationale": "The earlier review must be interpreted with the later public documentary review and its unresolved key-acquisition limitations; its historical basis alone does not address that later context.",
+        "supportRefs": [
+          {
+            "$materialRef": "A2"
+          }
+        ],
+        "associatedRequestRef": null
+      }
+    },
+    {
+      "alias": "R1",
+      "kind": "ISSUE_RESPONSE",
+      "operation": "RespondIssue",
+      "creatorAlias": "ACT-FI",
+      "recordID": "R1",
+      "inputField": "response",
+      "body": {
+        "issueRef": {
+          "$recordRef": "C1"
+        },
+        "statement": "F1 is retained as an attributed earlier account. The later clarification and CSRB review leave the specific key-acquisition mechanism unresolved; this response does not dispose of the challenge.",
+        "supportRefs": [
+          {
+            "$materialRef": "A1"
+          },
+          {
+            "$materialRef": "A2"
+          }
+        ]
+      },
+      "expectedSealedFields": {
+        "issueSeq": 2,
+        "previousEventRef": {
+          "$recordRef": "C1"
+        }
+      }
+    },
+    {
+      "alias": "QB",
+      "kind": "REVIEW_REQUEST",
+      "operation": "OpenReview",
+      "creatorAlias": "ACT-AR",
+      "recordID": "QB",
+      "inputField": "review",
+      "body": {
+        "targetRef": {
+          "$materialRef": "F1"
+        },
+        "reviewerActorRef": {
+          "$actor": "ACT-IR"
+        },
+        "scope": {
+          "purpose": "Assess registered context and scoped history of the documentary finding; no semantic truth or forensic procedure verdict.",
+          "extraRoots": []
+        },
+        "checkpointBasis": {
+          "$checkpoint": "CHI_A"
+        },
+        "policyRef": {
+          "profileKind": "POLICY",
+          "profileID": "pi0-m2",
+          "version": 5,
+          "sha256": "7dc4fb3f803c947b14d984931696bff13c15c8b81001639ae372a6d78645d674"
+        },
+        "verifierSpecRef": {
+          "profileKind": "VERIFIER",
+          "profileID": "nu0-m2",
+          "version": 5,
+          "sha256": "8aed66e0f802ca0f6b1caff2028cb86f069f102898ebd5f83c5d1d2ff4df2558"
+        },
+        "checkPlan": [],
+        "predecessorRequestRef": null
+      }
+    },
+    {
+      "alias": "PKB",
+      "kind": "PACKAGE_RECORD",
+      "operation": "RegisterPackage",
+      "creatorAlias": "ACT-FI",
+      "recordID": "PKB",
+      "inputField": "package",
+      "body": {
+        "requestRef": {
+          "$recordRef": "QB"
+        },
+        "manifestHash": {
+          "$manifestSHA256": "PKB"
+        },
+        "formatVersion": "LWFA_PACKAGE_2",
+        "declaredExporter": {
+          "status": "VALUE",
+          "value": "Storm-0558 authored fixture v1.1"
+        }
+      }
+    },
+    {
+      "alias": "PKB-no-I",
+      "kind": "PACKAGE_RECORD",
+      "operation": "RegisterPackage",
+      "creatorAlias": "ACT-FI",
+      "recordID": "PKB-no-I",
+      "inputField": "package",
+      "body": {
+        "requestRef": {
+          "$recordRef": "QB"
+        },
+        "manifestHash": {
+          "$manifestSHA256": "PKB-no-I"
+        },
+        "formatVersion": "LWFA_PACKAGE_2",
+        "declaredExporter": {
+          "status": "VALUE",
+          "value": "Storm-0558 authored fixture v1.1"
+        }
+      }
+    },
+    {
+      "alias": "PKB-no-A0",
+      "kind": "PACKAGE_RECORD",
+      "operation": "RegisterPackage",
+      "creatorAlias": "ACT-FI",
+      "recordID": "PKB-no-A0",
+      "inputField": "package",
+      "body": {
+        "requestRef": {
+          "$recordRef": "QB"
+        },
+        "manifestHash": {
+          "$manifestSHA256": "PKB-no-A0"
+        },
+        "formatVersion": "LWFA_PACKAGE_2",
+        "declaredExporter": {
+          "status": "VALUE",
+          "value": "Storm-0558 authored fixture v1.1"
+        }
+      }
+    },
+    {
+      "alias": "PKB-no-P0",
+      "kind": "PACKAGE_RECORD",
+      "operation": "RegisterPackage",
+      "creatorAlias": "ACT-FI",
+      "recordID": "PKB-no-P0",
+      "inputField": "package",
+      "body": {
+        "requestRef": {
+          "$recordRef": "QB"
+        },
+        "manifestHash": {
+          "$manifestSHA256": "PKB-no-P0"
+        },
+        "formatVersion": "LWFA_PACKAGE_2",
+        "declaredExporter": {
+          "status": "VALUE",
+          "value": "Storm-0558 authored fixture v1.1"
+        }
+      }
+    },
+    {
+      "alias": "PKB-no-L0",
+      "kind": "PACKAGE_RECORD",
+      "operation": "RegisterPackage",
+      "creatorAlias": "ACT-FI",
+      "recordID": "PKB-no-L0",
+      "inputField": "package",
+      "body": {
+        "requestRef": {
+          "$recordRef": "QB"
+        },
+        "manifestHash": {
+          "$manifestSHA256": "PKB-no-L0"
+        },
+        "formatVersion": "LWFA_PACKAGE_2",
+        "declaredExporter": {
+          "status": "VALUE",
+          "value": "Storm-0558 authored fixture v1.1"
+        }
+      }
+    },
+    {
+      "alias": "F2",
+      "kind": "MATERIAL_VERSION",
+      "operation": "RegisterMaterial",
+      "creatorAlias": "ACT-FI",
+      "recordID": "F2",
+      "inputField": "material",
+      "body": {
+        "objectID": "storm-key-account",
+        "materialType": "FINDING",
+        "predecessorRef": {
+          "$materialRef": "F1"
+        },
+        "formationContext": {
+          "purpose": "Documentary conformance reconstruction of Storm-0558; no original incident telemetry.",
+          "declaredRecordedTime": {
+            "$recordedTime": "SELF"
+          }
+        },
+        "directDeps": [
+          {
+            "$materialRef": "P1"
+          },
+          {
+            "$materialRef": "P2"
+          }
+        ],
+        "data": {
+          "statement": "The updated public account and CSRB review leave the specific key-acquisition mechanism unresolved. The broader hypothesis remains a hypothesis, and the earlier explanation requires its documented qualifications.",
+          "claimType": "INTERPRETATION",
+          "rationale": "Attribute the documentary account to its source and preserve the stated evidentiary limitations.",
+          "assumptions": [
+            "Frozen source documents accurately represent the selected published statements."
+          ],
+          "interpretationLimits": [
+            "This finding is authored research interpretation, not a verified root-cause determination.",
+            "Declared support does not establish semantic truth."
+          ],
+          "supportRefs": [
+            {
+              "$materialRef": "P1"
+            },
+            {
+              "$materialRef": "P2"
+            }
+          ],
+          "supportStatus": "SUPPORT_DECLARED"
+        }
+      },
+      "expectedAllocatedVersion": 2
+    },
+    {
+      "alias": "QC",
+      "kind": "REVIEW_REQUEST",
+      "operation": "OpenReview",
+      "creatorAlias": "ACT-AR",
+      "recordID": "QC",
+      "inputField": "review",
+      "body": {
+        "targetRef": {
+          "$materialRef": "F2"
+        },
+        "reviewerActorRef": {
+          "$actor": "ACT-IR"
+        },
+        "scope": {
+          "purpose": "Assess registered context and scoped history of the documentary finding; no semantic truth or forensic procedure verdict.",
+          "extraRoots": []
+        },
+        "checkpointBasis": {
+          "$checkpoint": "CHI_D"
+        },
+        "policyRef": {
+          "profileKind": "POLICY",
+          "profileID": "pi0-m2",
+          "version": 5,
+          "sha256": "7dc4fb3f803c947b14d984931696bff13c15c8b81001639ae372a6d78645d674"
+        },
+        "verifierSpecRef": {
+          "profileKind": "VERIFIER",
+          "profileID": "nu0-m2",
+          "version": 5,
+          "sha256": "8aed66e0f802ca0f6b1caff2028cb86f069f102898ebd5f83c5d1d2ff4df2558"
+        },
+        "checkPlan": [],
+        "predecessorRequestRef": null
+      }
+    },
+    {
+      "alias": "PKC",
+      "kind": "PACKAGE_RECORD",
+      "operation": "RegisterPackage",
+      "creatorAlias": "ACT-FI",
+      "recordID": "PKC",
+      "inputField": "package",
+      "body": {
+        "requestRef": {
+          "$recordRef": "QC"
+        },
+        "manifestHash": {
+          "$manifestSHA256": "PKC"
+        },
+        "formatVersion": "LWFA_PACKAGE_2",
+        "declaredExporter": {
+          "status": "VALUE",
+          "value": "Storm-0558 authored fixture v1.1"
+        }
+      }
+    },
+    {
+      "alias": "PKC-no-I",
+      "kind": "PACKAGE_RECORD",
+      "operation": "RegisterPackage",
+      "creatorAlias": "ACT-FI",
+      "recordID": "PKC-no-I",
+      "inputField": "package",
+      "body": {
+        "requestRef": {
+          "$recordRef": "QC"
+        },
+        "manifestHash": {
+          "$manifestSHA256": "PKC-no-I"
+        },
+        "formatVersion": "LWFA_PACKAGE_2",
+        "declaredExporter": {
+          "status": "VALUE",
+          "value": "Storm-0558 authored fixture v1.1"
+        }
+      }
+    },
+    {
+      "alias": "PKC-no-A1",
+      "kind": "PACKAGE_RECORD",
+      "operation": "RegisterPackage",
+      "creatorAlias": "ACT-FI",
+      "recordID": "PKC-no-A1",
+      "inputField": "package",
+      "body": {
+        "requestRef": {
+          "$recordRef": "QC"
+        },
+        "manifestHash": {
+          "$manifestSHA256": "PKC-no-A1"
+        },
+        "formatVersion": "LWFA_PACKAGE_2",
+        "declaredExporter": {
+          "status": "VALUE",
+          "value": "Storm-0558 authored fixture v1.1"
+        }
+      }
+    },
+    {
+      "alias": "PKC-no-P1",
+      "kind": "PACKAGE_RECORD",
+      "operation": "RegisterPackage",
+      "creatorAlias": "ACT-FI",
+      "recordID": "PKC-no-P1",
+      "inputField": "package",
+      "body": {
+        "requestRef": {
+          "$recordRef": "QC"
+        },
+        "manifestHash": {
+          "$manifestSHA256": "PKC-no-P1"
+        },
+        "formatVersion": "LWFA_PACKAGE_2",
+        "declaredExporter": {
+          "status": "VALUE",
+          "value": "Storm-0558 authored fixture v1.1"
+        }
+      }
+    },
+    {
+      "alias": "PKC-no-A2",
+      "kind": "PACKAGE_RECORD",
+      "operation": "RegisterPackage",
+      "creatorAlias": "ACT-FI",
+      "recordID": "PKC-no-A2",
+      "inputField": "package",
+      "body": {
+        "requestRef": {
+          "$recordRef": "QC"
+        },
+        "manifestHash": {
+          "$manifestSHA256": "PKC-no-A2"
+        },
+        "formatVersion": "LWFA_PACKAGE_2",
+        "declaredExporter": {
+          "status": "VALUE",
+          "value": "Storm-0558 authored fixture v1.1"
+        }
+      }
+    },
+    {
+      "alias": "PKC-no-P2",
+      "kind": "PACKAGE_RECORD",
+      "operation": "RegisterPackage",
+      "creatorAlias": "ACT-FI",
+      "recordID": "PKC-no-P2",
+      "inputField": "package",
+      "body": {
+        "requestRef": {
+          "$recordRef": "QC"
+        },
+        "manifestHash": {
+          "$manifestSHA256": "PKC-no-P2"
+        },
+        "formatVersion": "LWFA_PACKAGE_2",
+        "declaredExporter": {
+          "status": "VALUE",
+          "value": "Storm-0558 authored fixture v1.1"
+        }
+      }
+    },
+    {
+      "alias": "PKC-wrong-target",
+      "kind": "PACKAGE_RECORD",
+      "operation": "RegisterPackage",
+      "creatorAlias": "ACT-FI",
+      "recordID": "PKC-wrong-target",
+      "inputField": "package",
+      "body": {
+        "requestRef": {
+          "$recordRef": "QC"
+        },
+        "manifestHash": {
+          "$manifestSHA256": "PKC-wrong-target"
+        },
+        "formatVersion": "LWFA_PACKAGE_2",
+        "declaredExporter": {
+          "status": "VALUE",
+          "value": "Storm-0558 authored fixture v1.1"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "version": "1.1",
+  "branches": {
+    "main": {
+      "includeAliases": [
+        "CFG",
+        "I",
+        "A0",
+        "P0",
+        "F1",
+        "L0",
+        "QA",
+        "PKA",
+        "A1",
+        "P1",
+        "C1",
+        "A2",
+        "P2",
+        "A3",
+        "C2",
+        "R1",
+        "QB",
+        "PKB",
+        "PKB-no-I",
+        "PKB-no-A0",
+        "PKB-no-P0",
+        "PKB-no-L0",
+        "F2",
+        "QC",
+        "PKC",
+        "PKC-no-I",
+        "PKC-no-A1",
+        "PKC-no-P1",
+        "PKC-no-A2",
+        "PKC-no-P2",
+        "PKC-wrong-target"
+      ],
+      "patches": []
+    },
+    "b10": {
+      "includeAliases": [
+        "CFG",
+        "I",
+        "A0",
+        "P0",
+        "F1",
+        "QA",
+        "PKA"
+      ],
+      "patches": [],
+      "checkpointOverride": {
+        "CHI_A": {
+          "after": "F1",
+          "before": "QA"
+        },
+        "K_A": {
+          "after": "PKA",
+          "before": null
+        }
+      },
+      "absence": "L0 never registered; no dangling reference; A0 still mentions the missing logs."
+    },
+    "b11": {
+      "includeAliases": [
+        "CFG",
+        "I",
+        "A0",
+        "P0",
+        "F1",
+        "L0",
+        "QA",
+        "PKA",
+        "A1",
+        "P1",
+        "C1",
+        "A2",
+        "P2",
+        "A3",
+        "C2",
+        "R1",
+        "QB",
+        "PKB",
+        "PKB-no-I",
+        "PKB-no-A0",
+        "PKB-no-P0",
+        "PKB-no-L0",
+        "F2",
+        "QC",
+        "PKC",
+        "PKC-no-I",
+        "PKC-no-A1",
+        "PKC-no-P1",
+        "PKC-no-A2",
+        "PKC-no-P2",
+        "PKC-wrong-target"
+      ],
+      "patches": [
+        {
+          "alias": "F2",
+          "path": "body.data.statement",
+          "value": "The March 12, 2024 Microsoft clarification reported that investigators had found a crash dump containing the affected key material."
+        }
+      ],
+      "semanticOracle": {
+        "classification": "SOURCE_CONTRADICTING_ATTRIBUTION",
+        "source": "S01 March 12, 2024 update, updated findings item 1; S02 PDF 21 printed 16",
+        "explanation": "The selected sources report that such a dump was not found. The mutation reverses that attributed statement; it does not settle the unknown real acquisition mechanism."
+      },
+      "commitRule": "Apply before registration and rebuild all downstream references and package manifests for this separate case."
+    }
+  },
+  "caseIsolation": "Separate caseID for each branch; all identities remain research identities; still one external incident."
+}
