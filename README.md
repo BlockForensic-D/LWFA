@@ -37,14 +37,10 @@ The tested deployment uses logical roles on one host. Byzantine-failure injectio
 was not performed. Identity, endorsement metadata, and the reference peer remain
 within the stated trust assumptions.
 
-## Artifact status
+The Storm-0558 artifacts support auditing of the reported results and
+recorded commitments. The export excludes the snapshot block files and
+package blobs required for full native replay of the recorded Fabric run.
 
-The Storm export supports report and commitment auditing. It does not contain
-the original snapshot block files or package blobs needed for full native replay
-of the recorded Fabric run. Local runtime checks are available separately.
-Large historical replay inputs are referenced in `reproducibility/external-inputs.json`.
-
-This snapshot is prepared from commit
-`344ff9ed26269a461f615381ab7afc54cb165925` and verified source archives.
-The final uploaded commit and archival release must be pinned in the manuscript
-after publication of the repository update. No release tag is asserted here.
+Local runtime checks provide a separate execution path and do not
+reproduce the recorded Fabric run. References to large historical replay
+inputs are listed in `reproducibility/external-inputs.json`.
