@@ -1,0 +1,40 @@
+{
+  "format": "LWFA_FIGURE_VERIFICATION_1",
+  "date": "2026-12-03",
+  "environment": {
+    "python": "3.12.16",
+    "node": "v24.22.3",
+    "system": "Linux"
+  },
+  "checks": {
+    "check3/gambar3_en.svg": "BYTE_IDENTICAL",
+    "check3/angka_gambar3a.csv": "BYTE_IDENTICAL",
+    "check3/angka_gambar3b.csv": "BYTE_IDENTICAL",
+    "check45/Fig4_final_EN.svg": "BYTE_IDENTICAL",
+    "check45/Fig5_final_EN.svg": "BYTE_IDENTICAL",
+    "check-table/tabel_s1_caliper_final.csv": "BYTE_IDENTICAL",
+    "comparatorVendorFiles": 86,
+    "frozenHarnessChecksums": "MATCH",
+    "caliperRuns": 75,
+    "caliperWriteRuns": 72,
+    "caliperReadRuns": 3,
+    "caliperWriteTx": 136944,
+    "caliperSummaryAgainstRoundedCSV": "MATCH_WITHIN_0.00051_MS",
+    "recordedLatencyP95ThroughputAndRunIdentities": "UNCHANGED_FROM_GITHUB_BASE",
+    "timingSummaries": 4,
+    "scopeSeparatedComparison": "GENERATED",
+    "hashCoCBaselineExecutableAST": "UNCHANGED"
+  },
+  "submissionFigureComparison": {
+    "figure3": "SOURCE_ARCHIVE_PDF_BYTE_IDENTICAL_TO_SUBMITTED_LATEX_FIG3_PDF",
+    "figure4": "GENERATED_SVG_BYTE_IDENTICAL_TO_SOURCE_REFERENCE; VALUES_AND_LAYOUT_VISUALLY_MATCH_SUBMITTED_PDF",
+    "figure5": "GENERATED_SVG_BYTE_IDENTICAL_TO_SOURCE_REFERENCE; VALUES_AND_LAYOUT_VISUALLY_MATCH_SUBMITTED_PDF",
+    "pdfCaveat": "Figures 4 and 5 are not asserted to be byte-identical PDF exports. SVG/PDF renderers differ in font handling and page rounding."
+  },
+  "boundaries": [
+    "No new Fabric transactions or deployments.",
+    "No full Caliper transaction-log recomputation in this check.",
+    "The archived JSON retains full precision; the CSV contains rounded statistics.",
+    "Prior runtime and evidence-export verification records are historical checks and were not rerun for this figure update."
+  ]
+}

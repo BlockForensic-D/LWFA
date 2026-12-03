@@ -7,12 +7,17 @@ Inputs (extracted, logs not needed):
   --out <output dir>
 
 Per run it recomputes latency from per-transaction rows (reconciliation.json),
-joins every measured txID to its block (ledger-evidence.json), splits each
-latency into "batch wait" (until the last submission that joined the same
-block) and "after batch" (from that last submission to the commit
-notification), reads host CPU (/proc/stat deltas) and disk busy time in the
-measure window, and rebuilds the 10 s cohort growth ratio used by the frozen
-screening rule. Nothing in the input directories is written.
+joins every measured txID to its block (ledger-evidence.json), and splits each
+Caliper latency (connector timeFinal - timeCreate, the latency Caliper reports)
+into two client-side parts, both from the connector timestamps:
+  within-block start offset = timeCreate of the last measured transaction that
+                              joined the same block - timeCreate of this one
+  remaining response time   = timeFinal of this one - that same point
+The split point is a client timestamp, not the orderer's block-cut time, so the
+parts are a descriptive decomposition, not measured orderer phases. It also
+reads host CPU (/proc/stat deltas) and disk metrics over the dispatch window
+(first to last submission), and rebuilds the 10 s cohort growth ratio used by
+the frozen screening rule. Nothing in the input directories is written.
 """
 import argparse, collections, csv, glob, json, math, os, statistics as st
 
@@ -107,7 +112,10 @@ def analyse_attempt(att, row):
     out = {'measuredTx': len(rows)}
     if not rows:
         return out, []
-    lat = sorted(r['finishedAtMs'] - r['startedAtMs'] for r in rows)
+    for r in rows:   # Caliper connector timestamps; connectorLatencyMs = timeFinal - timeCreate
+        s = r['statuses'][0]
+        assert s['timeFinal'] - s['timeCreate'] == r['connectorLatencyMs'], r['txID']
+        r['_c'], r['_f'] = s['timeCreate'], s['timeFinal']
     conn = sorted(r['connectorLatencyMs'] for r in rows)
     out.update(recMeanMs=st.mean(conn), recP50Ms=rank_pct(conn, 50), recP95Ms=rank_pct(conn, 95),
                recP99Ms=rank_pct(conn, 99), recMaxMs=conn[-1], recMinMs=conn[0])
@@ -123,39 +131,40 @@ def analyse_attempt(att, row):
         blocks[b].append(r)
     nums = sorted(blocks)
     interior = nums[1:-1] if len(nums) > 2 else nums
-    commit = {b: st.median(r['finishedAtMs'] for r in blocks[b]) for b in nums}
-    last_start = {b: max(r['startedAtMs'] for r in blocks[b]) for b in nums}
-    first_start = {b: min(r['startedAtMs'] for r in blocks[b]) for b in nums}
-    gaps = [commit[b] - commit[a] for a, b in zip(nums, nums[1:]) if a in interior or b in interior]
-    gaps_int = [commit[b] - commit[a] for a, b in zip(interior, interior[1:])]
+    # block response time: median client response (timeFinal) of the block's transactions
+    respond = {b: st.median(r['_f'] for r in blocks[b]) for b in nums}
+    last_start = {b: max(r['_c'] for r in blocks[b]) for b in nums}
+    first_start = {b: min(r['_c'] for r in blocks[b]) for b in nums}
+    gaps = [respond[b] - respond[a] for a, b in zip(nums, nums[1:]) if a in interior or b in interior]
+    gaps_int = [respond[b] - respond[a] for a, b in zip(interior, interior[1:])]
     out['blocksWithMeasuredTx'] = len(nums)
     out['txPerBlockInteriorMean'] = st.mean(per_block_all[b] for b in interior)
     out['txPerBlockInteriorMax'] = max(per_block_all[b] for b in interior)
     out['blocksAtMaxMessageCount'] = sum(1 for b in nums if per_block_all[b] >= MAX_MSG)
-    out['commitIntervalMedianS'] = st.median(gaps_int) / 1000 if gaps_int else None
-    out['commitIntervalMeanS'] = st.mean(gaps_int) / 1000 if gaps_int else None
-    out['commitIntervalMaxS'] = max(gaps) / 1000 if gaps else None
-    out['batchOpenMeanS'] = st.mean(last_start[b] - first_start[b] for b in interior) / 1000
-    wait = [last_start[int(by_tx[r['txID']][0]['blockNumber'])] - r['startedAtMs'] for r in rows]
-    after = [r['finishedAtMs'] - last_start[int(by_tx[r['txID']][0]['blockNumber'])] for r in rows]
-    out['batchWaitMeanMs'] = st.mean(wait)
-    out['afterBatchMeanMs'] = st.mean(after)
-    out['afterBatchP95Ms'] = rank_pct(sorted(after), 95)
-    out['batchWaitSharePct'] = 100.0 * st.mean(wait) / (st.mean(wait) + st.mean(after))
-    # 10 s start cohorts (screening rule rebuilt)
-    t0 = min(r['startedAtMs'] for r in rows); t1 = max(r['finishedAtMs'] for r in rows)
+    out['blockResponseIntervalMedianS'] = st.median(gaps_int) / 1000 if gaps_int else None
+    out['blockResponseIntervalMeanS'] = st.mean(gaps_int) / 1000 if gaps_int else None
+    out['blockResponseIntervalMaxS'] = max(gaps) / 1000 if gaps else None
+    out['startSpanMeanS'] = st.mean(last_start[b] - first_start[b] for b in interior) / 1000
+    offset = [last_start[int(by_tx[r['txID']][0]['blockNumber'])] - r['_c'] for r in rows]
+    remaining = [r['_f'] - last_start[int(by_tx[r['txID']][0]['blockNumber'])] for r in rows]
+    out['startOffsetMeanMs'] = st.mean(offset)
+    out['remainingMeanMs'] = st.mean(remaining)
+    out['remainingP95Ms'] = rank_pct(sorted(remaining), 95)
+    out['startOffsetSharePct'] = 100.0 * st.mean(offset) / (st.mean(offset) + st.mean(remaining))
+    # 10 s start cohorts (screening rule rebuilt: bins by request start, Caliper latency)
+    t0 = min(r['startedAtMs'] for r in rows); t_stop = max(r['startedAtMs'] for r in rows)
     coh = collections.defaultdict(list)
     for r in rows:
-        coh[int((r['startedAtMs'] - t0) // 10000)].append(r['finishedAtMs'] - r['startedAtMs'])
+        coh[int((r['startedAtMs'] - t0) // 10000)].append(r['connectorLatencyMs'])
     keys = sorted(k for k in coh if k < 6)
     cm = [st.mean(coh[k]) for k in keys]
     out['cohortMeansMs'] = ';'.join('%.0f' % m for m in cm)
     out['cohortGrowthLastFirst'] = cm[-1] / cm[0]
     out['cohortMaxOverMin'] = max(cm) / min(cm)
-    out.update(host_window(att, t0, t1))
+    out.update(host_window(att, t0, t_stop))   # dispatch window, same as the disk phase
     block_rows = [{'block': b, 'txAll': per_block_all[b], 'txMeasured': len(blocks[b]),
                    'interior': b in interior,
-                   'commitMs': commit[b], 'batchOpenMs': last_start[b] - first_start[b],
+                   'responseMs': respond[b], 'startSpanMs': last_start[b] - first_start[b],
                    'minLatencyMs': min(r['connectorLatencyMs'] for r in blocks[b]),
                    'maxLatencyMs': max(r['connectorLatencyMs'] for r in blocks[b])} for b in nums]
     return out, block_rows
@@ -199,7 +208,8 @@ def main():
                              clientFailed=int(r['clientFailed']), peerConverged=r['peerConverged'],
                              sendTPS=float(r['actualSendRateTPS']), throughputTPS=float(r['clientSuccessThroughputTPS']),
                              latencyMeanMs=float(r['latencyMeanMs']), latencyP95Ms=float(r['latencyP95Ms']),
-                             latencyMaxS=float(r['nativeMaxLatencySeconds']), pendingFraction=float(r['pendingFraction']),
+                             latencyMaxS=float(r['nativeMaxLatencySeconds']), pendingAtStop=int(r['pendingAtDispatchStop']),
+                             pendingFraction=float(r['pendingFraction']),
                              drainS=float(r['drainSeconds']), temporalGrowth=float(r['temporalGrowth']),
                              chaincodeCpuMsPerTx=float(r['chaincodeCpuMsPerAttemptEstimate']),
                              networkCpuMsPerTx=float(r['networkCpuMsPerAttemptEstimate']),
@@ -223,7 +233,8 @@ def main():
                          clientFailed=int(r['clientFailed']), peerConverged=r['peerConverged'],
                          sendTPS=float(r['actualSendRateTPS']), throughputTPS=float(r['clientSuccessThroughputTPS']),
                          latencyMeanMs=float(r['latencyMeanMs']), latencyP95Ms=float(r['latencyP95Ms']),
-                         latencyMaxS=float(r['nativeMaxLatencySeconds']), pendingFraction=float(r['pendingFraction']),
+                         latencyMaxS=float(r['nativeMaxLatencySeconds']), pendingAtStop=int(r['pendingAtDispatchStop']),
+                         pendingFraction=float(r['pendingFraction']),
                          drainS=float(r['drainSeconds']), temporalGrowth=float(r['temporalGrowth']),
                          chaincodeCpuMsPerTx=float(r['chaincodeCpuMsPerAttemptEstimate']),
                          networkCpuMsPerTx=float(r['networkCpuMsPerAttemptEstimate']),
@@ -245,7 +256,8 @@ def main():
             if k not in keys: keys.append(k)
     with open(os.path.join(a.out, 'per_run_caliper_final.csv'), 'w', newline='') as fh:
         w = csv.DictWriter(fh, fieldnames=keys); w.writeheader()
-        for r in runs: w.writerow({k: f(r.get(k)) if isinstance(r.get(k), float) else r.get(k, '') for k in keys})
+        for r in runs: w.writerow({k: f(r.get(k), 6 if k == 'pendingFraction' else 3)
+                                   if isinstance(r.get(k), float) else r.get(k, '') for k in keys})
     with open(os.path.join(a.out, 'per_block_caliper_final.csv'), 'w', newline='') as fh:
         w = csv.DictWriter(fh, fieldnames=list(blocks_out[0])); w.writeheader(); w.writerows(blocks_out)
 
@@ -261,8 +273,8 @@ def main():
             c = {'profile': prof, 'targetTPS': tps, 'source': rs[0]['source'], 'runs': len(rs),
                  'pass': sum(r['screeningPass'] for r in rs)}
             for k in ['throughputTPS', 'latencyMeanMs', 'latencyP95Ms', 'latencyMaxS', 'pendingFraction',
-                      'drainS', 'batchWaitMeanMs', 'afterBatchMeanMs', 'batchWaitSharePct',
-                      'commitIntervalMedianS', 'txPerBlockInteriorMean', 'chaincodeCpuMsPerTx',
+                      'drainS', 'startOffsetMeanMs', 'remainingMeanMs', 'startOffsetSharePct',
+                      'blockResponseIntervalMeanS', 'txPerBlockInteriorMean', 'chaincodeCpuMsPerTx',
                       'networkCpuMsPerTx', 'networkCores', 'hostCpuBusyPct', 'diskBusyMeanPct',
                       'cohortGrowthLastFirst']:
                 v = agg(k)
@@ -276,7 +288,8 @@ def main():
             if k not in ck: ck.append(k)
     with open(os.path.join(a.out, 'per_cell_caliper_final.csv'), 'w', newline='') as fh:
         w = csv.DictWriter(fh, fieldnames=ck); w.writeheader()
-        for c in cells: w.writerow({k: f(c.get(k)) if isinstance(c.get(k), float) else c.get(k, '') for k in ck})
+        for c in cells: w.writerow({k: f(c.get(k), 6 if k.startswith('pendingFraction') else 3)
+                                    if isinstance(c.get(k), float) else c.get(k, '') for k in ck})
 
     # summaries
     f2 = [r for r in runs if r['source'] == 'FIG2']
@@ -285,7 +298,8 @@ def main():
     summ = {'figure2': {}, 'figure1': {}, 'slopes': {}, 'orderEffects': {}}
     S = summ['figure2']
     S['runs'] = len(f2); S['pass'] = sum(r['screeningPass'] for r in f2)
-    S['nonPass'] = [(r['profile'], r['targetTPS'], r['slot'], r['failedChecks'], r['pendingFraction']) for r in f2 if not r['screeningPass']]
+    S['nonPass'] = [(r['profile'], r['targetTPS'], r['slot'], r['failedChecks'], r['pendingAtStop'],
+                     r['attempted'], r['pendingFraction']) for r in f2 if not r['screeningPass']]
     S['measuredTx'] = sum(r['measuredTx'] for r in f2)
     S['validExactlyOnce'] = sum(r['validExactlyOnce'] for r in f2)
     S['ledgerInvalid'] = sum(r['ledgerInvalid'] for r in f2)
@@ -296,12 +310,12 @@ def main():
     S['configurationHashes'] = sorted(set(r['configurationHash'] for r in f2))
     S['blocksAtMaxMessageCount'] = sum(r['blocksAtMaxMessageCount'] for r in f2)
     S['blocksWithMeasuredTx'] = sum(r['blocksWithMeasuredTx'] for r in f2)
-    for k in ['latencyMeanMs', 'latencyP95Ms', 'throughputTPS', 'commitIntervalMedianS', 'txPerBlockInteriorMean',
-              'batchWaitMeanMs', 'afterBatchMeanMs', 'batchWaitSharePct', 'hostCpuBusyPct', 'diskBusyMeanPct',
+    for k in ['latencyMeanMs', 'latencyP95Ms', 'throughputTPS', 'blockResponseIntervalMeanS', 'txPerBlockInteriorMean',
+              'startOffsetMeanMs', 'remainingMeanMs', 'startOffsetSharePct', 'hostCpuBusyPct', 'diskBusyMeanPct',
               'diskBusyMaxPct', 'cohortGrowthLastFirst', 'pendingFraction', 'drainS', 'latencyMaxS',
               'recheckMeanAbsDiffMs', 'recheckP95AbsDiffMs', 'recheckGrowthAbsDiff', 'hostIowaitPct', 'hostLoad1Max']:
         v = [r[k] for r in f2 if r.get(k) is not None]
-        S[k] = {'min': min(v), 'median': st.median(v), 'max': max(v)}
+        S[k] = {'min': min(v), 'mean': st.mean(v), 'max': max(v)}
     S['throughputOverSendMin'] = min(r['throughputTPS'] / r['sendTPS'] for r in f2)
     S['at45'] = {p: {'throughputMin': min(r['throughputTPS'] for r in f2 if r['profile'] == p and r['targetTPS'] == 45),
                      'throughputMax': max(r['throughputTPS'] for r in f2 if r['profile'] == p and r['targetTPS'] == 45)}
@@ -310,22 +324,21 @@ def main():
     T['writeRuns'] = len(f1w); T['readRuns'] = len(f1r); T['pass'] = sum(r['screeningPass'] for r in f1w + f1r)
     T['writeTx'] = sum(r['measuredTx'] for r in f1w); T['validExactlyOnce'] = sum(r['validExactlyOnce'] for r in f1w)
     T['readLatencyMeanMs'] = [r['latencyMeanMs'] for r in f1r]
-    for k in ['latencyMeanMs', 'latencyP95Ms', 'commitIntervalMedianS', 'txPerBlockInteriorMean', 'batchWaitMeanMs',
-              'afterBatchMeanMs', 'batchWaitSharePct', 'chaincodeCpuMsPerTx', 'networkCpuMsPerTx']:
+    for k in ['latencyMeanMs', 'latencyP95Ms', 'blockResponseIntervalMeanS', 'txPerBlockInteriorMean',
+              'startOffsetMeanMs', 'remainingMeanMs', 'startOffsetSharePct', 'chaincodeCpuMsPerTx',
+              'networkCpuMsPerTx']:
         v = [r[k] for r in f1w if r.get(k) is not None]
-        T[k] = {'min': min(v), 'median': st.median(v), 'max': max(v)}
+        T[k] = {'min': min(v), 'mean': st.mean(v), 'max': max(v)}
     prof_means = collections.defaultdict(list)
     for r in f1w: prof_means[r['profile']].append(r['latencyMeanMs'])
     T['perProfileMeanOfMeans'] = {p: st.mean(v) for p, v in sorted(prof_means.items())}
-    # load slopes per class (Figure 2 runs only, n = 9) and with the 25 TPS reference (n = 12)
+    # load slopes per class: Figure 2 runs only (30-45 TPS, n = 9); the 25 TPS cohort is never pooled
     for p in REPS:
         rs = [r for r in f2 if r['profile'] == p]
-        rs25 = rs + [r for r in f1w if r['profile'] == p]
         summ['slopes'][p] = {
             'meanLatency_30to45': ols([r['targetTPS'] for r in rs], [r['latencyMeanMs'] for r in rs]),
-            'afterBatch_30to45': ols([r['targetTPS'] for r in rs], [r['afterBatchMeanMs'] for r in rs]),
-            'batchWait_30to45': ols([r['targetTPS'] for r in rs], [r['batchWaitMeanMs'] for r in rs]),
-            'meanLatency_25to45_withFig1': ols([r['targetTPS'] for r in rs25], [r['latencyMeanMs'] for r in rs25]),
+            'remaining_30to45': ols([r['targetTPS'] for r in rs], [r['remainingMeanMs'] for r in rs]),
+            'startOffset_30to45': ols([r['targetTPS'] for r in rs], [r['startOffsetMeanMs'] for r in rs]),
         }
         summ['orderEffects'][p] = {
             'spearmanSequenceVsMeanLatency': spearman([r['sequenceInProfile'] for r in rs], [r['latencyMeanMs'] for r in rs]),
@@ -335,21 +348,30 @@ def main():
         mx, my = st.mean(xs), st.mean(ys)
         return sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / math.sqrt(
             sum((x - mx) ** 2 for x in xs) * sum((y - my) ** 2 for y in ys))
+    # Associations only (Pearson r), not causes. The two latency parts are left out: they are
+    # components of the latency itself, so their correlation with it is not independent evidence.
     lat = [r['latencyMeanMs'] for r in f2]
     summ['correlationsFig2'] = {k: corr([r[k] for r in f2], lat) for k in
-                                ['afterBatchMeanMs', 'batchWaitMeanMs', 'networkCpuMsPerTx', 'networkCores',
-                                 'hostCpuBusyPct', 'diskBusyMeanPct', 'targetTPS', 'commitIntervalMedianS',
+                                ['networkCpuMsPerTx', 'networkCores',
+                                 'hostCpuBusyPct', 'diskBusyMeanPct', 'targetTPS', 'blockResponseIntervalMeanS',
                                  'hostIowaitPct', 'diskReadKBps', 'diskWriteKBps', 'diskCompletionMsMean',
                                  'pswpinPerS', 'pswpoutPerS', 'pgmajfaultPerS', 'ioPressureSomeAvg10Max']}
-    # within-cell association: deviation of each run from its cell median (removes class and load)
+    # within-condition association over all 72 write runs: deviation of each run from the mean of its
+    # condition (25 TPS: profile; 30-45 TPS: profile x load), which removes class, load and cohort
     dev = collections.defaultdict(list)
-    for r in f2:
-        cell = [x for x in f2 if x['profile'] == r['profile'] and x['targetTPS'] == r['targetTPS']]
-        for k in ['latencyMeanMs', 'afterBatchMeanMs', 'diskBusyMeanPct', 'diskReadKBps', 'diskWriteKBps',
-                  'hostIowaitPct', 'pswpinPerS', 'pgmajfaultPerS', 'hostCpuBusyPct']:
-            dev[k].append(r[k] - st.median(x[k] for x in cell))
-    summ['withinCellCorrelationWithLatency'] = {k: corr(dev[k], dev['latencyMeanMs']) for k in dev
-                                                if k != 'latencyMeanMs' and st.pstdev(dev[k]) > 0}
+    w72 = f2 + f1w
+    for r in w72:
+        cell = [x for x in w72 if x['source'] == r['source'] and x['profile'] == r['profile']
+                and x['targetTPS'] == r['targetTPS']]
+        for k in ['latencyMeanMs', 'diskCompletionMsMean', 'hostIowaitPct', 'diskBusyMeanPct', 'diskWriteKBps',
+                  'diskReadKBps', 'hostCpuBusyPct', 'pswpinPerS', 'pgmajfaultPerS']:
+            dev[k].append(r[k] - st.mean(x[k] for x in cell))
+    summ['withinConditionCorrelationWithLatency72'] = {k: corr(dev[k], dev['latencyMeanMs']) for k in dev
+                                                       if k != 'latencyMeanMs' and st.pstdev(dev[k]) > 0}
+    summ['withinConditionLatencySpreadMaxS'] = max(
+        (max(x['latencyMeanMs'] for x in c) - min(x['latencyMeanMs'] for x in c)) / 1000
+        for c in [[x for x in w72 if (x['source'], x['profile'], x['targetTPS']) == key]
+                  for key in sorted({(x['source'], x['profile'], x['targetTPS']) for x in w72})])
     with open(os.path.join(a.out, 'ringkasan_caliper_final.json'), 'w') as fh:
         json.dump(summ, fh, indent=1, sort_keys=True)
     print(json.dumps(summ, indent=1, sort_keys=True))

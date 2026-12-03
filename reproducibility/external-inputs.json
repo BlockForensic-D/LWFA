@@ -120,6 +120,24 @@
       "url": "https://drive.google.com/file/d/1fV5BNkzNycRq_dsn46NT4UFthN4TXinm/view",
       "verification": "BYTES_HASHED_DURING_PREPARATION",
       "usage": "Replacement bytes only; deployment not executed."
+    },
+    {
+      "filename": "LWFA_Gambar3_r4_20261104.zip",
+      "drive_id": "1SOXbZXxNU6Mn76n68PEmWqUiBvSpvfte",
+      "url": "https://drive.google.com/file/d/1SOXbZXxNU6Mn76n68PEmWqUiBvSpvfte/view",
+      "size_bytes": 2708830,
+      "sha256": "0c893ebf0c4feb199c342d48162e3fd768fdc195e706d6825fc956aaecb341bb",
+      "verification": "BYTES_HASHED",
+      "role": "SOURCE_OF_REPOSITORY_FIGURE_ARTIFACTS"
+    },
+    {
+      "filename": "Figure-caliper.zip",
+      "drive_id": "1HYw9xjrRF7uisJNztkxSzpczGcOOPccK",
+      "url": "https://drive.google.com/file/d/1HYw9xjrRF7uisJNztkxSzpczGcOOPccK/view",
+      "size_bytes": 698786,
+      "sha256": "eff36cdc9670fe5b9f47f0df5244cdc848ba4663a6178800d81d9a36a19c3d26",
+      "verification": "BYTES_HASHED",
+      "role": "SOURCE_OF_REPOSITORY_FIGURE_ARTIFACTS"
     }
   ]
 }

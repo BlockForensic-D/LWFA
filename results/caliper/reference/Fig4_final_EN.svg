@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="241pt" height="190pt" viewBox="0 0 241 190" font-family="&apos;Liberation Sans&apos;, Arial, Helvetica, sans-serif" role="img">
+<title>Fig. 4. Write latency at 25 TPS, twelve write profiles, every run</title>
+<desc></desc>
+<defs>
+</defs>
+  <g id="Legend">
+    <rect x="6" y="3.4" width="8" height="4.4" fill="#1D5AA6" stroke="none"/>
+    <text x="16.5" y="9" font-size="7" fill="#0B0B0B">mean latency per run</text>
+    <path d="M92.76,4.52 L94.84,6.6 L92.76,8.68 L90.68,6.6 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <text x="97.26" y="9" font-size="7" fill="#0B0B0B">p95 per run</text>
+  </g>
+  <g id="Group_bands">
+    <path d="M13,15.6 L13,83.4" fill="none" stroke="#8D8B84" stroke-width="0.8" stroke-linejoin="round"/>
+    <text x="8.5" y="51.95" font-size="7" fill="#3A3936" text-anchor="middle" font-weight="bold" transform="rotate(-90 8.5 49.5)">M1</text>
+    <rect x="17" y="88.1" width="220" height="35.3" fill="#F7F6F2" stroke="none"/>
+    <path d="M13,89.1 L13,122.4" fill="none" stroke="#8D8B84" stroke-width="0.8" stroke-linejoin="round"/>
+    <text x="8.5" y="108.2" font-size="7" fill="#3A3936" text-anchor="middle" font-weight="bold" transform="rotate(-90 8.5 105.75)">M2</text>
+    <path d="M13,128.1 L13,161.4" fill="none" stroke="#8D8B84" stroke-width="0.8" stroke-linejoin="round"/>
+    <text x="8.5" y="147.2" font-size="7" fill="#3A3936" text-anchor="middle" font-weight="bold" transform="rotate(-90 8.5 144.75)">M3</text>
+  </g>
+  <g id="Axes">
+    <path d="M106,164 L106,13" fill="none" stroke="#E3E1DC" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M141.83,164 L141.83,13" fill="none" stroke="#E3E1DC" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M177.67,164 L177.67,13" fill="none" stroke="#E3E1DC" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M213.5,164 L213.5,13" fill="none" stroke="#E3E1DC" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M106,164 L235,164" fill="none" stroke="#0B0B0B" stroke-width="0.6" stroke-linejoin="round"/>
+    <path d="M106,164 L106,13" fill="none" stroke="#0B0B0B" stroke-width="0.6" stroke-linejoin="round"/>
+    <path d="M106,164 L106,166.5" fill="none" stroke="#0B0B0B" stroke-width="0.6" stroke-linejoin="round"/>
+    <text x="106" y="174" font-size="7" fill="#0B0B0B" text-anchor="middle">0</text>
+    <path d="M141.83,164 L141.83,166.5" fill="none" stroke="#0B0B0B" stroke-width="0.6" stroke-linejoin="round"/>
+    <text x="141.83" y="174" font-size="7" fill="#0B0B0B" text-anchor="middle">1</text>
+    <path d="M177.67,164 L177.67,166.5" fill="none" stroke="#0B0B0B" stroke-width="0.6" stroke-linejoin="round"/>
+    <text x="177.67" y="174" font-size="7" fill="#0B0B0B" text-anchor="middle">2</text>
+    <path d="M213.5,164 L213.5,166.5" fill="none" stroke="#0B0B0B" stroke-width="0.6" stroke-linejoin="round"/>
+    <text x="213.5" y="174" font-size="7" fill="#0B0B0B" text-anchor="middle">3</text>
+    <text x="170.5" y="183" font-size="7.5" fill="#0B0B0B" text-anchor="middle">Write latency (s)</text>
+  </g>
+  <g id="Runs">
+    <text x="101" y="23.15" font-size="7" fill="#0B0B0B" text-anchor="end">RM-INCIDENT</text>
+    <rect x="106" y="16" width="51.66" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M157.66,17.35 L192.07,17.35" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M192.07,15.86 L193.57,17.35 L192.07,18.85 L190.58,17.35 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="19.4" width="45.73" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M151.73,20.75 L185.05,20.75" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M185.05,19.25 L186.54,20.75 L185.05,22.25 L183.55,20.75 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="22.8" width="50.94" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M156.94,24.15 L191.39,24.15" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M191.39,22.66 L192.89,24.15 L191.39,25.65 L189.9,24.15 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <text x="101" y="34.65" font-size="7" fill="#0B0B0B" text-anchor="end">RM-ARTIFACT</text>
+    <rect x="106" y="27.5" width="46.46" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M152.46,28.85 L185.76,28.85" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M185.76,27.36 L187.26,28.85 L185.76,30.35 L184.27,28.85 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="30.9" width="46.38" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M152.38,32.25 L185.84,32.25" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M185.84,30.75 L187.33,32.25 L185.84,33.74 L184.34,32.25 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="34.3" width="46.73" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M152.73,35.65 L186.16,35.65" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M186.16,34.16 L187.65,35.65 L186.16,37.14 L184.66,35.65 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <text x="101" y="46.15" font-size="7" fill="#0B0B0B" text-anchor="end">RM-EXAMINATION</text>
+    <rect x="106" y="39" width="55.45" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M161.45,40.35 L196.3,40.35" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M196.3,38.86 L197.8,40.35 L196.3,41.84 L194.81,40.35 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="42.4" width="51.2" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M157.2,43.75 L192.22,43.75" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M192.22,42.26 L193.71,43.75 L192.22,45.24 L190.72,43.75 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="45.8" width="53.52" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M159.52,47.15 L194.26,47.15" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M194.26,45.66 L195.75,47.15 L194.26,48.64 L192.76,47.15 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <text x="101" y="57.65" font-size="7" fill="#0B0B0B" text-anchor="end">RM-ANALYSIS</text>
+    <rect x="106" y="50.5" width="45.61" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M151.61,51.85 L185.3,51.85" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M185.3,50.36 L186.79,51.85 L185.3,53.34 L183.8,51.85 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="53.9" width="54.21" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M160.21,55.25 L194.65,55.25" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M194.65,53.76 L196.15,55.25 L194.65,56.74 L193.16,55.25 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="57.3" width="54.62" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M160.62,58.65 L195.62,58.65" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M195.62,57.16 L197.11,58.65 L195.62,60.14 L194.12,58.65 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <text x="101" y="69.15" font-size="7" fill="#0B0B0B" text-anchor="end">RM-FINDING</text>
+    <rect x="106" y="62" width="45.13" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M151.13,63.35 L184.65,63.35" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M184.65,61.86 L186.15,63.35 L184.65,64.84 L183.16,63.35 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="65.4" width="50.55" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M156.55,66.75 L192.22,66.75" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M192.22,65.25 L193.71,66.75 L192.22,68.25 L190.72,66.75 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="68.8" width="45.06" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M151.06,70.15 L184.44,70.15" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M184.44,68.65 L185.93,70.15 L184.44,71.64 L182.94,70.15 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <text x="101" y="80.65" font-size="7" fill="#0B0B0B" text-anchor="end">RM-REPORT</text>
+    <rect x="106" y="73.5" width="53.4" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M159.4,74.85 L194.22,74.85" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M194.22,73.35 L195.72,74.85 L194.22,76.34 L192.73,74.85 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="76.9" width="53.31" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M159.31,78.25 L193.43,78.25" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M193.43,76.75 L194.93,78.25 L193.43,79.75 L191.94,78.25 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="80.3" width="53.43" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M159.43,81.65 L193.94,81.65" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M193.94,80.15 L195.43,81.65 L193.94,83.14 L192.44,81.65 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <text x="101" y="96.65" font-size="7" fill="#0B0B0B" text-anchor="end">REVIEW-OPEN</text>
+    <rect x="106" y="89.5" width="54.51" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M160.51,90.85 L195.4,90.85" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M195.4,89.35 L196.9,90.85 L195.4,92.34 L193.91,90.85 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="92.9" width="53.96" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M159.96,94.25 L195.05,94.25" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M195.05,92.75 L196.54,94.25 L195.05,95.75 L193.55,94.25 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="96.3" width="50.07" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M156.07,97.65 L191.14,97.65" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M191.14,96.15 L192.63,97.65 L191.14,99.14 L189.64,97.65 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <text x="101" y="108.15" font-size="7" fill="#0B0B0B" text-anchor="end">PACKAGE-REGISTER</text>
+    <rect x="106" y="101" width="50.96" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M156.96,102.35 L191.5,102.35" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M191.5,100.85 L192.99,102.35 L191.5,103.84 L190,102.35 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="104.4" width="59.56" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M165.56,105.75 L201.78,105.75" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M201.78,104.25 L203.28,105.75 L201.78,107.25 L200.29,105.75 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="107.8" width="50.73" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M156.73,109.15 L191.03,109.15" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M191.03,107.65 L192.53,109.15 L191.03,110.64 L189.54,109.15 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <text x="101" y="119.65" font-size="7" fill="#0B0B0B" text-anchor="end">OBSERVATION-APPEND</text>
+    <rect x="106" y="112.5" width="47.54" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M153.54,113.85 L187.09,113.85" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M187.09,112.35 L188.59,113.85 L187.09,115.34 L185.6,113.85 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="115.9" width="57.94" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M163.94,117.25 L199.13,117.25" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M199.13,115.75 L200.63,117.25 L199.13,118.75 L197.64,117.25 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="119.3" width="57.65" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M163.65,120.65 L198.81,120.65" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M198.81,119.15 L200.3,120.65 L198.81,122.14 L197.31,120.65 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <text x="101" y="135.65" font-size="7" fill="#0B0B0B" text-anchor="end">ISSUE-RECORD</text>
+    <rect x="106" y="128.5" width="45.38" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M151.38,129.85 L184.55,129.85" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M184.55,128.35 L186.04,129.85 L184.55,131.34 L183.05,129.85 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="131.9" width="52.35" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M158.35,133.25 L192.82,133.25" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M192.82,131.75 L194.32,133.25 L192.82,134.75 L191.33,133.25 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="135.3" width="50.77" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M156.77,136.65 L191.07,136.65" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M191.07,135.16 L192.56,136.65 L191.07,138.15 L189.57,136.65 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <text x="101" y="147.15" font-size="7" fill="#0B0B0B" text-anchor="end">ISSUE-RESPOND</text>
+    <rect x="106" y="140" width="52.26" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M158.26,141.35 L192.54,141.35" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M192.54,139.85 L194.03,141.35 L192.54,142.84 L191.04,141.35 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="143.4" width="50.37" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M156.37,144.75 L190.24,144.75" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M190.24,143.25 L191.74,144.75 L190.24,146.25 L188.75,144.75 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="146.8" width="60.5" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M166.5,148.15 L203.32,148.15" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M203.32,146.66 L204.82,148.15 L203.32,149.65 L201.83,148.15 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <text x="101" y="158.65" font-size="7" fill="#0B0B0B" text-anchor="end">ISSUE-DISPOSE</text>
+    <rect x="106" y="151.5" width="51.34" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M157.34,152.85 L192.07,152.85" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M192.07,151.35 L193.57,152.85 L192.07,154.34 L190.58,152.85 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="154.9" width="45.95" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M151.95,156.25 L185.33,156.25" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M185.33,154.75 L186.83,156.25 L185.33,157.75 L183.84,156.25 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+    <rect x="106" y="158.3" width="51.64" height="2.7" fill="#1D5AA6" stroke="none"/>
+    <path d="M157.64,159.65 L192.07,159.65" fill="none" stroke="#BDBAB3" stroke-width="0.4" stroke-linejoin="round"/>
+    <path d="M192.07,158.16 L193.57,159.65 L192.07,161.15 L190.58,159.65 Z" fill="#D4581F" stroke="#D4581F" stroke-width="0.8" stroke-linejoin="round"/>
+  </g>
+</svg>

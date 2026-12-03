@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
-"""Gambar 3 LWFA: (a) waktu replay dan T3 terhadap jumlah blok, (b) byte blok per transaksi.
+"""Figure 3: verifier timing versus block count and block bytes per transaction.
 
-Hanya pustaka standar Python 3 (diuji pada 3.11). Membaca empat berkas
-keluaran analisis A2/A3 dari arsip lab hasil_final_lab_20261008.zip, memeriksa
-hash dan angka kuncinya, lalu menulis SVG versi Indonesia dan Inggris serta
-tabel angka yang diplot.
+Validates four pinned CSV/JSON inputs and writes English and Indonesian SVGs,
+plot tables, and the replay OLS fit with its mean-response confidence interval.
+Uses the Python standard library.
 
-Pemakaian: python3 plot_gambar3.py DIR_INPUT DIR_OUTPUT
-Keluar 0 bila semua pemeriksaan lulus, 2 bila ada yang gagal.
+Usage: python3 plot_gambar3.py INPUT_DIR OUTPUT_DIR
+Exit status: 0 on success, 2 on validation failure.
 """
 import csv, hashlib, json, math, os, sys
 
@@ -15,14 +14,14 @@ EXPECTED_SHA256 = {
     'snapshots.csv': '8745ddedabaa599bca3778f90fa83299ba30649454670172680a6aa67293eb49',
     'rows.csv': '9c32663e775edd050f4b2347aff6328c787c786fb12916fdcef8e3a48d7f1706',
     'fits.json': '0960225a84e47981801a397c061f8bd03daf09cea6077136a7c6fe45ccbfb90e',
-    'blocks.csv': '57a5fee08e42d23ca79b162e8a651b062984b818fbc5d0318c9749d72542bf84',
+    'blocks.csv': 'bc4b1d80462dd4eb08d00ff821de50f4956f58e4bc9b713ebbb380dfdf29efca',
 }
 CAMPAIGN_PREFIX = 'SR-pc20261002T014736'
 COMPONENTS = ['certificates', 'signatures', 'request_args', 'write_values', 'write_keys',
               'reads', 'response_payload', 'events', 'config', 'framing_other']
 OTHER = ['signatures', 'write_keys', 'reads', 'response_payload', 'events', 'config', 'framing_other']
 
-# Warna: urutan kategorikal tervalidasi (skrip validate_palette, latar putih).
+# Categorical colors on a white background.
 C_REPLAY, C_T3 = '#2a78d6', '#eb6834'
 C_CERT, C_WV, C_ARGS, C_OTHER = '#4a3aa7', '#1baf7a', '#eda100', '#898781'
 C_HATCH = '#0b6b48'
@@ -114,7 +113,7 @@ def text(x, y, t, size=8, anchor='start', weight='normal', fill=INK, rotate=None
 def load(indir):
     for name, want in EXPECTED_SHA256.items():
         got = sha256(os.path.join(indir, name))
-        check(got == want, f'SHA-256 {name} = {got[:12]}… sesuai arsip lab 20261008')
+        check(got == want, f'SHA-256 {name} = {got[:12]}… sesuai ' + ('A3 v1.2.1 (koreksi 20261104)' if name == 'blocks.csv' else 'arsip lab 20261008'))
     with open(os.path.join(indir, 'fits.json'), encoding='utf-8') as f:
         fits = json.load(f)
     with open(os.path.join(indir, 'snapshots.csv'), newline='', encoding='utf-8') as f:
@@ -184,7 +183,7 @@ def analyse(fits, snaps, rows, blocks):
     mn, mx = min(int(b['fileBytes']) for b in blocks), max(int(b['fileBytes']) for b in blocks)
     check(mn == 10415 and mx == 32369, f'A3: rentang {mn / 1000:.1f}–{mx / 1000:.1f} kB')
     dup = [int(b['duplicateValueBytesExtraCopies']) for b in blocks]
-    check(sum(dup) == 460656 and sum(1 for d in dup if d) == 207, f'A3: salinan ganda {sum(dup)} B pada {sum(1 for d in dup if d)} transaksi')
+    check(sum(dup) == 460740 and sum(1 for d in dup if d) == 207, f'A3: salinan ganda {sum(dup)} B pada {sum(1 for d in dup if d)} transaksi')
 
     def group(bs, name):
         n = len(bs)
@@ -207,7 +206,7 @@ def analyse(fits, snaps, rows, blocks):
 def svg_figure(pa, pb, lang):
     L = LABELS[lang]
     dec = L['dec']
-    W, H = 516.0, 196.0  # pt; lebar dua kolom IEEE (7,16 in)
+    W, H = 516.0, 196.0  # Figure dimensions in points.
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}pt" height="{H}pt" viewBox="0 0 {W} {H}" '
            f'font-family="{FONT}" role="img"><title>{esc(L["title"])}</title>',
            '<defs><pattern id="hatch" width="2.4" height="2.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
@@ -220,7 +219,7 @@ def svg_figure(pa, pb, lang):
     X = lambda v: x0 + (x1 - x0) * v / XMAX
     Y = lambda v: y1 - (y1 - y0) * v / YMAX
     out.append(text(0, 9, '(a)', 9, weight='bold'))
-    # legenda di atas area plot
+    # Legend above the plotting area.
     ly = 9
     out.append(f'<line x1="{20:.2f}" y1="{ly - 6:.2f}" x2="{20:.2f}" y2="{ly + 0.5:.2f}" stroke="{C_REPLAY}" stroke-width="0.75"/>')
     out.append(f'<circle cx="20" cy="{ly - 2.75:.2f}" r="2.2" fill="{C_REPLAY}" stroke="#ffffff" stroke-width="0.6"/>')
@@ -232,7 +231,7 @@ def svg_figure(pa, pb, lang):
     out.append(f'<rect x="14" y="{ly3 - 5.5:.2f}" width="12" height="5.5" fill="{C_REPLAY}" fill-opacity="0.16"/>')
     out.append(f'<line x1="14" y1="{ly3 - 2.75:.2f}" x2="26" y2="{ly3 - 2.75:.2f}" stroke="{C_REPLAY}" stroke-width="1.2"/>')
     out.append(text(30, ly3, L['leg_fit'], 8))
-    # grid dan sumbu
+    # Grid and axes.
     for v in (0, 50, 100, 150, 200):
         out.append(f'<line x1="{x0:.2f}" y1="{Y(v):.2f}" x2="{x1:.2f}" y2="{Y(v):.2f}" stroke="{GRID if v else AXIS}" stroke-width="{0.5 if v else 0.6}"/>')
         out.append(text(x0 - 3, Y(v) + 2.8, str(v), 8, 'end', fill=INK2))
@@ -241,7 +240,7 @@ def svg_figure(pa, pb, lang):
         out.append(text(X(v), y1 + 11, str(v), 8, 'middle', fill=INK2))
     out.append(text((x0 + x1) / 2, y1 + 23, L['a_x'], 8, 'middle'))
     out.append(text(9, (y0 + y1) / 2, L['a_y'], 8, 'middle', rotate=-90))
-    # pita CI dan garis OLS (hanya dalam rentang teramati)
+    # OLS fit and confidence band within the observed range.
     bd = pa['fit']['band']
     poly = ' '.join(f'{X(p["blocks"]):.2f},{Y(p["hi_ms"]):.2f}' for p in bd) + ' ' + \
            ' '.join(f'{X(p["blocks"]):.2f},{Y(p["lo_ms"]):.2f}' for p in reversed(bd))
@@ -262,7 +261,7 @@ def svg_figure(pa, pb, lang):
     KMAX = 35.0
     BX = lambda v: bx0 + (bx1 - bx0) * v / KMAX
     out.append(text(264, 9, '(b)', 9, weight='bold'))
-    # legenda tiga baris, urut seperti segmen dari kiri ke kanan
+    # Legend order follows the stacked segments.
     legend = [[(C_CERT, L['leg_cert']), (C_WV, L['leg_wv'])],
               [('url(#hatch)', L['leg_dup']), (C_ARGS, L['leg_args'])],
               [(C_OTHER, L['leg_other'])]]
@@ -270,7 +269,7 @@ def svg_figure(pa, pb, lang):
         for (col, lab), x in zip(items, (284.0, 392.0)):
             out.append(f'<rect x="{x:.2f}" y="{row_y - 6.2:.2f}" width="7" height="7" fill="{col}"/>')
             out.append(text(x + 10, row_y, lab, 8))
-    # baris
+    # Operation rows.
     rowsb = pb
     top, pitch, th = 40.0, 12.6, 8.0
     ycur = top

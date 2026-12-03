@@ -1,0 +1,44 @@
+{
+  "format": "LWFA_FIGURE_SOURCES_1",
+  "figures": [
+    {
+      "figure": 3,
+      "script": "evaluation/reporting/figure3/plot_gambar3.py",
+      "inputs": "results/figure3/input",
+      "reference": "results/figure3/reference/gambar3_en.svg",
+      "archive": "LWFA_Gambar3_r4_20261104.zip",
+      "archiveSHA256": "0c893ebf0c4feb199c342d48162e3fd768fdc195e706d6825fc956aaecb341bb",
+      "archiveScript": "LWFA_Gambar3_r4_20261104/plot_gambar3.py",
+      "archiveScriptSHA256": "4407f6fa46cad9bd53ea21ffedfdac3f86654f98813679f8bc78180ccf67475f",
+      "referencePDFInSource": "LWFA_Gambar3_r4_20261104/hasil_20261104T023327Z/gambar3_en.pdf",
+      "referencePDFSHA256": "929582948945da9f0cc24abb554208e8c3b8934fe1d8aa860f10867d0b3de62e",
+      "blockInventoryRows": 400,
+      "selectedCampaignTransactions": 374,
+      "duplicateValueBytesExtraCopies": 460740
+    },
+    {
+      "figure": 4,
+      "script": "evaluation/reporting/caliper/gambar5_final_en.py",
+      "input": "results/caliper/per_run_caliper_final.csv",
+      "reference": "results/caliper/reference/Fig4_final_EN.svg",
+      "archive": "Figure-caliper.zip",
+      "archiveSHA256": "eff36cdc9670fe5b9f47f0df5244cdc848ba4663a6178800d81d9a36a19c3d26",
+      "archiveScript": "gambar5_final_en.py",
+      "archiveScriptSHA256": "8789ae7c89f9c7e8d442ea3104d9132ce5c0abbbe24785d9b064790baf162c58",
+      "archiveReference": "hasil_r6/gambar/Fig4_final_EN.svg"
+    },
+    {
+      "figure": 5,
+      "script": "evaluation/reporting/caliper/gambar5_final_en.py",
+      "input": "results/caliper/per_run_caliper_final.csv",
+      "reference": "results/caliper/reference/Fig5_final_EN.svg",
+      "archive": "Figure-caliper.zip",
+      "archiveSHA256": "eff36cdc9670fe5b9f47f0df5244cdc848ba4663a6178800d81d9a36a19c3d26",
+      "archiveScript": "gambar5_final_en.py",
+      "archiveScriptSHA256": "8789ae7c89f9c7e8d442ea3104d9132ce5c0abbbe24785d9b064790baf162c58",
+      "archiveReference": "hasil_r6/gambar/Fig5_final_EN.svg"
+    }
+  ],
+  "scriptRelationship": "Plotting and analysis code follows the source archives; explanatory comments and module docstrings are edited without changes to executable statements.",
+  "scope": "Recorded-data figure and summary regeneration. Source archive checksums identify inputs; they do not establish independent scientific validation."
+}

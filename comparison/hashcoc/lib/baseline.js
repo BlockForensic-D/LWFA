@@ -66,7 +66,7 @@ function assessHashCoC(options) {
     check(manifest.issueEvents.every(e=>['ISSUE_RESPONSE','ISSUE_DISPOSITION'].includes(e.kind)),'ISSUE_EVENT_KIND_MISMATCH');
     check(manifest.materials.some(e=>same(m.materialRef(e),request.body.targetRef)),'TARGET_VERSION_NOT_SUPPLIED','binding');
     // Coverage is checked only for blobs belonging to SUPPLIED material records.
-    // We deliberately do not infer which material dependencies or issues must be present.
+    // Required material dependencies and issues are not inferred.
     const want=P.blobItems(manifest.materials),paths=new Set();
     check(manifest.suppliedFiles.length===want.length,'DECLARED_BLOB_COVERAGE_MISMATCH');
     for(const item of want) {
