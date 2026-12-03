@@ -1,0 +1,221 @@
+{
+ "format": "LWFA_BENCH_SUMMARY_3",
+ "runID": "lwfa-v2.2-20261005T185348Z-840a665b",
+ "harnessVersion": "2.2",
+ "rawSHA256": "3fab91d59eace0da1344f0d421da61d1424c864e4025fe1cadfa4a317a7014f2",
+ "provider": {
+  "kind": "REAL",
+  "file": "scripts/lib/bench_provider_real.js",
+  "sha256": "3436e6e3213b7f1adacc4ec2c62117f0315f7c1e4a5801919f69bb1b910032e1",
+  "override": false
+ },
+ "preflightBinding": "setiap sampel WARMUP dan MEASURED: resultSignature == expectedSignature == signature preflight untuk (rowID, checker) atau (snapshotKey, REPLAY)",
+ "quantileMethod": "Hyndman-Fan type 7 (linear; R quantile type 7 / numpy linear)",
+ "numericPolicy": {
+  "id": "LWFA_EXACT_RATIONAL_HALF_EVEN_6DP_1",
+  "rule": "elapsedNs integer; quantile type 7, median, sum, selisih, dan rasio dihitung eksak dengan fractions.Fraction; satu-satunya pembulatan pada serialisasi: half-to-even ke 6 desimal",
+  "reason": "ringkasan identik byte-per-byte pada setiap Python yang didukung (>= 3.8); Python 3.12 mengubah algoritma sum() untuk float",
+  "supersedes": "LWFA_BENCH_SUMMARY_2 (float; dapat berbeda 1 ns pada digit terakhir antar versi Python)"
+ },
+ "samples": {
+  "measured": 6270,
+  "rows": 37,
+  "profiles": [
+   "T0",
+   "T1",
+   "HB",
+   "T2",
+   "T3"
+  ],
+  "snapshots": 24,
+  "reps": 30,
+  "warmupExcluded": 3
+ },
+ "perProfileAcrossRows": {
+  "T0": {
+   "units": 37,
+   "medianOfMedians_ms": "3.193252",
+   "q1_ms": "3.137084",
+   "q3_ms": "3.393174",
+   "min_ms": "2.993832",
+   "max_ms": "4.058045",
+   "sumOfMedians_ms": "121.591154"
+  },
+  "T1": {
+   "units": 37,
+   "medianOfMedians_ms": "14.923724",
+   "q1_ms": "12.715988",
+   "q3_ms": "15.216295",
+   "min_ms": "2.908813",
+   "max_ms": "15.682320",
+   "sumOfMedians_ms": "496.108946"
+  },
+  "HB": {
+   "units": 37,
+   "medianOfMedians_ms": "26.724500",
+   "q1_ms": "18.630182",
+   "q3_ms": "27.038606",
+   "min_ms": "8.777086",
+   "max_ms": "29.746608",
+   "sumOfMedians_ms": "841.978409"
+  },
+  "T2": {
+   "units": 37,
+   "medianOfMedians_ms": "60.006025",
+   "q1_ms": "45.675637",
+   "q3_ms": "66.122257",
+   "min_ms": "1.035922",
+   "max_ms": "70.493932",
+   "sumOfMedians_ms": "1962.060055"
+  },
+  "T3": {
+   "units": 37,
+   "medianOfMedians_ms": "115.517314",
+   "q1_ms": "86.730957",
+   "q3_ms": "122.356084",
+   "min_ms": "59.083877",
+   "max_ms": "211.139123",
+   "sumOfMedians_ms": "4056.337834"
+  },
+  "REPLAY": {
+   "units": 24,
+   "medianOfMedians_ms": "71.502638",
+   "q1_ms": "47.714643",
+   "q3_ms": "96.466262",
+   "min_ms": "16.744852",
+   "max_ms": "125.287476",
+   "sumOfMedians_ms": "1705.351494"
+  }
+ },
+ "pairedVsHB": {
+  "T2": {
+   "deltaMedian_ms": {
+    "n": 37,
+    "median": "35.494451",
+    "q1": "27.066165",
+    "q3": "39.545057",
+    "min": "-7.741164",
+    "max": "42.733260"
+   },
+   "perRowRatio": {
+    "n": 37,
+    "median": "2.457909",
+    "q1": "2.336632",
+    "q3": "2.528826",
+    "min": "0.118026",
+    "max": "3.194087"
+   },
+   "ratioOfSumsOfMedians": "2.330297",
+   "rowsUsed": [
+    "SR-00/normal",
+    "SR-01/positive-control",
+    "SR-01/substituted-byte",
+    "SR-02/revised-basis-control",
+    "SR-03/wrong-version",
+    "SR-03/correct-version",
+    "SR-04/omitted-limitation",
+    "SR-04/limitation-control",
+    "SR-05/omitted-challenge",
+    "SR-05/history-control",
+    "SR-05/omitted-observation",
+    "SR-06/shared-source",
+    "SR-07/response-history",
+    "SR-08/disposition-history",
+    "SR-09/historical-control",
+    "SR-09/stale-checkpoint",
+    "SR-09/current-checkpoint",
+    "SR-09/historical-replay",
+    "SR-10/availability-control",
+    "SR-10/missing-bytes",
+    "SR-11/unrelated-branch",
+    "SR-12/determinism-first",
+    "SR-12/determinism-second",
+    "SR-13/sr13-stale-package-assessment",
+    "SR-13/sr13-fresh-package-assessment",
+    "SR-13b/sr13b-current",
+    "SR-13b/sr13b-omission",
+    "SR-13b/sr13b-historical-control",
+    "SR-14/sr14-v2-package-assessment",
+    "SR-14/sr14-disposed-control",
+    "SR-14b/sr14b-v3-package-assessment",
+    "SR-16/sr16-prior-package-assessment",
+    "SR-16/sr16-unresolved",
+    "SR-16/sr16-omission-sr16-prior-request",
+    "SR-16/sr16-omission-sr16-prior-observation",
+    "SR-16/sr16-omission-sr16-prior-review-challenge",
+    "SR-16/sr16-disposed-control"
+   ]
+  },
+  "T3": {
+   "deltaMedian_ms": {
+    "n": 37,
+    "median": "89.047850",
+    "q1": "68.911680",
+    "q3": "95.943308",
+    "min": "50.306791",
+    "max": "181.392516"
+   },
+   "perRowRatio": {
+    "n": 37,
+    "median": "4.646541",
+    "q1": "4.346345",
+    "q3": "5.357625",
+    "min": "3.045207",
+    "max": "7.097923"
+   },
+   "ratioOfSumsOfMedians": "4.817627",
+   "rowsUsed": [
+    "SR-00/normal",
+    "SR-01/positive-control",
+    "SR-01/substituted-byte",
+    "SR-02/revised-basis-control",
+    "SR-03/wrong-version",
+    "SR-03/correct-version",
+    "SR-04/omitted-limitation",
+    "SR-04/limitation-control",
+    "SR-05/omitted-challenge",
+    "SR-05/history-control",
+    "SR-05/omitted-observation",
+    "SR-06/shared-source",
+    "SR-07/response-history",
+    "SR-08/disposition-history",
+    "SR-09/historical-control",
+    "SR-09/stale-checkpoint",
+    "SR-09/current-checkpoint",
+    "SR-09/historical-replay",
+    "SR-10/availability-control",
+    "SR-10/missing-bytes",
+    "SR-11/unrelated-branch",
+    "SR-12/determinism-first",
+    "SR-12/determinism-second",
+    "SR-13/sr13-stale-package-assessment",
+    "SR-13/sr13-fresh-package-assessment",
+    "SR-13b/sr13b-current",
+    "SR-13b/sr13b-omission",
+    "SR-13b/sr13b-historical-control",
+    "SR-14/sr14-v2-package-assessment",
+    "SR-14/sr14-disposed-control",
+    "SR-14b/sr14b-v3-package-assessment",
+    "SR-16/sr16-prior-package-assessment",
+    "SR-16/sr16-unresolved",
+    "SR-16/sr16-omission-sr16-prior-request",
+    "SR-16/sr16-omission-sr16-prior-observation",
+    "SR-16/sr16-omission-sr16-prior-review-challenge",
+    "SR-16/sr16-disposed-control"
+   ]
+  }
+ },
+ "combinedEstimate": {
+  "file": "bench_combined_estimate.csv",
+  "label": "ESTIMASI_GABUNGAN_DARI_FASE_TERPISAH",
+  "definition": "per baris dan rep: waktu replay-plus-identity snapshot baris itu pada rep yang sama + waktu checker; statistik dihitung atas jumlah per pasangan",
+  "amortisation": "tidak diamortisasi: setiap baris dihitung dengan satu replay penuh, walau 37 baris berbagi 24 snapshot"
+ },
+ "interpretation": [
+  "IQR per baris = variasi pengukuran dalam workload yang sama.",
+  "Sebaran median antarbaris = heterogenitas ukuran/jalur asesmen, bukan ketidakpastian dari 37 kasus independen.",
+  "Rasio jumlah median (sum_row median T / sum_row median HB) berbeda dari rasio median global; keduanya tidak boleh dipertukarkan.",
+  "T3 v0.8.1 memanggil D.assess dua kali pada baris dengan presented disclosure (5 baris); biaya adalah biaya implementasi, bukan batas bawah kewajiban PCC.",
+  "Bukan biaya tulis Fabric, jaringan, konsensus, atau eksekusi tool; tidak digabung dengan Figure 1/2."
+ ]
+}

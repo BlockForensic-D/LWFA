@@ -1,0 +1,383 @@
+{
+ "format": "LWFA_A2_VERIFICATION_SCALING_2",
+ "status": "PASS",
+ "reasons": [],
+ "interpretation": "Hubungan deskriptif dalam rentang 44-400 blok pada satu run bench. Tidak tumbuh yang terdeteksi pada checker bukan bukti biaya konstan: jalur T3 juga memuat langkah yang linear terhadap jumlah header (checkpoint.js headers.forEach, package.js headers.find).",
+ "inputs": {
+  "benchRunID": "lwfa-v2.2-20261005T185348Z-840a665b",
+  "runReceiptSHA256": "27846d1eb00b3a7cd20a32df4a213e19d066a449a12e68a73a2228c8a9bd0135",
+  "inputLockDigest": "38db36d826a0a140ff6e794fe1f3ca6d4e67ebf4e93b35bf68474717f13cd255",
+  "benchFiles": {
+   "bench_raw.csv": "3fab91d59eace0da1344f0d421da61d1424c864e4025fe1cadfa4a317a7014f2",
+   "bench_summary.csv": "006372accb51469f3d6c2cc0b3a88242c02d1646d0248d47fd0a2a9ef097869a",
+   "bench_summary.json": "6a272c0378400dd1569df6806291351b9c7f11931cb6e7389a016c30d5a92ec1",
+   "bench_env.json": "f1bc7edb27382884ac63997f4c9eea6ed8d0d308c9559a41b53131c140d3bcd7",
+   "bench_validation.json": "d533c08b175a35bde10fea9ec7f53c6b2aaf67f8f20d1349bab7b28223b0c41a",
+   "bench_pairwise.csv": "d97a6e7a72cbf4648885dea0829ae7dde7323ff95220f1c38da1e1b6afb1e4de",
+   "bench_combined_estimate.csv": "91f143863c39e3f8cf5e995c1bd79eb5a3a0d5d1bd0ec75ae4ce274cfc287189"
+  },
+  "harnessSHA256SUMS": "c605e9c61bb811431bb53ba350f97c36785ca538ffbc64436919a5de635edac0",
+  "a3BlocksCsvSHA256": "57a5fee08e42d23ca79b162e8a651b062984b818fbc5d0318c9749d72542bf84"
+ },
+ "campaignPrefix": "SR-pc20261002T014736",
+ "timedRegion": "REPLAY = Hist.replay + Creators.identities atas buffer blok di memori (tanpa baca disk, tanpa ambil blok dari peer); checker = satu panggilan entrypoint profil atas snapshot dan identitas yang sudah disiapkan, termasuk baca file paket. Sumber: bench_provider_real.js harness v2.2.",
+ "checks": {
+  "benchSummaryRecomputedFromRaw": true,
+  "sampleContract": {
+   "units": 209,
+   "checkerUnits": 185,
+   "replayUnits": 24,
+   "repsPerUnit": 30,
+   "warmupPerUnit": 3,
+   "measured": 6270,
+   "warmup": 627
+  },
+  "snapshots": 24,
+  "rows": 37,
+  "acquisitionHeaderHashMatchesDecodedBlock": true,
+  "snapshotBlockFilesAre0toKappa": true,
+  "snapshotBlocksInInputLock": true,
+  "snapshotBlocksIdenticalToCachePrefix": true,
+  "a3Status": "PASS",
+  "a3BoundToRun": true
+ },
+ "fits": {
+  "replay_vs_blocksReplayed": {
+   "n": 24,
+   "slope": 0.2761227381,
+   "intercept": 3.544302898,
+   "r2": 0.9866709808,
+   "slopeCI95": [
+    0.2619326229,
+    0.2903128534
+   ],
+   "slopeSE": 0.006842325813,
+   "residualSD": 3.682824266,
+   "xMin": 44,
+   "xMax": 400,
+   "tQuantile975": 2.073873068,
+   "spearman": 0.9956521739,
+   "unit": "ms per block",
+   "x": "kappa+1",
+   "y": "REPLAY median per snapshot",
+   "atObservedEnds": [
+    {
+     "blocksReplayed": 44,
+     "fitted_ms": 15.69370338,
+     "meanCI95_ms": [
+      12.44943058,
+      18.93797617
+     ],
+     "PI95_ms": [
+      7.395515566,
+      23.99189119
+     ]
+    },
+    {
+     "blocksReplayed": 400,
+     "fitted_ms": 113.9933982,
+     "meanCI95_ms": [
+      111.2916341,
+      116.6951622
+     ],
+     "PI95_ms": [
+      105.8919079,
+      122.0948884
+     ]
+    }
+   ]
+  },
+  "replay_vs_megabytesReplayed": {
+   "n": 24,
+   "slope": 18.1669681,
+   "intercept": 1.763367613,
+   "r2": 0.9861380984,
+   "slopeCI95": [
+    17.21461977,
+    19.11931642
+   ],
+   "slopeSE": 0.4592124459,
+   "residualSD": 3.755720849,
+   "xMin": 0.748794,
+   "xMax": 6.149933,
+   "tQuantile975": 2.073873068,
+   "spearman": 0.9956521739,
+   "unit": "ms per MB",
+   "x": "serialized bytes of blocks 0..kappa / 1e6",
+   "y": "REPLAY median per snapshot"
+  },
+  "T0_vs_blocksReplayed": {
+   "n": 37,
+   "slope": -0.0002192443716,
+   "intercept": 3.339310469,
+   "r2": 0.009841020059,
+   "slopeCI95": [
+    -0.0009738950468,
+    0.0005354063036
+   ],
+   "slopeSE": 0.0003717293375,
+   "residualSD": 0.2530117163,
+   "xMin": 44,
+   "xMax": 400,
+   "tQuantile975": 2.030107928,
+   "spearman": -0.3412465817,
+   "unit": "ms per block",
+   "x": "kappa+1 of the row snapshot",
+   "y": "T0 median per row"
+  },
+  "T0_vs_caseTxAtKappa": {
+   "n": 37,
+   "slope": 0.01056412245,
+   "intercept": 3.068112553,
+   "r2": 0.009688034326,
+   "slopeCI95": [
+    -0.02608695198,
+    0.04721519689
+   ],
+   "slopeSE": 0.01805375661,
+   "residualSD": 0.2530312615,
+   "xMin": 18,
+   "xMax": 26,
+   "tQuantile975": 2.030107928,
+   "spearman": -0.08407897581,
+   "unit": "ms per case tx",
+   "x": "case transactions at kappa",
+   "y": "T0 median per row"
+  },
+  "T1_vs_blocksReplayed": {
+   "n": 37,
+   "slope": -0.001913913418,
+   "intercept": 13.87156864,
+   "r2": 0.005116413854,
+   "slopeCI95": [
+    -0.0110721254,
+    0.007244298569
+   ],
+   "slopeSE": 0.004511194631,
+   "residualSD": 3.070473544,
+   "xMin": 44,
+   "xMax": 400,
+   "tQuantile975": 2.030107928,
+   "spearman": -0.4414247086,
+   "unit": "ms per block",
+   "x": "kappa+1 of the row snapshot",
+   "y": "T1 median per row"
+  },
+  "T1_vs_caseTxAtKappa": {
+   "n": 37,
+   "slope": -0.4744086025,
+   "intercept": 23.20424641,
+   "r2": 0.1332943704,
+   "slopeCI95": [
+    -0.8895227793,
+    -0.05929442566
+   ],
+   "slopeSE": 0.2044788708,
+   "residualSD": 2.865860427,
+   "xMin": 18,
+   "xMax": 26,
+   "tQuantile975": 2.030107928,
+   "spearman": -0.5630524832,
+   "unit": "ms per case tx",
+   "x": "case transactions at kappa",
+   "y": "T1 median per row"
+  },
+  "HB_vs_blocksReplayed": {
+   "n": 37,
+   "slope": -0.01841980448,
+   "intercept": 27.21426373,
+   "r2": 0.1346958065,
+   "slopeCI95": [
+    -0.03444035692,
+    -0.002399252044
+   ],
+   "slopeSE": 0.00789147819,
+   "residualSD": 5.371210285,
+   "xMin": 44,
+   "xMax": 400,
+   "tQuantile975": 2.030107928,
+   "spearman": -0.3823148659,
+   "unit": "ms per block",
+   "x": "kappa+1 of the row snapshot",
+   "y": "HB median per row"
+  },
+  "HB_vs_caseTxAtKappa": {
+   "n": 37,
+   "slope": -1.258566415,
+   "intercept": 48.74386891,
+   "r2": 0.2666379269,
+   "slopeCI95": [
+    -1.974807953,
+    -0.5423248761
+   ],
+   "slopeSE": 0.3528095864,
+   "residualSD": 4.944780004,
+   "xMin": 18,
+   "xMax": 26,
+   "tQuantile975": 2.030107928,
+   "spearman": -0.4124560916,
+   "unit": "ms per case tx",
+   "x": "case transactions at kappa",
+   "y": "HB median per row"
+  },
+  "T2_vs_blocksReplayed": {
+   "n": 37,
+   "slope": -0.0176154017,
+   "intercept": 57.29205338,
+   "r2": 0.01359761968,
+   "slopeCI95": [
+    -0.06909951851,
+    0.03386871512
+   ],
+   "slopeSE": 0.02536028558,
+   "residualSD": 17.26107878,
+   "xMin": 44,
+   "xMax": 400,
+   "tQuantile975": 2.030107928,
+   "spearman": -0.2271812025,
+   "unit": "ms per block",
+   "x": "kappa+1 of the row snapshot",
+   "y": "T2 median per row"
+  },
+  "T2_vs_caseTxAtKappa": {
+   "n": 37,
+   "slope": -2.833040741,
+   "intercept": 111.527113,
+   "r2": 0.1491313785,
+   "slopeCI95": [
+    -5.155160762,
+    -0.5109207201
+   ],
+   "slopeSE": 1.143840674,
+   "residualSD": 16.0314252,
+   "xMin": 18,
+   "xMax": 26,
+   "tQuantile975": 2.030107928,
+   "spearman": -0.4715158586,
+   "unit": "ms per case tx",
+   "x": "case transactions at kappa",
+   "y": "T2 median per row"
+  },
+  "T3_vs_blocksReplayed": {
+   "n": 37,
+   "slope": -0.01356071023,
+   "intercept": 112.9128107,
+   "r2": 0.00306157528,
+   "slopeCI95": [
+    -0.09753169322,
+    0.07041027277
+   ],
+   "slopeSE": 0.04136281713,
+   "residualSD": 28.15294973,
+   "xMin": 44,
+   "xMax": 400,
+   "tQuantile975": 2.030107928,
+   "spearman": 0.01946589196,
+   "unit": "ms per block",
+   "x": "kappa+1 of the row snapshot",
+   "y": "T3 median per row"
+  },
+  "T3_vs_caseTxAtKappa": {
+   "n": 37,
+   "slope": -1.032932484,
+   "intercept": 130.9594123,
+   "r2": 0.007531986741,
+   "slopeCI95": [
+    -5.101677994,
+    3.035813025
+   ],
+   "slopeSE": 2.004201576,
+   "residualSD": 28.08975793,
+   "xMin": 18,
+   "xMax": 26,
+   "tQuantile975": 2.030107928,
+   "spearman": 0.0755387651,
+   "unit": "ms per case tx",
+   "x": "case transactions at kappa",
+   "y": "T3 median per row"
+  }
+ },
+ "projectionExploratory": {
+  "rows": [
+   {
+    "blocksReplayed": 1000,
+    "kind": "extrapolated",
+    "xOverMaxObserved": 2.5,
+    "replayFitted_ms": 279.67,
+    "meanCI95_low_ms": 268.83,
+    "meanCI95_high_ms": 290.5,
+    "PI95_low_ms": 266.41,
+    "PI95_high_ms": 292.92
+   },
+   {
+    "blocksReplayed": 2000,
+    "kind": "extrapolated",
+    "xOverMaxObserved": 5.0,
+    "replayFitted_ms": 555.79,
+    "meanCI95_low_ms": 530.83,
+    "meanCI95_high_ms": 580.75,
+    "PI95_low_ms": 529.69,
+    "PI95_high_ms": 581.89
+   },
+   {
+    "blocksReplayed": 4096,
+    "kind": "extrapolated",
+    "xOverMaxObserved": 10.24,
+    "replayFitted_ms": 1134.54,
+    "meanCI95_low_ms": 1079.87,
+    "meanCI95_high_ms": 1189.22,
+    "PI95_low_ms": 1079.34,
+    "PI95_high_ms": 1189.75
+   }
+  ],
+  "note": "Ekstrapolasi linear di luar rentang terukur; CI = interval rerata respons, PI = interval prediksi; keduanya bergantung asumsi linearitas dan tidak menangkap kegagalan model di luar rentang."
+ },
+ "observedTop": {
+  "snapshotKey": "SR-16/sr16-disposed-control",
+  "blocksReplayed": 400,
+  "replayMedian_ms": 125.287476,
+  "rows": [
+   {
+    "rowID": "SR-16/sr16-disposed-control",
+    "T3Median_ms": 88.53793,
+    "sumOfMedians_ms": 213.825406,
+    "replayShareOfSumOfMedians": 0.5859,
+    "harnessCombinedEstimate_T3_median_ms": 224.100851
+   }
+  ],
+  "note": "jumlah median dan estimasi gabungan harness bukan latency end-to-end yang diukur dalam satu operasi"
+ },
+ "replayLimitBlocks": 4096,
+ "replayLimitArithmeticScenario": {
+  "assumptions": [
+   "satu transaksi per blok (seperti kampanye; kebiasaan lab lain belum dibuktikan)",
+   "komposisi kasus seperti kampanye",
+   "8 blok non-kasus di awal channel",
+   "guard kit: checkpoint.blockNumber < 4096; checkpoint lama tetap dapat diperiksa, tetapi snapshot hanya memuat riwayat sampai checkpoint itu"
+  ],
+  "casesFromNewChannel": {
+   "normalPath": 227,
+   "campaignMean": 196,
+   "campaignMax": 157
+  },
+  "currentHeightBlocks": 400,
+  "additionalCasesFromCurrentHeight": {
+   "normalPath": 205,
+   "campaignMean": 177,
+   "campaignMax": 142
+  }
+ },
+ "medianOfRows_ms": {
+  "T0": 3.193,
+  "T1": 14.924,
+  "HB": 26.724,
+  "T2": 60.006,
+  "T3": 115.517
+ },
+ "replayShareOfSumOfMedians": {
+  "median": 0.3686,
+  "min": 0.1256,
+  "max": 0.5859
+ },
+ "hostReference": null
+}

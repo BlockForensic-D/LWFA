@@ -1,0 +1,1125 @@
+{
+  "status": "COMPLETED",
+  "mode": "fabric",
+  "evidenceClass": "LIVE_FABRIC_SEED_AND_OFFLINE_VERIFIER_REPLAY",
+  "runID": "st301308435c8a",
+  "freezeSHA256": "f42554e44d225372aad8e11dc2a4660841e211c75db943b314420dffa83d150c",
+  "oracleSHA256": "e710dcfe61e9bd249777dde0d56ecd19402e3ede9ae1cfc8a0259117380bc6bb",
+  "inputCount": 74,
+  "expectedOutcomeMatches": 74,
+  "mismatches": [],
+  "nativeProfileCalls": 219,
+  "meaning": "Conformance to frozen authored expectations; no general detection accuracy or overall evidence acceptance.",
+  "rows": [
+    {
+      "instanceID": "ST-00-A",
+      "view": "A",
+      "branch": "main",
+      "kind": "COMPLETE_CONTROL",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-00-B",
+      "view": "B",
+      "branch": "main",
+      "kind": "COMPLETE_CONTROL",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-00-C",
+      "view": "C",
+      "branch": "main",
+      "kind": "COMPLETE_CONTROL",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-00-D",
+      "view": "D",
+      "branch": "main",
+      "kind": "COMPLETE_CONTROL",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-01-C-I",
+      "view": "C",
+      "branch": "main",
+      "kind": "PACKAGE_OMISSION",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-01-C-A0",
+      "view": "C",
+      "branch": "main",
+      "kind": "PACKAGE_OMISSION",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-01-C-P0",
+      "view": "C",
+      "branch": "main",
+      "kind": "PACKAGE_OMISSION",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-01-C-L0",
+      "view": "C",
+      "branch": "main",
+      "kind": "PACKAGE_OMISSION",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-01-D-I",
+      "view": "D",
+      "branch": "main",
+      "kind": "PACKAGE_OMISSION",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-01-D-A1",
+      "view": "D",
+      "branch": "main",
+      "kind": "PACKAGE_OMISSION",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-01-D-P1",
+      "view": "D",
+      "branch": "main",
+      "kind": "PACKAGE_OMISSION",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-01-D-A2",
+      "view": "D",
+      "branch": "main",
+      "kind": "PACKAGE_OMISSION",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-01-D-P2",
+      "view": "D",
+      "branch": "main",
+      "kind": "PACKAGE_OMISSION",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-02-D",
+      "view": "D",
+      "branch": "main",
+      "kind": "VERSION_BINDING",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-A-CFG",
+      "view": "A",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-A-I",
+      "view": "A",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-A-A0",
+      "view": "A",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-A-P0",
+      "view": "A",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-A-F1",
+      "view": "A",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-A-L0",
+      "view": "A",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-A-QA",
+      "view": "A",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-A-PKA",
+      "view": "A",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-B-CFG",
+      "view": "B",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-B-I",
+      "view": "B",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-B-A0",
+      "view": "B",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-B-P0",
+      "view": "B",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-B-F1",
+      "view": "B",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-B-L0",
+      "view": "B",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-B-QA",
+      "view": "B",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-B-PKA",
+      "view": "B",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-B-C1",
+      "view": "B",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-CFG",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-I",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-A0",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-P0",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-F1",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-L0",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-QA",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-PKA",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-C1",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-R1",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-C2",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-QB",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-PKB",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-PKB-no-I",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-PKB-no-A0",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-PKB-no-P0",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-C-PKB-no-L0",
+      "view": "C",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-CFG",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-I",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-A1",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-P1",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-A2",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-P2",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-F2",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-F1",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-L0",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-C1",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-R1",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "DOCUMENTARY_OR_ISSUE",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-QC",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-PKC",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-PKC-no-I",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-PKC-no-A1",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-PKC-no-P1",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-PKC-no-A2",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-PKC-no-P2",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-03-D-PKC-wrong-target",
+      "view": "D",
+      "branch": "main",
+      "kind": "DISCLOSURE_OMISSION",
+      "stratum": "WORKFLOW_OR_INSTRUMENTATION",
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-05-A-to-B",
+      "view": "B",
+      "branch": "main",
+      "kind": "STALE_PRESENTATION",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-08-missing-blob",
+      "view": "D",
+      "branch": "main",
+      "kind": "UNAVAILABILITY",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-08-missing-block",
+      "view": "D",
+      "branch": "main",
+      "kind": "UNAVAILABILITY",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "NOT_RUN_INPUT_UNAVAILABLE",
+        "T2.disclosureCompleteness": "NOT_RUN_INPUT_UNAVAILABLE",
+        "T3.disclosureCompleteness": "NOT_RUN_INPUT_UNAVAILABLE"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-08-missing-identities",
+      "view": "D",
+      "branch": "main",
+      "kind": "UNAVAILABILITY",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-09-D",
+      "view": "D",
+      "branch": "main",
+      "kind": "BYTE_TAMPER",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-10",
+      "view": "B10",
+      "branch": "b10",
+      "kind": "UNREGISTERED_FACT",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    },
+    {
+      "instanceID": "ST-11",
+      "view": "B11",
+      "branch": "b11",
+      "kind": "SEMANTIC_FALSEHOOD",
+      "stratum": null,
+      "mode": "fabric",
+      "scopeApplicability": {
+        "HB.disclosureCompleteness": "N/E",
+        "T2.disclosureCompleteness": "N/E",
+        "T3.disclosureCompleteness": "EVALUATED"
+      },
+      "expectedOutcomeMatched": true,
+      "errors": []
+    }
+  ]
+}

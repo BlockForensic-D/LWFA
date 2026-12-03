@@ -1,0 +1,30 @@
+{
+  "status": "EXPORTED_EVIDENCE_CONSISTENT",
+  "runID": "st301308435c8a",
+  "counts": {
+    "exportHashes": 748,
+    "originalManifestHashes": 744,
+    "recomputedMatches": 74,
+    "workerProcesses": 219,
+    "presentationProcesses": 6,
+    "records": 69,
+    "receipts": 69,
+    "snapshots": 14,
+    "headerReferences": 31388
+  },
+  "uniqueHeaderNumbers": 2275,
+  "source": {
+    "freezeSHA256": "f42554e44d225372aad8e11dc2a4660841e211c75db943b314420dffa83d150c",
+    "kitManifestSHA256": "45ce4ed4d77d45a68c928538d801deb7fb3a3a75fb4a1c7fcbcd88a37b67ec4d",
+    "hbInventorySHA256": "4c829408cb7b394d4d5f7aa215615c40c5d82c84eb85c57f3767277574871ddb",
+    "implementationSHA256": "eef30f15e707ed5103d180490618bc5b9680b173a3543e89c995f3f6539ed4d4",
+    "packaging": "RUNTIME_SUBSET_WITH_REVERSIBLE_COMMENT_EDITS"
+  },
+  "oracleSHA256": "e710dcfe61e9bd249777dde0d56ecd19402e3ede9ae1cfc8a0259117380bc6bb",
+  "limits": [
+    "Assertions recomputed from native reports; verifiers were not rerun on raw blocks.",
+    "Snapshot summary consistency is not cryptographic verification of absent block data.",
+    "Expected checkpoint is copied from the same Org3 peer checkpoint.",
+    "Package payload hashes are checked against receipts; original package manifests/blobs are not part of this export."
+  ]
+}

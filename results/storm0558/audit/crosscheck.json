@@ -1,0 +1,11 @@
+{
+  "status": "CROSSCHECK_MATCH",
+  "runID": "st301308435c8a",
+  "inputCount": 74,
+  "rawAssertionsChecked": 2069,
+  "materialSetsChecked": 219,
+  "disclosureMutationsChecked": 53,
+  "recordCommitmentsChecked": 69,
+  "operationInputHashesChecked": 69,
+  "meaning": "Separate audit implementation against the same authored oracle; not independent scenario validation."
+}
