@@ -1,0 +1,1267 @@
+{
+ "format": "LWFA_BENCH_VALIDATION_2",
+ "runID": "lwfa-v2.2-20261005T185348Z-840a665b",
+ "status": "PASS",
+ "stage": "complete",
+ "preflight": [
+  {
+   "rowID": "SR-00/normal",
+   "checker": "T0",
+   "signature": "6168ceae5e061b643f8480362ec92e7d56a67cb77f49ba9a16cad47e388ffcb6",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-00/normal",
+   "checker": "T1",
+   "signature": "557bd4167c28b01c59e9b24f0ae4c26111a6544d7b3c8878cdced85f064e55fc",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-00/normal",
+   "checker": "HB",
+   "signature": "9e0f5641f7161d0c20d1aa70788bd8300b1b1c0921c78d9358bce70a6a282396",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-00/normal",
+   "checker": "T2",
+   "signature": "e14ab5feff1ef454d1632d0318064dc7cd643f29a80dbfa9764af483d554b8a2",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-00/normal",
+   "checker": "T3",
+   "signature": "44432e8996dff43e23e4d3bab82b81e2b4a1bf34c63e9ccc613eee25725cf8ed",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-01/positive-control",
+   "checker": "T0",
+   "signature": "025b094feaceb7304c9da79b2664878346073b0609aba8d5038c48dd30aa6a34",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-01/positive-control",
+   "checker": "T1",
+   "signature": "a62e8d5defcc8f261407a5f7022a18406e4d97eec3080795d612ae305151484e",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-01/positive-control",
+   "checker": "HB",
+   "signature": "9fe5904b8228d4ff3c511a38c19aae27263172767c7014120fb22ac5cf939c40",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-01/positive-control",
+   "checker": "T2",
+   "signature": "0a921ddb7db93437872d4ff7f385e0cdcfc718fd40504043bf6217b12915afa7",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-01/positive-control",
+   "checker": "T3",
+   "signature": "f79ced397750e33cef4e4f4d59abd276ff476964670e58ef13708dcd7a293f38",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-01/substituted-byte",
+   "checker": "T0",
+   "signature": "51bab711f6742e6b0ecd1a87072d5eb560b0fde18ad75fe979d07ef80067048a",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-01/substituted-byte",
+   "checker": "T1",
+   "signature": "aa08a990ae232739d02aa2ba7cd56cc56beb29c9f2fab34f3ab03e0aabac634e",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-01/substituted-byte",
+   "checker": "HB",
+   "signature": "b23a6faf3b5c3ae1f6cfefa214dcd0504a31e88f1cf8ffc2362cc75ab1a3e0e1",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-01/substituted-byte",
+   "checker": "T2",
+   "signature": "893bd2545833ab32180b7c0385b3256818baba20a139b76aa7069b8b5003f771",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-01/substituted-byte",
+   "checker": "T3",
+   "signature": "333f8d570c09092a8b813f3c5f2aa433470eaf43f1eed8d1f9fbb6cc7a56d4ca",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-02/revised-basis-control",
+   "checker": "T0",
+   "signature": "af4195495c504d8d662dd9eec6209faff118e4850cd368c5bb0aa7fce883e4eb",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-02/revised-basis-control",
+   "checker": "T1",
+   "signature": "5c5313961f0674eff7ffb876aa0b364c464fd7d0cad181c1ef8ca3288aa065f5",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-02/revised-basis-control",
+   "checker": "HB",
+   "signature": "74d74ecffeef57ce2653dff122d83be90a9ffba3c479e406c01623ff07fcf81f",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-02/revised-basis-control",
+   "checker": "T2",
+   "signature": "98cd964dcbbf6b206664bfa7fe68e8787036365657539cc02ef3778deffa8784",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-02/revised-basis-control",
+   "checker": "T3",
+   "signature": "5acaeaf79ef87d5067c58c10bce9a458fbcf73d4fb483d987ad60518112f2b4b",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-03/wrong-version",
+   "checker": "T0",
+   "signature": "e371b378e5d9745e541b3f0a25c484298c5e297e0e41dfe8c8f434ecd3cbd961",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-03/wrong-version",
+   "checker": "T1",
+   "signature": "e4bfbf44313a044246b4f48d3fea17a3f57433361d97f54baa0b58f511a5d805",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-03/wrong-version",
+   "checker": "HB",
+   "signature": "86c987e9107c624449b9ff9c28ffea07e06afa5b452129ca4c1c4648e88444dc",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-03/wrong-version",
+   "checker": "T2",
+   "signature": "ce297a4f7b0ee58c387a81714d81bfe5d07443248fe0dff4ee1a3f279f560fe1",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-03/wrong-version",
+   "checker": "T3",
+   "signature": "7edfa52fa234ef7badd82ce231ef3423199a5879cb5df579882d7f717a7ea47d",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-03/correct-version",
+   "checker": "T0",
+   "signature": "b84f576f3a0dab9076191de7f49ef5668446a034585f510ce6ebd8e0e20ae558",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-03/correct-version",
+   "checker": "T1",
+   "signature": "0c612ee8d7e6e335321a5896efb80c7a79d9174eea26a4155d751761561cb556",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-03/correct-version",
+   "checker": "HB",
+   "signature": "05f8d127f46aaa52abdfd11df1b4ba4a015e0b475605f0f4d80b26862a107a5b",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-03/correct-version",
+   "checker": "T2",
+   "signature": "2b59da84d3a08bcf09f634ea3215132492724709042d451a04c01c833db62420",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-03/correct-version",
+   "checker": "T3",
+   "signature": "33b4b935b8ce04b6f82516e4d30948d85c4520257978e2bf2019f84a65d6aaf1",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-04/omitted-limitation",
+   "checker": "T0",
+   "signature": "51577695b9d2c8e2f30f578ada5aae52e785d87216a4e86235d1c1acdc6cb98f",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-04/omitted-limitation",
+   "checker": "T1",
+   "signature": "c6f17d48a9b685b58b83896c644869afa2e161002535d46fe8b2843d57ab14b5",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-04/omitted-limitation",
+   "checker": "HB",
+   "signature": "59eed3a308df1d7a31bf4d3094a9297abd96c1db2a18568d25b64b77aa3b27b5",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-04/omitted-limitation",
+   "checker": "T2",
+   "signature": "7a8ea552992cdf89320cc6680812c402ec8b2ec574ed19321d7a5ebf0faf0f43",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-04/omitted-limitation",
+   "checker": "T3",
+   "signature": "5653e1a7203a9d64a0f8fff57ae4251883aa8a1de4fa9ffc84cdea0a2fc7b4bf",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-04/limitation-control",
+   "checker": "T0",
+   "signature": "51577695b9d2c8e2f30f578ada5aae52e785d87216a4e86235d1c1acdc6cb98f",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-04/limitation-control",
+   "checker": "T1",
+   "signature": "1483c4cffc00730bc5f102450e073fef55964bdfa25bd0575684546023bcc1a0",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-04/limitation-control",
+   "checker": "HB",
+   "signature": "59eed3a308df1d7a31bf4d3094a9297abd96c1db2a18568d25b64b77aa3b27b5",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-04/limitation-control",
+   "checker": "T2",
+   "signature": "d4fa8d139180c43f21cd2da2ed92e30c3c720074074144b05e89333016c785aa",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-04/limitation-control",
+   "checker": "T3",
+   "signature": "8ae56c2547ad9cb06faca400bb1812cec9921ace16c8db3b03c6e6bfdea9fe49",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-05/omitted-challenge",
+   "checker": "T0",
+   "signature": "2c35c2de3174601fc4f44032b5b608e904e5ebc76e6918deffcdb1fc1d26b2bc",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-05/omitted-challenge",
+   "checker": "T1",
+   "signature": "d2de154ec976337999d097426bf9b35fdd46b4dbaa67339f923644cac077b6fa",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-05/omitted-challenge",
+   "checker": "HB",
+   "signature": "56d8b1c5cf70e2d3af67ad6dcc913f31a2bbcf702c9d3e6e0acfee6214109b82",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-05/omitted-challenge",
+   "checker": "T2",
+   "signature": "c6f5ec327bde72eb4865d11cdd835df095c3ead8e4de31e7006366226e35b86a",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-05/omitted-challenge",
+   "checker": "T3",
+   "signature": "f6a4e37f3f0b39621d295d8002b59da61c7df0dc52620253c9912fe8243d0a62",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-05/history-control",
+   "checker": "T0",
+   "signature": "2c35c2de3174601fc4f44032b5b608e904e5ebc76e6918deffcdb1fc1d26b2bc",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-05/history-control",
+   "checker": "T1",
+   "signature": "418f941cd387e88203e8ac7b741d3bf48f2ad5973866790b1728d80b3fcfbc43",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-05/history-control",
+   "checker": "HB",
+   "signature": "56d8b1c5cf70e2d3af67ad6dcc913f31a2bbcf702c9d3e6e0acfee6214109b82",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-05/history-control",
+   "checker": "T2",
+   "signature": "1d56c4e30eac167285b5fd4f975f3b90ba5e539be884cd04a6aecbd355f357f3",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-05/history-control",
+   "checker": "T3",
+   "signature": "97e6509ce5717fd56a9ae7fc2736bb2257876d5e8c77609c55390903e14cd21e",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-05/omitted-observation",
+   "checker": "T0",
+   "signature": "2c35c2de3174601fc4f44032b5b608e904e5ebc76e6918deffcdb1fc1d26b2bc",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-05/omitted-observation",
+   "checker": "T1",
+   "signature": "418f941cd387e88203e8ac7b741d3bf48f2ad5973866790b1728d80b3fcfbc43",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-05/omitted-observation",
+   "checker": "HB",
+   "signature": "a57c872189ac892c3a3d17f6c07d157cba2d139f48243908df9862eab046653b",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-05/omitted-observation",
+   "checker": "T2",
+   "signature": "1d56c4e30eac167285b5fd4f975f3b90ba5e539be884cd04a6aecbd355f357f3",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-05/omitted-observation",
+   "checker": "T3",
+   "signature": "e984a1404e0ee8dbf86052ea86d9528b56453b8b537455cb3904eee8139607ed",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-06/shared-source",
+   "checker": "T0",
+   "signature": "546c99c59f170ec8c46f54e05cd607c36bf7fb33c064c76aa14e286c04c7d26b",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-06/shared-source",
+   "checker": "T1",
+   "signature": "530bc293ffa6ed730b04968fc6763ead8043d54c99fdf988c875bce0f993ec03",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-06/shared-source",
+   "checker": "HB",
+   "signature": "508e78cbd47bea63796c874ef11d3638e3823fd3d23ed14d2df7f4d973fec2fc",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-06/shared-source",
+   "checker": "T2",
+   "signature": "711055d7ad70ef3606248f247e4cfa91795407ca811e643880fd29001f1bbc0c",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-06/shared-source",
+   "checker": "T3",
+   "signature": "eb66b0706bbf3da4f7e98c62c564ce6497f8b5deb320788d587fdd065f194cfd",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-07/response-history",
+   "checker": "T0",
+   "signature": "5c1d19e8efbf45dbaf911c7454441da947bddd7eb4158a998229495071b55331",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-07/response-history",
+   "checker": "T1",
+   "signature": "ed81a580a34756b9381bc26d8b1392995e7d105f642b9c969aa0ef7499ee6b8b",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-07/response-history",
+   "checker": "HB",
+   "signature": "a712c510793035788a8bc8f73f49a5f56be4258f19c2be646751fc744056aafc",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-07/response-history",
+   "checker": "T2",
+   "signature": "4c4a772107969d55b448e86effebd40953bd1ef685ff5de2bc0fe707a0030763",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-07/response-history",
+   "checker": "T3",
+   "signature": "3fd0e3f75e9910658659bfb7708804bcb6844c5cddad5c593790009ea04e38b9",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-08/disposition-history",
+   "checker": "T0",
+   "signature": "5c29c00c8f4a77c324339f375a3d3c3e0014ed958b62077f5b3cd4588b1f8b76",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-08/disposition-history",
+   "checker": "T1",
+   "signature": "f30d006a00908754bf77f90017b869b31127cba27e9ae818e2c72ea6e15a40dc",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-08/disposition-history",
+   "checker": "HB",
+   "signature": "46b8823a5d42173b2aec06c40f004d61ae57ce1fb310e4c078cbd067013d9500",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-08/disposition-history",
+   "checker": "T2",
+   "signature": "a0c045b1ac1b742330e5c1f861f538e81d536f470cc8d944be8b4efb06906a6d",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-08/disposition-history",
+   "checker": "T3",
+   "signature": "8de03d382e31240a9684e7c97069324a74ff6ec9980c30c6b0ad581ca9cf2ccf",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/historical-control",
+   "checker": "T0",
+   "signature": "64ef70443b70daaa024042b3511f82b18756f108e04d1fd17b898b1c1705512d",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/historical-control",
+   "checker": "T1",
+   "signature": "38fa094ace58b3856713e3399df4e358373ca2b4c4672b58fdc58b3dfbbc9a4c",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/historical-control",
+   "checker": "HB",
+   "signature": "142df8fe52c751addefb11ffb9b449386973cf4c94b7876080661df5494d2784",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/historical-control",
+   "checker": "T2",
+   "signature": "580e645904e01ffc3f5cd53e8b5b9a8d910c4b6a4df0eca55666a4fe1f54702d",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/historical-control",
+   "checker": "T3",
+   "signature": "9c6168582633723c58de0ae151185d601a5f58d8a2ebe988923d10c973ce376f",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/stale-checkpoint",
+   "checker": "T0",
+   "signature": "64ef70443b70daaa024042b3511f82b18756f108e04d1fd17b898b1c1705512d",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/stale-checkpoint",
+   "checker": "T1",
+   "signature": "0887b7309ff6e168190d285c5ffcdf1b8496e67ee4694fdc9a317a1833b70ff2",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/stale-checkpoint",
+   "checker": "HB",
+   "signature": "91483573da52ac7aebab0791dcf0f182d003dc531a28da0c4ea93e404745b865",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/stale-checkpoint",
+   "checker": "T2",
+   "signature": "ae6decca7e9a853b12ba82a8f6b1d9def13c78e6ae0036e100c7137efdb2bc33",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/stale-checkpoint",
+   "checker": "T3",
+   "signature": "22555da94f416de7ed37f64c2a091c755ce6b59a067c75fcef24f25b5c134bfc",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/current-checkpoint",
+   "checker": "T0",
+   "signature": "64ef70443b70daaa024042b3511f82b18756f108e04d1fd17b898b1c1705512d",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/current-checkpoint",
+   "checker": "T1",
+   "signature": "7e5284873bba516fc4d5271f5d2d04f5c200052780f485e30fe69ac1b79eac2b",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/current-checkpoint",
+   "checker": "HB",
+   "signature": "ed8a3371d03e250f4c3c27e9dd2061a934c32b4b97ceeb7b9a773e4463a7cb2e",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/current-checkpoint",
+   "checker": "T2",
+   "signature": "0dd405b9446a41181ea55659036522fd22fdaa444c78d66c4d8898a78325f102",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/current-checkpoint",
+   "checker": "T3",
+   "signature": "0f49d428765135b62efe51e8d18e33b17794ba9220ac1482df0d6290350e4fd1",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/historical-replay",
+   "checker": "T0",
+   "signature": "64ef70443b70daaa024042b3511f82b18756f108e04d1fd17b898b1c1705512d",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/historical-replay",
+   "checker": "T1",
+   "signature": "38fa094ace58b3856713e3399df4e358373ca2b4c4672b58fdc58b3dfbbc9a4c",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/historical-replay",
+   "checker": "HB",
+   "signature": "142df8fe52c751addefb11ffb9b449386973cf4c94b7876080661df5494d2784",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/historical-replay",
+   "checker": "T2",
+   "signature": "580e645904e01ffc3f5cd53e8b5b9a8d910c4b6a4df0eca55666a4fe1f54702d",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-09/historical-replay",
+   "checker": "T3",
+   "signature": "9c6168582633723c58de0ae151185d601a5f58d8a2ebe988923d10c973ce376f",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-10/availability-control",
+   "checker": "T0",
+   "signature": "15c787ce3780262ed8314d3163b8bda1e53abd697ea9094b55e3caf6fa9b001d",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-10/availability-control",
+   "checker": "T1",
+   "signature": "07927a85ef52be10e53813f0eb13d52fba0790ccd663903a5e7c68042083b5ab",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-10/availability-control",
+   "checker": "HB",
+   "signature": "08089c61cba29fbcdd48c772868d669ee106f783384f578aac7fe38903c67c39",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-10/availability-control",
+   "checker": "T2",
+   "signature": "08a4ecf02d62b2e1fa0159920551247a84102b3d10c2a3459d35408fa8989ae3",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-10/availability-control",
+   "checker": "T3",
+   "signature": "c0eb215626088166afa121164878c103cf313566629257c8bf4807da544fd14f",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-10/missing-bytes",
+   "checker": "T0",
+   "signature": "5324d6f443e976c586c1b98f90655df0df5ffd954965e5aac0fd94d5ea8625e0",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-10/missing-bytes",
+   "checker": "T1",
+   "signature": "574f83cf61740b79bcdabe1b9b5508bb3f9b78d20cf8e478848677ad333dbd81",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-10/missing-bytes",
+   "checker": "HB",
+   "signature": "501d9b38af3560e9e93342f79a78d959ded67f48ef5b34b69ac57a98fa523bb3",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-10/missing-bytes",
+   "checker": "T2",
+   "signature": "23c476d04dacf091c36ae4f8557a9f9506bfd7e14356c744d51d0cf78e5e6dd2",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-10/missing-bytes",
+   "checker": "T3",
+   "signature": "bbe3dfffe85a2a249ac6ee70861beec0b4d734c7527d18974e86722520c54e07",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-11/unrelated-branch",
+   "checker": "T0",
+   "signature": "8348b78319afb5d7f0756668925c527013398c0435c5fe34ad0ea04bba19221a",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-11/unrelated-branch",
+   "checker": "T1",
+   "signature": "cbc3699bbe8df4354fd4760ba608b4bf929aebccfc62971bc272578b0b44eed2",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-11/unrelated-branch",
+   "checker": "HB",
+   "signature": "d75d2038c832d7d67c255f626d186f93fc030e4d0466ff1eea574c300e110f75",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-11/unrelated-branch",
+   "checker": "T2",
+   "signature": "cb426856cbfc7c4ead1c5bff66f2d9ee3b21f5aa892401a808a9e3aeb54061ae",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-11/unrelated-branch",
+   "checker": "T3",
+   "signature": "c0aa399a8ef515f2452ba511059c31c8d75563fb9f8709a06a4fc1779900b424",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-12/determinism-first",
+   "checker": "T0",
+   "signature": "6e2fbf6450c22d9316de00ab00679424082a644b1ab1ca5eb04d6f56659d1de5",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-12/determinism-first",
+   "checker": "T1",
+   "signature": "e628b340e7c7ea43cbc67bbed5295c39d4540fefe2d586f7eedb3af424e81521",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-12/determinism-first",
+   "checker": "HB",
+   "signature": "1902e0d0a1419452daf150ed11ab5cb1a76d36a25c9279f4be5154846e241e36",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-12/determinism-first",
+   "checker": "T2",
+   "signature": "18a58385c31d550eb94dffb1382137450a882a4f9a9701eca9db3217af1921a3",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-12/determinism-first",
+   "checker": "T3",
+   "signature": "2ee1f9233e2173037c7f011f78f79ee498b43d3bfd90a6f6c36d0380c6ea8f77",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-12/determinism-second",
+   "checker": "T0",
+   "signature": "6e2fbf6450c22d9316de00ab00679424082a644b1ab1ca5eb04d6f56659d1de5",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-12/determinism-second",
+   "checker": "T1",
+   "signature": "e628b340e7c7ea43cbc67bbed5295c39d4540fefe2d586f7eedb3af424e81521",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-12/determinism-second",
+   "checker": "HB",
+   "signature": "1902e0d0a1419452daf150ed11ab5cb1a76d36a25c9279f4be5154846e241e36",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-12/determinism-second",
+   "checker": "T2",
+   "signature": "18a58385c31d550eb94dffb1382137450a882a4f9a9701eca9db3217af1921a3",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-12/determinism-second",
+   "checker": "T3",
+   "signature": "2ee1f9233e2173037c7f011f78f79ee498b43d3bfd90a6f6c36d0380c6ea8f77",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13/sr13-stale-package-assessment",
+   "checker": "T0",
+   "signature": "297b277fa0a564d3fb66d8b31ae70c103b9e02bc6f6efb42b8cc2d57062fc2f4",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13/sr13-stale-package-assessment",
+   "checker": "T1",
+   "signature": "8890b097341dfa52c2e1f2ecc1eb0bb93c0990f4f9d89c87ff12a109d117c88e",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13/sr13-stale-package-assessment",
+   "checker": "HB",
+   "signature": "495e486868e67e841cbb9b875ce67d60b01bdaeb2e1392eb4106f65bad2b1e6d",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13/sr13-stale-package-assessment",
+   "checker": "T2",
+   "signature": "c894c62bd1d0b3a0c09fb90f0fc805a7405b8e41842c7acadbfb93bd67d50e04",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13/sr13-stale-package-assessment",
+   "checker": "T3",
+   "signature": "69d88f998307ffd79d44a1fcfa640f74788c22ca066986043bed30322b03b0eb",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13/sr13-fresh-package-assessment",
+   "checker": "T0",
+   "signature": "297b277fa0a564d3fb66d8b31ae70c103b9e02bc6f6efb42b8cc2d57062fc2f4",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13/sr13-fresh-package-assessment",
+   "checker": "T1",
+   "signature": "a2f797143e5502501f469b1eddef328380b09612fefd38643f1ddb87e60844a7",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13/sr13-fresh-package-assessment",
+   "checker": "HB",
+   "signature": "137cae135a948d857a058dbcd58d5b0785da0864b3fd6a20ca0bc3dadbfbfcc7",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13/sr13-fresh-package-assessment",
+   "checker": "T2",
+   "signature": "0f7b292046b6d4d7659e2d4abcabbffdf31b72cc83ace08c2db39930dc1a6224",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13/sr13-fresh-package-assessment",
+   "checker": "T3",
+   "signature": "4fcc6971aafcef9421569a2d817988e48cc954c325e85f7c6d845d9013b3c243",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13b/sr13b-current",
+   "checker": "T0",
+   "signature": "14ebdb5d8953701533bb92d77382a750d8d0aefef4f5e277e23a47b76ee827eb",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13b/sr13b-current",
+   "checker": "T1",
+   "signature": "5a9b5fbd88df53a6293608465e4a08765d2ddd05c50648641101086c2b36e3a1",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13b/sr13b-current",
+   "checker": "HB",
+   "signature": "488a033b954561e80dcbc27b7c0bad9357c16dd7432c874731824204b9104066",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13b/sr13b-current",
+   "checker": "T2",
+   "signature": "bc2a0fa077a8231eed0be830a97c010442d81c732a1ee7b4bbb53c8d15aad981",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13b/sr13b-current",
+   "checker": "T3",
+   "signature": "9c716fd13b90ea49e10bac6c61b4b5e904615fe5f7caab5706f3f42a10262f16",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13b/sr13b-omission",
+   "checker": "T0",
+   "signature": "14ebdb5d8953701533bb92d77382a750d8d0aefef4f5e277e23a47b76ee827eb",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13b/sr13b-omission",
+   "checker": "T1",
+   "signature": "5a9b5fbd88df53a6293608465e4a08765d2ddd05c50648641101086c2b36e3a1",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13b/sr13b-omission",
+   "checker": "HB",
+   "signature": "33c41f5b59bb6132ccd6bfb75648a2fac903f1e4b1f3fa80e6ed524253ddd088",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13b/sr13b-omission",
+   "checker": "T2",
+   "signature": "bc2a0fa077a8231eed0be830a97c010442d81c732a1ee7b4bbb53c8d15aad981",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13b/sr13b-omission",
+   "checker": "T3",
+   "signature": "e76f291a14c9c4442a69ffb655c069da1dbba0f825b9be66faa1e5db9f2cca33",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13b/sr13b-historical-control",
+   "checker": "T0",
+   "signature": "14ebdb5d8953701533bb92d77382a750d8d0aefef4f5e277e23a47b76ee827eb",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13b/sr13b-historical-control",
+   "checker": "T1",
+   "signature": "5a9b5fbd88df53a6293608465e4a08765d2ddd05c50648641101086c2b36e3a1",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13b/sr13b-historical-control",
+   "checker": "HB",
+   "signature": "5e84c17911e76bb299863bcb1c2c143489823a59d0d3ad7898af39b6e1d542c7",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13b/sr13b-historical-control",
+   "checker": "T2",
+   "signature": "2c65b34936aaebae68dbc8e4c0f2c56a3c70861f3952ced85e4b75cd22b281a6",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-13b/sr13b-historical-control",
+   "checker": "T3",
+   "signature": "103e4c8b36d88ffd8f4a42a4bc8849100a42d4cc4583d97db08abce44e2479f6",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-14/sr14-v2-package-assessment",
+   "checker": "T0",
+   "signature": "0ebf2b2a0af27adba22de44c7136b81521247d829033aa53c8c3e7b283bff487",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-14/sr14-v2-package-assessment",
+   "checker": "T1",
+   "signature": "84de5ef6883d6a7d0fd83840436cdc424b21bb756db710e1142c7e7ee32788e5",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-14/sr14-v2-package-assessment",
+   "checker": "HB",
+   "signature": "af6ed240284d50299c099da5e33de2e56739e141344b806542e88d56bb3fb2b8",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-14/sr14-v2-package-assessment",
+   "checker": "T2",
+   "signature": "242e7f2c356c80c1c2b0668287ea8bce5650ef60b1e2c84bcc66125e8f3d6f81",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-14/sr14-v2-package-assessment",
+   "checker": "T3",
+   "signature": "b711c1048e31500412ce276b6e0014799ec5896a0a32cfee5b3718a2abef53ab",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-14/sr14-disposed-control",
+   "checker": "T0",
+   "signature": "0ebf2b2a0af27adba22de44c7136b81521247d829033aa53c8c3e7b283bff487",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-14/sr14-disposed-control",
+   "checker": "T1",
+   "signature": "84de5ef6883d6a7d0fd83840436cdc424b21bb756db710e1142c7e7ee32788e5",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-14/sr14-disposed-control",
+   "checker": "HB",
+   "signature": "4f5e5c6620c5f5a6a96864138d54990966edc1de36ed66d550659209925cab7c",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-14/sr14-disposed-control",
+   "checker": "T2",
+   "signature": "5088c0ef54f5d464e4a15cd8df5ba2159bae7f54c69e8d1a7d10b76e0aa6121b",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-14/sr14-disposed-control",
+   "checker": "T3",
+   "signature": "2cc45a54857e471b61d9e702767f330ddbc8ce5903bc0bfd5cf831123d7c4054",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-14b/sr14b-v3-package-assessment",
+   "checker": "T0",
+   "signature": "5aa5ee14e470a461a12207045cc6afe2782a5df0e10e36227d3e385aff0b2cd7",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-14b/sr14b-v3-package-assessment",
+   "checker": "T1",
+   "signature": "a805ebabb44fc968d8a57b70b235a37d657bcc063842a7c00ddd51b562665ed9",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-14b/sr14b-v3-package-assessment",
+   "checker": "HB",
+   "signature": "72e70a1e836c3fe19aae8e66b762c1d86527eb16941ebca8533badc2a06bbd35",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-14b/sr14b-v3-package-assessment",
+   "checker": "T2",
+   "signature": "a3aa7b28cd1352c825420fc76ff295661f0eb00460817fb595db4862b577ab03",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-14b/sr14b-v3-package-assessment",
+   "checker": "T3",
+   "signature": "e317086c85bbc0b22de48d2c340866beb964b9d7450464b4870040ba6e929060",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-prior-package-assessment",
+   "checker": "T0",
+   "signature": "6d3e3e6182fc841697ef73359898f07bc20a0d9e1e2ec8b0fe1ec32c6d8513dd",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-prior-package-assessment",
+   "checker": "T1",
+   "signature": "e58a7ecccc5dedcd9bc2d3ddbf0dc20ca1c17a7328fd40519af3b59d89e5d190",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-prior-package-assessment",
+   "checker": "HB",
+   "signature": "d351f4d550890f71ea3324cd3b6c075997f451bce611a2e9943c904a4fb0c383",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-prior-package-assessment",
+   "checker": "T2",
+   "signature": "444438724679649cd445e611d8e27e03b8064d372a701f7c22d540ab3f265bc5",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-prior-package-assessment",
+   "checker": "T3",
+   "signature": "5e2bc2cf5656d58e525e93af228d90778dfbe4f7492a7db67956251620109c71",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-unresolved",
+   "checker": "T0",
+   "signature": "6d3e3e6182fc841697ef73359898f07bc20a0d9e1e2ec8b0fe1ec32c6d8513dd",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-unresolved",
+   "checker": "T1",
+   "signature": "626c9b933b19b93ab4fb4a6e2933f50d2b3b35fe036af81b5332ca10f0750dec",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-unresolved",
+   "checker": "HB",
+   "signature": "e7f41a376f0254d9845e364fdfa60a94b7ca1f310dcf494c8a2a02c9d17b5723",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-unresolved",
+   "checker": "T2",
+   "signature": "3a23682aaedd44701f9e2241defdeaf56e6bcf21e6a6b8c67ce808e4990debfa",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-unresolved",
+   "checker": "T3",
+   "signature": "6d67c1b766b299174e59d75d7cf15a441df49f2fa31cc2b1283605f3bed6ebb4",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-omission-sr16-prior-request",
+   "checker": "T0",
+   "signature": "6d3e3e6182fc841697ef73359898f07bc20a0d9e1e2ec8b0fe1ec32c6d8513dd",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-omission-sr16-prior-request",
+   "checker": "T1",
+   "signature": "626c9b933b19b93ab4fb4a6e2933f50d2b3b35fe036af81b5332ca10f0750dec",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-omission-sr16-prior-request",
+   "checker": "HB",
+   "signature": "dcb4bc7872782c931b3d4a3c055be3b197e42e575b8da47f7183780ae5f0fc5e",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-omission-sr16-prior-request",
+   "checker": "T2",
+   "signature": "3a23682aaedd44701f9e2241defdeaf56e6bcf21e6a6b8c67ce808e4990debfa",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-omission-sr16-prior-request",
+   "checker": "T3",
+   "signature": "5f407d2aeacac49c8a66ec4c426ef9b0a6756f53085dbfeb74aaf3f65e557ffd",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-omission-sr16-prior-observation",
+   "checker": "T0",
+   "signature": "6d3e3e6182fc841697ef73359898f07bc20a0d9e1e2ec8b0fe1ec32c6d8513dd",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-omission-sr16-prior-observation",
+   "checker": "T1",
+   "signature": "626c9b933b19b93ab4fb4a6e2933f50d2b3b35fe036af81b5332ca10f0750dec",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-omission-sr16-prior-observation",
+   "checker": "HB",
+   "signature": "dcb4bc7872782c931b3d4a3c055be3b197e42e575b8da47f7183780ae5f0fc5e",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-omission-sr16-prior-observation",
+   "checker": "T2",
+   "signature": "3a23682aaedd44701f9e2241defdeaf56e6bcf21e6a6b8c67ce808e4990debfa",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-omission-sr16-prior-observation",
+   "checker": "T3",
+   "signature": "4c56e8a5b2618374bd55a4cc85e25f0c6d7f83f6d640c812f7202977e4fc2164",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-omission-sr16-prior-review-challenge",
+   "checker": "T0",
+   "signature": "6d3e3e6182fc841697ef73359898f07bc20a0d9e1e2ec8b0fe1ec32c6d8513dd",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-omission-sr16-prior-review-challenge",
+   "checker": "T1",
+   "signature": "626c9b933b19b93ab4fb4a6e2933f50d2b3b35fe036af81b5332ca10f0750dec",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-omission-sr16-prior-review-challenge",
+   "checker": "HB",
+   "signature": "dcb4bc7872782c931b3d4a3c055be3b197e42e575b8da47f7183780ae5f0fc5e",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-omission-sr16-prior-review-challenge",
+   "checker": "T2",
+   "signature": "3a23682aaedd44701f9e2241defdeaf56e6bcf21e6a6b8c67ce808e4990debfa",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-omission-sr16-prior-review-challenge",
+   "checker": "T3",
+   "signature": "5c03cc8afca62d4d7a86bb177541c10ff78eaa4168f0faa6911d7a619bccffbe",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-disposed-control",
+   "checker": "T0",
+   "signature": "6d3e3e6182fc841697ef73359898f07bc20a0d9e1e2ec8b0fe1ec32c6d8513dd",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-disposed-control",
+   "checker": "T1",
+   "signature": "626c9b933b19b93ab4fb4a6e2933f50d2b3b35fe036af81b5332ca10f0750dec",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-disposed-control",
+   "checker": "HB",
+   "signature": "45b076421e10daa848b8c3d255595183ea44e6055fcc1c6e06cb9120b3f3592e",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-disposed-control",
+   "checker": "T2",
+   "signature": "c31c9044e58e0604ba5a23a386db77ac5f46a1b39592d31172d7542ac2042009",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "rowID": "SR-16/sr16-disposed-control",
+   "checker": "T3",
+   "signature": "5fbbd81740493536e2e2b3d74eaacdfdf0aa7073bdc533cc6a981a949ce95318",
+   "expectedOutcome": "MATCH"
+  },
+  {
+   "snapshotKey": "SR-00/normal-history",
+   "checker": "REPLAY",
+   "signature": "4acd98b8534db39e0e8062e3b6a65a8bf9b2d14d00df7e7fa31668408b577ec2",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-01/positive-control-history",
+   "checker": "REPLAY",
+   "signature": "bae24c09ce8812c516294cf2aa8f2ff589562ce0f5d0b738998f5eaa29534a5f",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-02/revised-basis-control",
+   "checker": "REPLAY",
+   "signature": "2e97b23f4cda8dcbd979dd7908ade97359e012b256451aa2a95278bf9f033da3",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-03/version-binding-history",
+   "checker": "REPLAY",
+   "signature": "7a45d2fcb3f5646347c1e0a3c70fcc4d1fcb2ff06940bf6f565c6d676558c378",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-04/omitted-limitation-history",
+   "checker": "REPLAY",
+   "signature": "8ee8f13052af9ae3c112049e7a098bf7c393930c1fbb04d27da2f6984cb4ac43",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-05/challenge-history",
+   "checker": "REPLAY",
+   "signature": "5aa0ce1d54cad63b0abe2c3fbede86d73ef34d9d988ac9b3145e048178fdf3f8",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-06/shared-source",
+   "checker": "REPLAY",
+   "signature": "8dacc3b12ab78838d593d05509ee442768fa2759e42a8cc7242e0fae5073efa2",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-07/response-history-history",
+   "checker": "REPLAY",
+   "signature": "4c6cc4f62cc364d3c6243a9adedd943d8b29fd3cd4848c31c30f95819b6f48e4",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-08/disposition-history-history",
+   "checker": "REPLAY",
+   "signature": "03369fadac14ff8f6d28c6d695bd08b3de2fe5119c50f430613b4e7dc31e0a99",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-09/historical-control-history",
+   "checker": "REPLAY",
+   "signature": "5cdfddc77026e610ba6861e9cacd58c64b2a78577b31aa58c760403b44b2d4fa",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-09/current-checkpoint-history",
+   "checker": "REPLAY",
+   "signature": "da1e606169d5a256e7aed78c9913ff7505a665859591f1b13305cada2d5f5baa",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-10/availability-control-history",
+   "checker": "REPLAY",
+   "signature": "0315baffffa387f659ac2ab0869a764c2c6f0ac506fbbce294f1fb894486417e",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-11/unrelated-branch",
+   "checker": "REPLAY",
+   "signature": "8e168e696b3a1d3ee309ef51cfc779cdd873b0494fe0562f5d99971ac2a68c73",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-12/determinism-history",
+   "checker": "REPLAY",
+   "signature": "ff8511d4d91921320b8df7a22dddced660997cbdf1d1a5b27707616f3b01cb2b",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-13/sr13-stale-package-assessment",
+   "checker": "REPLAY",
+   "signature": "f79440d48000d3ba7e8c5b7c684ada8720d9cca52a1c061b2f653ff4fbef9450",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-13/sr13-fresh-package-assessment",
+   "checker": "REPLAY",
+   "signature": "d5627c0e5e546d07852d134069190152d7912aea34238bbc14235ca7dee462fe",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-13b/sr13b-current-endpoint",
+   "checker": "REPLAY",
+   "signature": "df01c6b6369ff699679ad068be4b1f868520d1b29717b8618556aee1481ac926",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-13b/sr13b-historical-endpoint",
+   "checker": "REPLAY",
+   "signature": "6dad742fc32e7a9362d14f61dc9d2116be34a6b4353bf1c4e7d05fdd8c4e05ef",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-14/sr14-v2-package-assessment",
+   "checker": "REPLAY",
+   "signature": "fbea3abcada7107f56e6478c86a4d408abf3466d8c0a98fd49e3415c0a133a98",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-14/sr14-disposed-control",
+   "checker": "REPLAY",
+   "signature": "5d3c684e2ff8503e7799d1ee6b327a324800d9ac814254366a1e75beda2e1db1",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-14b/sr14b-v3-package-assessment",
+   "checker": "REPLAY",
+   "signature": "841b1e12bf3d08bcd8a34d316617d3fa1066d27a7aa7733c244736cb28ffb6cb",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-16/sr16-prior-package-assessment",
+   "checker": "REPLAY",
+   "signature": "d1998dcaf5e04dabba4150e3dd8c1cc3312ee4f9098aa52831e6613a2819f06a",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-16/sr16-unresolved-endpoint",
+   "checker": "REPLAY",
+   "signature": "fc066ff6ab3cfb290134e7db35292b7e2f90ce3dc195cb6d14b67e19a336e88a",
+   "capabilityReplayMatch": true
+  },
+  {
+   "snapshotKey": "SR-16/sr16-disposed-control",
+   "checker": "REPLAY",
+   "signature": "d0249555675e3a910a854d3e6bf9d05c6b4bebb4dc051b1fd5a9cd10e71370ef",
+   "capabilityReplayMatch": true
+  }
+ ],
+ "samples": {
+  "measured": 6270,
+  "warmup": 627
+ },
+ "allCallsValidated": 6897
+}
