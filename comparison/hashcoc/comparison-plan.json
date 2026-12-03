@@ -1,0 +1,254 @@
+{
+  "format": "LWFA_HASH_COC_PAIRED_PLAN_1",
+  "studyType": "RETROSPECTIVE_OFFLINE_REANALYSIS_CAPTURED_LIVE_FABRIC",
+  "selection": "Purposive coverage of common integrity controls, context omission, and disclosed history in 10 existing scenario families. Not a random sample, blind oracle, or independent dataset replication.",
+  "outcomesKnownBeforePlan": true,
+  "baseline": "HASH_COC_REFERENCE_1",
+  "rows": [
+    {
+      "id": "SR-00__normal",
+      "family": "SR-00",
+      "assessment": "assessments/normal.json",
+      "snapshot": "snapshots/normal-history",
+      "request": "records/review-request.json",
+      "packageRecord": "records/review-package.json",
+      "packageDir": "package",
+      "dimension": "control"
+    },
+    {
+      "id": "SR-01__positive-control",
+      "family": "SR-01",
+      "assessment": "assessments/positive-control.json",
+      "snapshot": "snapshots/positive-control-history",
+      "request": "records/review-request.json",
+      "packageRecord": "records/review-package.json",
+      "packageDir": "package",
+      "dimension": "control"
+    },
+    {
+      "id": "SR-01__substituted-byte",
+      "family": "SR-01",
+      "assessment": "assessments/substituted-byte.json",
+      "snapshot": "snapshots/positive-control-history",
+      "request": "records/review-request.json",
+      "packageRecord": "records/review-package.json",
+      "packageDir": "trial-copies/substituted-cron",
+      "dimension": "byte-integrity"
+    },
+    {
+      "id": "SR-03__correct-version",
+      "family": "SR-03",
+      "assessment": "assessments/correct-version.json",
+      "snapshot": "snapshots/version-binding-history",
+      "request": "records/review-v2.json",
+      "packageRecord": "records/package-v2.json",
+      "packageDir": "packages/package-v2",
+      "dimension": "control"
+    },
+    {
+      "id": "SR-03__wrong-version",
+      "family": "SR-03",
+      "assessment": "assessments/wrong-version.json",
+      "snapshot": "snapshots/version-binding-history",
+      "request": "records/review-v2.json",
+      "packageRecord": "records/review-package.json",
+      "packageDir": "package",
+      "dimension": "version-binding"
+    },
+    {
+      "id": "SR-04__limitation-control",
+      "family": "SR-04",
+      "assessment": "assessments/limitation-control.json",
+      "snapshot": "snapshots/omitted-limitation-history",
+      "request": "records/review-request.json",
+      "packageRecord": "records/review-package.json",
+      "packageDir": "package",
+      "dimension": "control"
+    },
+    {
+      "id": "SR-04__omitted-limitation",
+      "family": "SR-04",
+      "assessment": "assessments/omitted-limitation.json",
+      "snapshot": "snapshots/omitted-limitation-history",
+      "request": "records/review-request.json",
+      "packageRecord": "records/omitted-limitation-record.json",
+      "packageDir": "trial-copies/omitted-limitation",
+      "dimension": "basis-context"
+    },
+    {
+      "id": "SR-05__history-control",
+      "family": "SR-05",
+      "assessment": "assessments/history-control.json",
+      "snapshot": "snapshots/challenge-history",
+      "request": "records/review-request.json",
+      "packageRecord": "records/review-package.json",
+      "packageDir": "package",
+      "dimension": "control"
+    },
+    {
+      "id": "SR-05__omitted-challenge",
+      "family": "SR-05",
+      "assessment": "assessments/omitted-challenge.json",
+      "snapshot": "snapshots/challenge-history",
+      "request": "records/review-request.json",
+      "packageRecord": "records/omitted-challenge-record.json",
+      "packageDir": "trial-copies/omitted-challenge",
+      "dimension": "basis-context"
+    },
+    {
+      "id": "SR-05__omitted-observation",
+      "family": "SR-05",
+      "assessment": "assessments/omitted-observation.json",
+      "snapshot": "snapshots/challenge-history",
+      "request": "records/review-request.json",
+      "packageRecord": "records/review-package.json",
+      "packageDir": "package",
+      "dimension": "disclosure-completeness",
+      "presentedDisclosure": "presented-history-omission.json"
+    },
+    {
+      "id": "SR-10__availability-control",
+      "family": "SR-10",
+      "assessment": "assessments/availability-control.json",
+      "snapshot": "snapshots/availability-control-history",
+      "request": "records/review-request.json",
+      "packageRecord": "records/review-package.json",
+      "packageDir": "package",
+      "dimension": "control"
+    },
+    {
+      "id": "SR-10__missing-bytes",
+      "family": "SR-10",
+      "assessment": "assessments/missing-bytes.json",
+      "snapshot": "snapshots/availability-control-history",
+      "request": "records/review-request.json",
+      "packageRecord": "records/review-package.json",
+      "packageDir": "trial-copies/missing-bashrc",
+      "dimension": "byte-availability"
+    },
+    {
+      "id": "SR-13__sr13-stale-package-assessment",
+      "family": "SR-13",
+      "assessment": "assessments/sr13-stale-package-assessment.json",
+      "snapshot": "snapshots/sr13-stale-package-assessment",
+      "request": "records/sr13-stale-request.json",
+      "packageRecord": "records/sr13-stale-package.json",
+      "packageDir": "packages/sr13-stale-package",
+      "dimension": "checkpoint-context"
+    },
+    {
+      "id": "SR-13__sr13-fresh-package-assessment",
+      "family": "SR-13",
+      "assessment": "assessments/sr13-fresh-package-assessment.json",
+      "snapshot": "snapshots/sr13-fresh-package-assessment",
+      "request": "records/sr13-fresh-request.json",
+      "packageRecord": "records/sr13-fresh-package.json",
+      "packageDir": "packages/sr13-fresh-package",
+      "dimension": "control"
+    },
+    {
+      "id": "SR-14__sr14-v2-package-assessment",
+      "family": "SR-14",
+      "assessment": "assessments/sr14-v2-package-assessment.json",
+      "snapshot": "snapshots/sr14-v2-package-assessment",
+      "request": "records/sr14-v2-request.json",
+      "packageRecord": "records/sr14-v2-package.json",
+      "packageDir": "packages/sr14-v2-package",
+      "dimension": "predecessor-challenge"
+    },
+    {
+      "id": "SR-14__sr14-disposed-control",
+      "family": "SR-14",
+      "assessment": "assessments/sr14-disposed-control.json",
+      "snapshot": "snapshots/sr14-disposed-control",
+      "request": "records/sr14-v2-request.json",
+      "packageRecord": "records/sr14-v2-package.json",
+      "packageDir": "packages/sr14-v2-package",
+      "dimension": "control"
+    },
+    {
+      "id": "SR-13b__sr13b-current",
+      "family": "SR-13b",
+      "assessment": "assessments/sr13b-current.json",
+      "snapshot": "snapshots/sr13b-current-endpoint",
+      "request": "records/sr13b-request.json",
+      "packageRecord": "records/sr13b-package.json",
+      "packageDir": "packages/sr13b-package",
+      "dimension": "post-request-context"
+    },
+    {
+      "id": "SR-13b__sr13b-historical-control",
+      "family": "SR-13b",
+      "assessment": "assessments/sr13b-historical-control.json",
+      "snapshot": "snapshots/sr13b-historical-endpoint",
+      "request": "records/sr13b-request.json",
+      "packageRecord": "records/sr13b-package.json",
+      "packageDir": "packages/sr13b-package",
+      "dimension": "control"
+    },
+    {
+      "id": "SR-13b__sr13b-omission",
+      "family": "SR-13b",
+      "assessment": "assessments/sr13b-omission.json",
+      "snapshot": "snapshots/sr13b-current-endpoint",
+      "request": "records/sr13b-request.json",
+      "packageRecord": "records/sr13b-package.json",
+      "packageDir": "packages/sr13b-package",
+      "dimension": "disclosure-completeness",
+      "presentedDisclosure": "sr13b-presented-omission.json"
+    },
+    {
+      "id": "SR-16__sr16-unresolved",
+      "family": "SR-16",
+      "assessment": "assessments/sr16-unresolved.json",
+      "snapshot": "snapshots/sr16-unresolved-endpoint",
+      "request": "records/sr16-unlinked-request.json",
+      "packageRecord": "records/sr16-new-package.json",
+      "packageDir": "packages/sr16-new-package",
+      "dimension": "prior-review-challenge"
+    },
+    {
+      "id": "SR-16__sr16-disposed-control",
+      "family": "SR-16",
+      "assessment": "assessments/sr16-disposed-control.json",
+      "snapshot": "snapshots/sr16-disposed-control",
+      "request": "records/sr16-unlinked-request.json",
+      "packageRecord": "records/sr16-new-package.json",
+      "packageDir": "packages/sr16-new-package",
+      "dimension": "control"
+    },
+    {
+      "id": "SR-16__sr16-omission-sr16-prior-request",
+      "family": "SR-16",
+      "assessment": "assessments/sr16-omission-sr16-prior-request.json",
+      "snapshot": "snapshots/sr16-unresolved-endpoint",
+      "request": "records/sr16-unlinked-request.json",
+      "packageRecord": "records/sr16-new-package.json",
+      "packageDir": "packages/sr16-new-package",
+      "dimension": "disclosure-completeness",
+      "presentedDisclosure": "sr16-omitted-sr16-prior-request.json"
+    },
+    {
+      "id": "SR-16__sr16-omission-sr16-prior-observation",
+      "family": "SR-16",
+      "assessment": "assessments/sr16-omission-sr16-prior-observation.json",
+      "snapshot": "snapshots/sr16-unresolved-endpoint",
+      "request": "records/sr16-unlinked-request.json",
+      "packageRecord": "records/sr16-new-package.json",
+      "packageDir": "packages/sr16-new-package",
+      "dimension": "disclosure-completeness",
+      "presentedDisclosure": "sr16-omitted-sr16-prior-observation.json"
+    },
+    {
+      "id": "SR-16__sr16-omission-sr16-prior-review-challenge",
+      "family": "SR-16",
+      "assessment": "assessments/sr16-omission-sr16-prior-review-challenge.json",
+      "snapshot": "snapshots/sr16-unresolved-endpoint",
+      "request": "records/sr16-unlinked-request.json",
+      "packageRecord": "records/sr16-new-package.json",
+      "packageDir": "packages/sr16-new-package",
+      "dimension": "disclosure-completeness",
+      "presentedDisclosure": "sr16-omitted-sr16-prior-review-challenge.json"
+    }
+  ]
+}

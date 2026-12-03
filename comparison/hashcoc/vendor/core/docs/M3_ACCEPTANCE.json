@@ -1,0 +1,31 @@
+{
+  "classification": "PREDECLARED_CONTROLLED_SMOKE_ORACLE_NOT_FINAL_RESEARCH_GROUND_TRUTH",
+  "caseID": "LWFA-M3-001",
+  "businessMutations": 32,
+  "operations": [
+    "case-config", "incident-v1", "artifact-v1", "examination-v1", "analysis-v1", "finding-v1", "report-v1", "outside-v1",
+    "gap-source", "limitation-analysis-v1", "limitation-outside", "challenge-basis", "request-v1", "package-full-v1", "observation-full-v1",
+    "package-omitted-v1", "observation-omitted-v1", "observation-rejected", "challenge-scope", "response-scope-1", "response-scope-2",
+    "disposition-scope", "response-after-disposition", "withdraw-basis", "gap-after-chi", "analysis-v2", "finding-v2", "report-v2",
+    "request-v2", "package-full-v2", "observation-full-v2", "challenge-linked-late"
+  ],
+  "fullPackageWithOpenChallenge": {"binding": "MATCH", "context": "SATISFIED", "procedure": "EXECUTED_MATCH"},
+  "consistentOmission": {"binding": "MATCH", "context": "UNSATISFIED", "missing": "gap-source", "procedure": "NOT_RUN"},
+  "scopeIssueAfterResponse": "ANSWERED",
+  "scopeIssueAfterDispositionAndLaterResponse": "DISAGREEMENT",
+  "scopeIssueFinalSequence": 5,
+  "sourceIssueRetainedForRevision": "gap-source",
+  "versionSpecificIssueExcludedForRevision": "limitation-analysis-v1",
+  "lateUnlinkedIssueExcludedFromOldHistory": "gap-after-chi",
+  "lateLinkedIssueIncludedInOldHistory": "challenge-linked-late",
+  "historyOmissionControls": ["observation-rejected", "observation-omitted-v1", "response-scope-2"],
+  "negativeProposals": [
+    {"name": "stale-disposition", "code": "STALE_ISSUE_BASIS"},
+    {"name": "wrong-disposition-actor", "code": "UNAUTHORIZED"},
+    {"name": "wrong-withdrawal-actor", "code": "UNAUTHORIZED"},
+    {"name": "wrong-response-actor", "code": "UNAUTHORIZED"},
+    {"name": "nonchallenge-disposition", "code": "INVALID_ISSUE_TYPE"},
+    {"name": "nonexistent-target", "code": "INVALID_REFERENCE"},
+    {"name": "duplicate-issue-record", "code": "DUPLICATE_ID"}
+  ]
+}

@@ -100,8 +100,8 @@ function verifyPackage(dir,request,packageRecord,snapshot,historyCheckpoint) {
   ensure(reqBorn&&pkgBorn&&snapshot.headers.at(-1)?.number===historyCheckpoint.blockNumber,'HISTORY_CHECKPOINT_POSITION');
   ensure(snapshot.headers.at(-1).hash===historyCheckpoint.blockHeaderHash,'HISTORY_CHECKPOINT_MISMATCH');
   ensure(BigInt(pkgBorn.block)<=BigInt(historyCheckpoint.blockNumber)&&before(reqBorn,pkgBorn),'REVIEW_PACKAGE_CHRONOLOGY');
-  // Trusted snapshot failures are operational errors; invalid chi values in committed
-  // requests are rejected inputs. The location of kappa is independent of the supplied chi.
+  // A trusted snapshot failure is operational; an invalid chi in a committed
+  // request is diagnosable rejected input. Do not trust chi to locate kappa.
   bound(historyCheckpoint.channelID===basis.channelID,'BASIS_CHANNEL_MISMATCH');
   bound(BigInt(reqBorn.block)>BigInt(basis.blockNumber),'BASIS_MUST_PRECEDE_REQUEST');
   bound(snapshot.headers.find(v=>v.number===basis.blockNumber)?.hash===basis.blockHeaderHash,'BASIS_CHECKPOINT_MISMATCH');
@@ -125,8 +125,8 @@ function verifyPackage(dir,request,packageRecord,snapshot,historyCheckpoint) {
   // Independent ledger knowledge is the expected set, not a source to backfill omissions.
   const want=blobItems(expected);contextRequired(Array.isArray(manifest.suppliedFiles) && manifest.suppliedFiles.length===want.length,'PACKAGE_BLOB_DESCRIPTOR_COVERAGE',{reasonPaths:['manifest.suppliedFiles']});
   contextRequired(Array.isArray(manifest.tools) && manifest.tools.length===new Set(request.body.checkPlan.map(c=>rkey(c.processRef))).size,'PACKAGE_TOOL_COVERAGE',{reasonPaths:['manifest.tools']});
-  // Required descriptors are validated before inventory checks and payload loading.
-  // Context failures do not trigger package-data reads or backfilling.
+  // Validate required descriptors before inventory, and inventory before loading
+  // any payload bytes. Context failures do not read or backfill package data.
   for(const item of want)contextRequired(manifest.suppliedFiles.filter(f=>f&&same(f.blobRef,item.blobRef)).length===1,
     'PACKAGE_BLOB_DESCRIPTOR_COVERAGE',{reasonPaths:[blobKey(item.blobRef)]});
   for(const f of manifest.suppliedFiles)inputCheck(()=>m.assertExactShape(f,['blobRef','relativePath','byteLength','mediaType'],'manifest.suppliedFile'));

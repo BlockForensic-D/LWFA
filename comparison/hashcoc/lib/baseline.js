@@ -1,6 +1,6 @@
 'use strict';
-// Reduced-obligation reference checker. PCC context, issue selection,
-// disclosure completeness, and authority replay are outside its scope.
+// Authored reduced-obligation reference checker. Never invoke PCC context,
+// issue selection, disclosure completeness, or authority replay here.
 const {io, P, CP} = require('./core');
 const {m, same, sha, safeFile, fileBytes, packageInventory, inputCheck} = io;
 class BaselineInputError extends Error {
@@ -66,7 +66,7 @@ function assessHashCoC(options) {
     check(manifest.issueEvents.every(e=>['ISSUE_RESPONSE','ISSUE_DISPOSITION'].includes(e.kind)),'ISSUE_EVENT_KIND_MISMATCH');
     check(manifest.materials.some(e=>same(m.materialRef(e),request.body.targetRef)),'TARGET_VERSION_NOT_SUPPLIED','binding');
     // Coverage is checked only for blobs belonging to SUPPLIED material records.
-    // Required material dependencies and issues are not inferred.
+    // We deliberately do not infer which material dependencies or issues must be present.
     const want=P.blobItems(manifest.materials),paths=new Set();
     check(manifest.suppliedFiles.length===want.length,'DECLARED_BLOB_COVERAGE_MISMATCH');
     for(const item of want) {

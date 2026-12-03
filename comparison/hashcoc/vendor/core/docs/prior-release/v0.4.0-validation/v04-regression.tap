@@ -1,0 +1,782 @@
+
+> lwfa-research@0.4.0 test:isolated
+> node --require ./tests/sdk-isolation.cjs --test tests/*.test.js
+
+(node:1052) Warning: SDK_ISOLATION: local business-logic tests; no SDK or network validation.
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# (node:1058) Warning: SDK_ISOLATION: local business-logic tests; no SDK or network validation.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: local harness reads committed state, buffers writes, and atomically rejects stale proposals
+ok 1 - local harness reads committed state, buffers writes, and atomically rejects stale proposals
+  ---
+  duration_ms: 18.48327
+  type: 'test'
+  ...
+# Subtest: incident to report lifecycle includes blob examination, manual analysis, and record consumption
+ok 2 - incident to report lifecycle includes blob examination, manual analysis, and record consumption
+  ---
+  duration_ms: 159.744869
+  type: 'test'
+  ...
+# Subtest: case initialization requires oversight identity and valid member/role/profile configuration
+ok 3 - case initialization requires oversight identity and valid member/role/profile configuration
+  ---
+  duration_ms: 20.317517
+  type: 'test'
+  ...
+# Subtest: membership, certificate role, and deployment MSP mapping all participate in authorization
+ok 4 - membership, certificate role, and deployment MSP mapping all participate in authorization
+  ---
+  duration_ms: 39.883516
+  type: 'test'
+  ...
+# Subtest: unlisted organizations are rejected even when case config declares a matching role
+ok 5 - unlisted organizations are rejected even when case config declares a matching role
+  ---
+  duration_ms: 4.830846
+  type: 'test'
+  ...
+# Subtest: references must resolve to already committed material in the same case with the exact digest
+ok 6 - references must resolve to already committed material in the same case with the exact digest
+  ---
+  duration_ms: 57.97913
+  type: 'test'
+  ...
+# Subtest: artifact, input-slot, record-input, finding-support, and report-target kinds are enforced
+ok 7 - artifact, input-slot, record-input, finding-support, and report-target kinds are enforced
+  ---
+  duration_ms: 134.691806
+  type: 'test'
+  ...
+# Subtest: explained UNKNOWN metadata is admitted without asserting availability or rerun success
+ok 8 - explained UNKNOWN metadata is admitted without asserting availability or rerun success
+  ---
+  duration_ms: 40.959177
+  type: 'test'
+  ...
+# Subtest: strict public inputs reject unknown fields, client versions, malformed numbers, and duplicate JSON names
+ok 9 - strict public inputs reject unknown fields, client versions, malformed numbers, and duplicate JSON names
+  ---
+  duration_ms: 23.883541
+  type: 'test'
+  ...
+# Subtest: dependency sets normalize order and duplicates while mismatched obligations are rejected
+ok 10 - dependency sets normalize order and duplicates while mismatched obligations are rejected
+  ---
+  duration_ms: 73.204927
+  type: 'test'
+  ...
+# Subtest: only the object owner or case lead may revise, with fresh role permission
+ok 11 - only the object owner or case lead may revise, with fresh role permission
+  ---
+  duration_ms: 62.638936
+  type: 'test'
+  ...
+# Subtest: branching from an older predecessor allocates the next version and preserves old report binding
+ok 12 - branching from an older predecessor allocates the next version and preserves old report binding
+  ---
+  duration_ms: 118.121539
+  type: 'test'
+  ...
+# Subtest: idempotent retries return original receipt after later revisions without extra journal records
+ok 13 - idempotent retries return original receipt after later revisions without extra journal records
+  ---
+  duration_ms: 37.570998
+  type: 'test'
+  ...
+# Subtest: operation receipts bind normalized input and actor scope
+ok 14 - operation receipts bind normalized input and actor scope
+  ---
+  duration_ms: 32.099068
+  type: 'test'
+  ...
+# Subtest: operation-name collisions are rejected after valid authorization for both operations
+ok 15 - operation-name collisions are rejected after valid authorization for both operations
+  ---
+  duration_ms: 13.814304
+  type: 'test'
+  ...
+# Subtest: process metadata and declared input/output sets reject ambiguous or incomplete schemas
+ok 16 - process metadata and declared input/output sets reject ambiguous or incomplete schemas
+  ---
+  duration_ms: 65.529458
+  type: 'test'
+  ...
+# Subtest: report claim identifiers, mandatory bindings, and declared support status remain explicit
+ok 17 - report claim identifiers, mandatory bindings, and declared support status remain explicit
+  ---
+  duration_ms: 71.954585
+  type: 'test'
+  ...
+# Subtest: existing record identifiers cannot be overwritten by another operation
+ok 18 - existing record identifiers cannot be overwritten by another operation
+  ---
+  duration_ms: 26.641311
+  type: 'test'
+  ...
+# Subtest: unsupported findings require an explicit hypothesis and reason, while reports remain version-bound
+ok 19 - unsupported findings require an explicit hypothesis and reason, while reports remain version-bound
+  ---
+  duration_ms: 12.385283
+  type: 'test'
+  ...
+# Subtest: journal pagination is bounded, ordered, read-only, and protected by case membership
+ok 20 - journal pagination is bounded, ordered, read-only, and protected by case membership
+  ---
+  duration_ms: 40.058357
+  type: 'test'
+  ...
+# Subtest: concurrent valid proposals permit only one commit and leave no loser record, receipt, or journal entry
+ok 21 - concurrent valid proposals permit only one commit and leave no loser record, receipt, or journal entry
+  ---
+  duration_ms: 31.282492
+  type: 'test'
+  ...
+# Subtest: record commitments include server-attributed actor and sealed full body
+ok 22 - record commitments include server-attributed actor and sealed full body
+  ---
+  duration_ms: 11.313136
+  type: 'test'
+  ...
+# Subtest: an invalid duplicate proposal retains the receipt created by the winning attempt
+ok 23 - an invalid duplicate proposal retains the receipt created by the winning attempt
+  ---
+  duration_ms: 14.843672
+  type: 'test'
+  ...
+# Subtest: M2 accepts bundled alpha/pi/nu case profiles and binds the admission profile separately
+ok 24 - M2 accepts bundled alpha/pi/nu case profiles and binds the admission profile separately
+  ---
+  duration_ms: 64.458647
+  type: 'test'
+  ...
+# Subtest: M2 does not grant review permissions to an alpha-only case
+ok 25 - M2 does not grant review permissions to an alpha-only case
+  ---
+  duration_ms: 74.167279
+  type: 'test'
+  ...
+# Subtest: M2 rejects a changed policyRef version with the original digest
+ok 26 - M2 rejects a changed policyRef version with the original digest
+  ---
+  duration_ms: 47.33115
+  type: 'test'
+  ...
+# Subtest: M2 rejects a changed verifierSpecRef version with the original digest
+ok 27 - M2 rejects a changed verifierSpecRef version with the original digest
+  ---
+  duration_ms: 51.269685
+  type: 'test'
+  ...
+# Subtest: M2 rejects unregistered scope root
+ok 28 - M2 rejects unregistered scope root
+  ---
+  duration_ms: 65.039167
+  type: 'test'
+  ...
+# Subtest: M2 rejects unregistered process
+ok 29 - M2 rejects unregistered process
+  ---
+  duration_ms: 58.732678
+  type: 'test'
+  ...
+# Subtest: M2 rejects finding used as process
+ok 30 - M2 rejects finding used as process
+  ---
+  duration_ms: 52.861438
+  type: 'test'
+  ...
+# Subtest: M2 rejects different process input
+ok 31 - M2 rejects different process input
+  ---
+  duration_ms: 49.266882
+  type: 'test'
+  ...
+# Subtest: M2 rejects different process output
+ok 32 - M2 rejects different process output
+  ---
+  duration_ms: 93.678416
+  type: 'test'
+  ...
+# Subtest: M2 rejects different environment
+ok 33 - M2 rejects different environment
+  ---
+  duration_ms: 45.308133
+  type: 'test'
+  ...
+# Subtest: M2 rejects a MANUAL process as a TOOL rerun target
+ok 34 - M2 rejects a MANUAL process as a TOOL rerun target
+  ---
+  duration_ms: 53.11545
+  type: 'test'
+  ...
+# Subtest: M2 rejects a wrong requester and an unassigned reviewer
+ok 35 - M2 rejects a wrong requester and an unassigned reviewer
+  ---
+  duration_ms: 63.045033
+  type: 'test'
+  ...
+# Subtest: M2 review retry returns the original receipt without another journal entry
+ok 36 - M2 review retry returns the original receipt without another journal entry
+  ---
+  duration_ms: 50.077367
+  type: 'test'
+  ...
+# Subtest: M2 accepts a NOT_RUN observation with each requested check represented
+ok 37 - M2 accepts a NOT_RUN observation with each requested check represented
+  ---
+  duration_ms: 78.073935
+  type: 'test'
+  ...
+# Subtest: M2 rejects unrequested checkID in observation
+ok 38 - M2 rejects unrequested checkID in observation
+  ---
+  duration_ms: 75.68449
+  type: 'test'
+  ...
+# Subtest: M2 rejects missing requested check in observation
+ok 39 - M2 rejects missing requested check in observation
+  ---
+  duration_ms: 74.393747
+  type: 'test'
+  ...
+# Subtest: M2 rejects claimed procedure MATCH in observation
+ok 40 - M2 rejects claimed procedure MATCH in observation
+  ---
+  duration_ms: 68.509589
+  type: 'test'
+  ...
+# Subtest: M2 rejects mismatching manifest in observation
+ok 41 - M2 rejects mismatching manifest in observation
+  ---
+  duration_ms: 70.719139
+  type: 'test'
+  ...
+# Subtest: M2 rejects a nonexistent material reference in a HASH_MATCH assertion
+ok 42 - M2 rejects a nonexistent material reference in a HASH_MATCH assertion
+  ---
+  duration_ms: 60.687001
+  type: 'test'
+  ...
+# Subtest: M2 rejects a blob slot or digest differing from the registered owner
+ok 43 - M2 rejects a blob slot or digest differing from the registered owner
+  ---
+  duration_ms: 59.788012
+  type: 'test'
+  ...
+# Subtest: M2 accepts declared unavailable material without converting it to an execution result
+ok 44 - M2 accepts declared unavailable material without converting it to an execution result
+  ---
+  duration_ms: 62.731696
+  type: 'test'
+  ...
+# Subtest: M2 enforces attempt uniqueness across different record and operation identifiers
+ok 45 - M2 enforces attempt uniqueness across different record and operation identifiers
+  ---
+  duration_ms: 74.1275
+  type: 'test'
+  ...
+# Subtest: M2 observation retry is idempotent despite the existing attempt index
+ok 46 - M2 observation retry is idempotent despite the existing attempt index
+  ---
+  duration_ms: 77.774314
+  type: 'test'
+  ...
+# Subtest: M2 records rejected input against the intended request without a package reference
+ok 47 - M2 records rejected input against the intended request without a package reference
+  ---
+  duration_ms: 59.424001
+  type: 'test'
+  ...
+# Subtest: M2 attempt identity is shared by CHECKS and REJECTED_INPUT modes
+ok 48 - M2 attempt identity is shared by CHECKS and REJECTED_INPUT modes
+  ---
+  duration_ms: 62.567188
+  type: 'test'
+  ...
+# Subtest: M2 allows the same attempt label in a distinct request
+ok 49 - M2 allows the same attempt label in a distinct request
+  ---
+  duration_ms: 67.387709
+  type: 'test'
+  ...
+# Subtest: M2 accepts an empty check plan without implying a completed rerun
+ok 50 - M2 accepts an empty check plan without implying a completed rerun
+  ---
+  duration_ms: 52.500286
+  type: 'test'
+  ...
+# Subtest: M2 rejects an observation submitted by an investigator
+ok 51 - M2 rejects an observation submitted by an investigator
+  ---
+  duration_ms: 49.973134
+  type: 'test'
+  ...
+# Subtest: M2 concurrent registrations of one attempt cannot both update local state
+ok 52 - M2 concurrent registrations of one attempt cannot both update local state
+  ---
+  duration_ms: 68.181849
+  type: 'test'
+  ...
+# Subtest: M2 rejects case configuration with missing admission
+ok 53 - M2 rejects case configuration with missing admission
+  ---
+  duration_ms: 4.833156
+  type: 'test'
+  ...
+# Subtest: M2 rejects case configuration with altered profile digest
+ok 54 - M2 rejects case configuration with altered profile digest
+  ---
+  duration_ms: 7.413149
+  type: 'test'
+  ...
+# Subtest: M2 rejects case configuration with unsupported profile version
+ok 55 - M2 rejects case configuration with unsupported profile version
+  ---
+  duration_ms: 3.195461
+  type: 'test'
+  ...
+# Subtest: M2 rejects case configuration with unbundled profile
+ok 56 - M2 rejects case configuration with unbundled profile
+  ---
+  duration_ms: 3.218187
+  type: 'test'
+  ...
+# Subtest: M2 profile definitions and hashes agree with the packaged configuration
+ok 57 - M2 profile definitions and hashes agree with the packaged configuration
+  ---
+  duration_ms: 1.52841
+  type: 'test'
+  ...
+# Subtest: M2 accepts explicit registered scope roots and preserves source versions
+ok 58 - M2 accepts explicit registered scope roots and preserves source versions
+  ---
+  duration_ms: 63.726712
+  type: 'test'
+  ...
+# Subtest: M2 rejects request with wrong output size
+ok 59 - M2 rejects request with wrong output size
+  ---
+  duration_ms: 58.503075
+  type: 'test'
+  ...
+# Subtest: M2 rejects request with wrong output media type
+ok 60 - M2 rejects request with wrong output media type
+  ---
+  duration_ms: 62.965521
+  type: 'test'
+  ...
+# Subtest: M2 rejects request with wrong output slot
+ok 61 - M2 rejects request with wrong output slot
+  ---
+  duration_ms: 52.899206
+  type: 'test'
+  ...
+# Subtest: M2 rejects request with wrong process commitment
+ok 62 - M2 rejects request with wrong process commitment
+  ---
+  duration_ms: 50.330534
+  type: 'test'
+  ...
+# Subtest: M2 rejects request with wrong extra-root commitment
+ok 63 - M2 rejects request with wrong extra-root commitment
+  ---
+  duration_ms: 47.240215
+  type: 'test'
+  ...
+# Subtest: M2 rejects request with duplicate check identifier
+ok 64 - M2 rejects request with duplicate check identifier
+  ---
+  duration_ms: 39.536826
+  type: 'test'
+  ...
+# Subtest: M2 rejects request with foreign case process
+ok 65 - M2 rejects request with foreign case process
+  ---
+  duration_ms: 41.314118
+  type: 'test'
+  ...
+# Subtest: M2 rejects request with foreign case check input
+ok 66 - M2 rejects request with foreign case check input
+  ---
+  duration_ms: 40.200938
+  type: 'test'
+  ...
+# Subtest: M2 rejects request with unknown comparator
+ok 67 - M2 rejects request with unknown comparator
+  ---
+  duration_ms: 40.774778
+  type: 'test'
+  ...
+# Subtest: M2 rejects artifact targets and non-request predecessors
+ok 68 - M2 rejects artifact targets and non-request predecessors
+  ---
+  duration_ms: 56.663787
+  type: 'test'
+  ...
+# Subtest: M2 accepts a request revision only through a committed predecessor reference
+ok 69 - M2 accepts a request revision only through a committed predecessor reference
+  ---
+  duration_ms: 91.91718
+  type: 'test'
+  ...
+# Subtest: M2 accepts declared unknown TOOL environment without asserting rerun readiness
+ok 70 - M2 accepts declared unknown TOOL environment without asserting rerun readiness
+  ---
+  duration_ms: 59.462561
+  type: 'test'
+  ...
+# Subtest: M2 package registration retry returns one receipt and does not add history
+ok 71 - M2 package registration retry returns one receipt and does not add history
+  ---
+  duration_ms: 64.747445
+  type: 'test'
+  ...
+# Subtest: M2 designated reviewer may register a package without claiming exporter identity
+ok 72 - M2 designated reviewer may register a package without claiming exporter identity
+  ---
+  duration_ms: 58.868575
+  type: 'test'
+  ...
+# Subtest: M2 rejects package records registered by acquisition or oversight roles
+ok 73 - M2 rejects package records registered by acquisition or oversight roles
+  ---
+  duration_ms: 58.119607
+  type: 'test'
+  ...
+# Subtest: M2 rejects a package bound to a different request even with the same manifest digest
+ok 74 - M2 rejects a package bound to a different request even with the same manifest digest
+  ---
+  duration_ms: 68.049653
+  type: 'test'
+  ...
+# Subtest: M2 rejects observation history at another channel
+ok 75 - M2 rejects observation history at another channel
+  ---
+  duration_ms: 62.604905
+  type: 'test'
+  ...
+# Subtest: M2 rejects observation history at basis block itself
+ok 76 - M2 rejects observation history at basis block itself
+  ---
+  duration_ms: 70.776062
+  type: 'test'
+  ...
+# Subtest: M2 rejects observation history at a block before basis
+ok 77 - M2 rejects observation history at a block before basis
+  ---
+  duration_ms: 73.782704
+  type: 'test'
+  ...
+# Subtest: M2 applies history binding to REJECTED_INPUT as well as CHECKS
+ok 78 - M2 applies history binding to REJECTED_INPUT as well as CHECKS
+  ---
+  duration_ms: 62.974794
+  type: 'test'
+  ...
+# Subtest: M2 uses exact uint64 decimal chronology without losing precision
+ok 79 - M2 uses exact uint64 decimal chronology without losing precision
+  ---
+  duration_ms: 1.669788
+  type: 'test'
+  ...
+# Subtest: M2 accepts HASH_MATCH only as an attributed result for a registered descriptor
+ok 80 - M2 accepts HASH_MATCH only as an attributed result for a registered descriptor
+  ---
+  duration_ms: 136.834445
+  type: 'test'
+  ...
+# Subtest: M2 accepts HASH_MISMATCH only as an attributed result for a registered descriptor
+ok 81 - M2 accepts HASH_MISMATCH only as an attributed result for a registered descriptor
+  ---
+  duration_ms: 137.74436
+  type: 'test'
+  ...
+# Subtest: M2 accepts NOT_OBTAINED only as an attributed result for a registered descriptor
+ok 82 - M2 accepts NOT_OBTAINED only as an attributed result for a registered descriptor
+  ---
+  duration_ms: 61.947383
+  type: 'test'
+  ...
+# Subtest: M2 accepts NOT_CHECKED only as an attributed result for a registered descriptor
+ok 83 - M2 accepts NOT_CHECKED only as an attributed result for a registered descriptor
+  ---
+  duration_ms: 61.908697
+  type: 'test'
+  ...
+# Subtest: M2 accepts blob references to committed process outputs and report documents
+ok 84 - M2 accepts blob references to committed process outputs and report documents
+  ---
+  duration_ms: 76.865795
+  type: 'test'
+  ...
+# Subtest: M2 rejects a different digest even if the requested result is HASH_MISMATCH
+ok 85 - M2 rejects a different digest even if the requested result is HASH_MISMATCH
+  ---
+  duration_ms: 82.435707
+  type: 'test'
+  ...
+# Subtest: M2 rejection does not reserve attempt, operation, or observation identifiers
+ok 86 - M2 rejection does not reserve attempt, operation, or observation identifiers
+  ---
+  duration_ms: 69.060326
+  type: 'test'
+  ...
+# Subtest: M2 canonical check result order is independent of request check order
+ok 87 - M2 canonical check result order is independent of request check order
+  ---
+  duration_ms: 72.535259
+  type: 'test'
+  ...
+# Subtest: M2 rejected input remains linked to the intended request, not declared metadata
+ok 88 - M2 rejected input remains linked to the intended request, not declared metadata
+  ---
+  duration_ms: 64.277906
+  type: 'test'
+  ...
+# Subtest: M2 receipt recovery is read-only and preserves the original transaction identity
+ok 89 - M2 receipt recovery is read-only and preserves the original transaction identity
+  ---
+  duration_ms: 63.697891
+  type: 'test'
+  ...
+# Subtest: M2 second assigned reviewer cannot submit for another reviewer request
+ok 90 - M2 second assigned reviewer cannot submit for another reviewer request
+  ---
+  duration_ms: 64.15483
+  type: 'test'
+  ...
+# Subtest: M2 does not promote legacy case policy references or mutate old state on rejection
+ok 91 - M2 does not promote legacy case policy references or mutate old state on rejection
+  ---
+  duration_ms: 5.670889
+  type: 'test'
+  ...
+# (node:1059) Warning: SDK_ISOLATION: local business-logic tests; no SDK or network validation.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: canonical JSON sorts object keys recursively while preserving array order
+ok 92 - canonical JSON sorts object keys recursively while preserving array order
+  ---
+  duration_ms: 4.198979
+  type: 'test'
+  ...
+# Subtest: canonical JSON key ordering follows UTF-16 rather than locale sorting
+ok 93 - canonical JSON key ordering follows UTF-16 rather than locale sorting
+  ---
+  duration_ms: 0.868797
+  type: 'test'
+  ...
+# Subtest: Unicode content remains exact and is not silently normalized
+ok 94 - Unicode content remains exact and is not silently normalized
+  ---
+  duration_ms: 1.253108
+  type: 'test'
+  ...
+# Subtest: finite fractions and negative zero have explicit canonical encodings
+ok 95 - finite fractions and negative zero have explicit canonical encodings
+  ---
+  duration_ms: 5.796493
+  type: 'test'
+  ...
+# Subtest: strict JSON parsing rejects duplicate keys after decoding escapes
+ok 96 - strict JSON parsing rejects duplicate keys after decoding escapes
+  ---
+  duration_ms: 2.191553
+  type: 'test'
+  ...
+# Subtest: strict JSON parsing rejects malformed grammar, unsafe integers and nonfinite values
+ok 97 - strict JSON parsing rejects malformed grammar, unsafe integers and nonfinite values
+  ---
+  duration_ms: 1.049079
+  type: 'test'
+  ...
+# Subtest: strict parsing preserves prototype-like keys as data without changing the object prototype
+ok 98 - strict parsing preserves prototype-like keys as data without changing the object prototype
+  ---
+  duration_ms: 0.387356
+  type: 'test'
+  ...
+# Subtest: nonzero numeric text cannot silently underflow to zero
+ok 99 - nonzero numeric text cannot silently underflow to zero
+  ---
+  duration_ms: 0.317385
+  type: 'test'
+  ...
+# Subtest: JSON complexity limits reject oversized bytes, excessive nesting and excessive nodes
+ok 100 - JSON complexity limits reject oversized bytes, excessive nesting and excessive nodes
+  ---
+  duration_ms: 261.812811
+  type: 'test'
+  ...
+# Subtest: lone surrogate code units are rejected in parsed strings, keys and JS values
+ok 101 - lone surrogate code units are rejected in parsed strings, keys and JS values
+  ---
+  duration_ms: 2.072382
+  type: 'test'
+  ...
+# Subtest: unsupported JS values, cycles and array holes cannot be committed
+ok 102 - unsupported JS values, cycles and array holes cannot be committed
+  ---
+  duration_ms: 1.826982
+  type: 'test'
+  ...
+# Subtest: canonical serialization rejects accessors without executing them
+ok 103 - canonical serialization rejects accessors without executing them
+  ---
+  duration_ms: 0.398063
+  type: 'test'
+  ...
+# Subtest: SHA-256 byte hashing uses exact bytes and accepts Uint8Array views
+ok 104 - SHA-256 byte hashing uses exact bytes and accepts Uint8Array views
+  ---
+  duration_ms: 2.090008
+  type: 'test'
+  ...
+# Subtest: JSON commitments have a fixed independently computed domain-separated vector
+ok 105 - JSON commitments have a fixed independently computed domain-separated vector
+  ---
+  duration_ms: 0.987767
+  type: 'test'
+  ...
+# Subtest: actor references bind MSP and full client identity without ASCII-only client restrictions
+ok 106 - actor references bind MSP and full client identity without ASCII-only client restrictions
+  ---
+  duration_ms: 0.913333
+  type: 'test'
+  ...
+# Subtest: material references require exact fields, identifier syntax and lowercase digest
+ok 107 - material references require exact fields, identifier syntax and lowercase digest
+  ---
+  duration_ms: 1.458751
+  type: 'test'
+  ...
+# Subtest: reference shape acceptance does not pretend to check ledger existence or material kind
+ok 108 - reference shape acceptance does not pretend to check ledger existence or material kind
+  ---
+  duration_ms: 0.366159
+  type: 'test'
+  ...
+# Subtest: record and profile references retain separate case-scoped and global schemas
+ok 109 - record and profile references retain separate case-scoped and global schemas
+  ---
+  duration_ms: 0.63577
+  type: 'test'
+  ...
+# Subtest: blob descriptors bind one slot to byte length, media type and content digest
+ok 110 - blob descriptors bind one slot to byte length, media type and content digest
+  ---
+  duration_ms: 0.79894
+  type: 'test'
+  ...
+# Subtest: blob references require an exact owner version and slot, not only a file hash
+ok 111 - blob references require an exact owner version and slot, not only a file hash
+  ---
+  duration_ms: 0.535451
+  type: 'test'
+  ...
+# Subtest: checkpoint block numbers are canonical unsigned 64-bit decimal strings
+ok 112 - checkpoint block numbers are canonical unsigned 64-bit decimal strings
+  ---
+  duration_ms: 9.184958
+  type: 'test'
+  ...
+# Subtest: knowledge distinguishes supplied values from explained unknown or inapplicable fields
+ok 113 - knowledge distinguishes supplied values from explained unknown or inapplicable fields
+  ---
+  duration_ms: 1.015661
+  type: 'test'
+  ...
+# Subtest: input bindings distinguish record dependencies from exact producer output bytes
+ok 114 - input bindings distinguish record dependencies from exact producer output bytes
+  ---
+  duration_ms: 0.807538
+  type: 'test'
+  ...
+# Subtest: dependency normalization deduplicates exact references and does not mutate input
+ok 115 - dependency normalization deduplicates exact references and does not mutate input
+  ---
+  duration_ms: 1.353367
+  type: 'test'
+  ...
+# Subtest: dependency normalization rejects conflicting commitments for the same version
+ok 116 - dependency normalization rejects conflicting commitments for the same version
+  ---
+  duration_ms: 0.837585
+  type: 'test'
+  ...
+# Subtest: incident context and artifact dependencies are derived without invented support
+ok 117 - incident context and artifact dependencies are derived without invented support
+  ---
+  duration_ms: 0.868463
+  type: 'test'
+  ...
+# Subtest: process dependencies deduplicate the producer while preserving distinct input slots
+ok 118 - process dependencies deduplicate the producer while preserving distinct input slots
+  ---
+  duration_ms: 1.327875
+  type: 'test'
+  ...
+# Subtest: finding support produces an exact version-bound dependency set
+ok 119 - finding support produces an exact version-bound dependency set
+  ---
+  duration_ms: 0.657314
+  type: 'test'
+  ...
+# Subtest: report dependencies are the union of finding references across unique claims
+ok 120 - report dependencies are the union of finding references across unique claims
+  ---
+  duration_ms: 1.295029
+  type: 'test'
+  ...
+# Subtest: explicit directDeps must exactly match the sorted unique declared support
+ok 121 - explicit directDeps must exactly match the sorted unique declared support
+  ---
+  duration_ms: 2.563088
+  type: 'test'
+  ...
+# Subtest: envelope commitment seals semantic contents and returns an independent copy
+ok 122 - envelope commitment seals semantic contents and returns an independent copy
+  ---
+  duration_ms: 1.941667
+  type: 'test'
+  ...
+# Subtest: reordered object fields commit identically but changed contents do not
+ok 123 - reordered object fields commit identically but changed contents do not
+  ---
+  duration_ms: 1.905273
+  type: 'test'
+  ...
+# Subtest: verification detects mutations to content, identity, case, kind and admission policy
+ok 124 - verification detects mutations to content, identity, case, kind and admission policy
+  ---
+  duration_ms: 3.090846
+  type: 'test'
+  ...
+# Subtest: transport metadata cannot enter the semantic commitment envelope
+ok 125 - transport metadata cannot enter the semantic commitment envelope
+  ---
+  duration_ms: 1.226578
+  type: 'test'
+  ...
+# Subtest: envelope validation enforces version and body shape without inventing business admission
+ok 126 - envelope validation enforces version and body shape without inventing business admission
+  ---
+  duration_ms: 0.905375
+  type: 'test'
+  ...
+# Subtest: commitment builders enforce the total envelope size including the digest field
+ok 127 - commitment builders enforce the total envelope size including the digest field
+  ---
+  duration_ms: 430.718732
+  type: 'test'
+  ...
+1..127
+# tests 127
+# suites 0
+# pass 127
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5477.535748

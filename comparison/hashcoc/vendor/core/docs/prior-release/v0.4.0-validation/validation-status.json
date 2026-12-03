@@ -1,0 +1,29 @@
+{
+  "release": "0.4.0",
+  "classification": "LOCALLY_TESTED_CANDIDATE",
+  "environment": {
+    "node": "v22.16.0",
+    "npm": "10.9.2",
+    "dockerAvailable": false,
+    "liveFabricAvailable": false
+  },
+  "localTests": {
+    "command": "npm run test:isolated",
+    "tests": 190,
+    "pass": 190,
+    "fail": 0,
+    "skipped": 0,
+    "sdkIsolation": true
+  },
+  "nativeSdk": "NOT_RUN",
+  "fabricMetadata": "NOT_RUN",
+  "dockerRuntime": "NOT_RUN",
+  "fabricNetwork": "NOT_RUN",
+  "actualToolExecution": "HOST_NODE_TRUSTED_SYNTHETIC_FIXTURE",
+  "orchestration": "IN_MEMORY_FABRIC_ADAPTER",
+  "claimLimits": [
+    "No original-execution proof",
+    "No full PCC claim",
+    "No final dataset or benchmark results"
+  ]
+}

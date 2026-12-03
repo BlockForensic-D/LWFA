@@ -50,7 +50,7 @@ function execute(env,input,tool,work) {
   try {
     result=spawnSync('docker',dockerArgs(env,dir,name),{timeout:env.timeoutMs,killSignal:'SIGKILL',maxBuffer:env.maxOutputBytes});
   } finally {
-    // Name-based cleanup removes containers left running after Docker CLI termination.
+    // A killed Docker CLI can leave its container running; always remove by name.
     spawnSync('docker',['rm','-f',name],{timeout:15000,stdio:'ignore'});
     fs.rmSync(dir,{recursive:true,force:true});
   }

@@ -1,0 +1,80 @@
+{
+  "release": "0.4.0",
+  "node": "v22.16.0",
+  "checks": {
+    "syntaxFiles": 21,
+    "packageLocks": "CONSISTENT",
+    "profileDefinitions": "MATCH",
+    "publicMethods": [
+      "InitializeCase",
+      "RegisterMaterial",
+      "OpenReview",
+      "RegisterPackage",
+      "AppendObservation",
+      "GetCase",
+      "GetMaterialVersion",
+      "GetRecord",
+      "ListCaseJournal"
+    ],
+    "sourcePackage": "SELF_CONTAINED_LOCAL_IMPORTS",
+    "sdkMetadata": "NOT_CHECKED",
+    "fabricNetwork": "NOT_CHECKED"
+  },
+  "profiles": [
+    {
+      "profileKind": "ADMISSION",
+      "profileID": "alpha0",
+      "version": 3,
+      "sha256": "cee6ecbde88051c2be64c2b9f9cf43f0e4a28541d78f3dc13c80b110e155967a"
+    },
+    {
+      "profileKind": "POLICY",
+      "profileID": "pi0-m2",
+      "version": 3,
+      "sha256": "4d5bb716ad120be69d5d5d0ed8d1be2aea32b97ec14104bd343740c9f09506f6"
+    },
+    {
+      "profileKind": "VERIFIER",
+      "profileID": "nu0-m2",
+      "version": 3,
+      "sha256": "60bc63880678b340ab31b5e588eab1499e9fed2de9c5d0053ed15c32d29a83c0"
+    }
+  ],
+  "files": {
+    ".gitignore": "4c77fa65d86c13ec5caa5277f447ec27d0a17aaa59cceac9e4e0fd90543b400b",
+    "API.md": "7b4e76e52b31e24b6ff664eeb6601a01671b87dcbd7b412fede778f82d302632",
+    "chaincode/index.js": "a416e16505f52fb495eb36cf71eb42e34404225922bb7a9ba5330e00337c520e",
+    "chaincode/LWFAContract.js": "dcb84112cec2ce050bbd49119ceef7f60f7f0e1b4ff381e3a98abd4cea27194b",
+    "chaincode/model.js": "57900c49c523974955b1794fde098b0c0bf8350ca000c95d493ee53a9854dc7d",
+    "chaincode/package-lock.json": "d15c9048283121ae6a5ca30787ea5c84dbd4cad12aba7b0073ea8dc094bf2353",
+    "chaincode/package.json": "cb5602fc7c9fd25c5d52a88552f6c5b206317fa8f4d86eb6890a9591f0e252bc",
+    "chaincode/profiles.json": "b6537f77934ff47226124128239b342a887d3103ab1dba7472a2f10147c7510f",
+    "chaincode/state.js": "a4b6324f59ca28c3e23d4c0713d4286a0606d8503d375303e678d9ee04ebdba8",
+    "CHANGELOG.md": "9eee899ed158a3183a9f557efd5bc3d8faf0fe72f991bdaf65c3e703cad3de34",
+    "client/fabric.js": "193958fb2200c7adc58cfc33b8b4bbeb84b1e5d33ea7a9f13c293156235c99e3",
+    "client/history.js": "252c0d2cac7927947cfa0164571a9997605c4cb545daa453caf4633f76c712c0",
+    "client/io.js": "667e960739707e9169e4beec9315ee1898d8f433fe1980d16a12660d08b23acd",
+    "client/package.js": "ee1545574c1ab14889981da6d95087735bcc1beb22c107c34e44ed50c8ba4a2c",
+    "client/runner.js": "92624bcad975702a3fc80e5aa279696f09bea7dae7fde90a5a057dcb8d63fd40",
+    "client/smoke.js": "3f80414cb70ed06be068fe1ecb7beec5bde59f43f03e5a0b6309438023b821e9",
+    "docs/API_v031_REFERENCE.md": "94cb1c5e935532f5e2c0052ae57114e9089338ff8555faef0ef21d93e208755f",
+    "docs/IMPLEMENTATION_NOTES.md": "341f1339c039162c730e0db241d0fc99da06784b2a5e07fe0fcd56bf5ec5092c",
+    "docs/TERMINAL_GUIDE.md": "4af4e6e1e619511cb739fdfafb1c9e5d6e65f59ae77cc872c0d73326a4ea86d2",
+    "M2_STATUS.md": "cd929e2d0c226404ad1144c4f40c708a61bebbeda0b867138a85422ce03d0754",
+    "package-lock.json": "634383f8597bb609b5e27dfbf918c854916f994ce9d1d8af470ada9fe7c90c2f",
+    "package.json": "387f4999769bedddf96e5fba72e8680060313cd334ecf9b51abc2bfb53f16270",
+    "README.md": "ae8e2a2f893307a06a3a7aa521629a7b833bcc85b4b4fb8c6018685f1e3509cc",
+    "release-check.js": "414205236c20912d5c261a9795e82e280291cabd0b07b81f197eb98ef4b01814",
+    "scripts/run-all.sh": "eeb0313fd2cf0dffed60512884ba98582e5cee7686400b63749b47168e3d17ef",
+    "tests/helpers.cjs": "52a7a75469dec7fbd35c8a0ecfcbb21cf56a29780b95c67da7c606fb8f184e28",
+    "tests/history.test.js": "fc161e558b915f9a20497922007f198176cdb65371a226161d862c237add77ed",
+    "tests/integration.test.js": "8614ac7d088b49a0bd79ed9361cb97686273e42148cb0f047b5483736301315c",
+    "tests/package.test.js": "2101c1e02c311779fe41d8c682c3a43ac1aca2da9a462a5a295985ded9a9159a",
+    "tests/rules.test.js": "36c8d885710fb86e9fba037a8f288448f684074bd82c07dfe6e4859bc57bf899",
+    "tests/sdk-isolation.cjs": "585832861f34ffa4eaf6cd975b005cfecaca5c7de14ac69cc26352f0785ca13b",
+    "tests/smoke-plan.test.js": "6aa13274d03fd0f46d1418bf08fe46ef459f805b83e6e711e5ee0282da9b554d",
+    "tests/v04-fixture.cjs": "0f03892c36102537510eed8faef232230b40cf0acc5ee94961db0a003f1fe024",
+    "tests/v04.test.js": "7e31ac8eb45657db9fd8c1180fe1bedb8d6615228ecf4679e1f9cd5c2ee944d7",
+    "tools/auth-count.js": "9b033d7dbfa87a89b057fa6405069c52542ce07e1ea3f2bac3506a342c9c2885"
+  }
+}

@@ -150,7 +150,7 @@ function parseJson(source) {
     if (!match) syntax();
     pos += match[0].length;
     const n = Number(match[0]); number(n, `$@${pos}`);
-    // Non-zero inputs that underflow to zero are rejected.
+    // Do not silently collapse a non-zero input to zero through underflow.
     requireThat(n !== 0 || !/[1-9]/.test(match[0].split(/[eE]/)[0]),
       `$@${pos}`, 'numeric underflow', 'INVALID_NUMBER');
     return n;
@@ -191,8 +191,8 @@ function canonicalJson(value) {
       emit(']');
     } else {
       plain(v, '$'); emit('{');
-      // Direct key serialization preserves canonical ordering; JSON.stringify(sortedObject)
-      // would reorder integer-like property names according to JavaScript enumeration rules.
+      // Serialize keys directly: JSON.stringify(sortedObject) would re-order
+      // integer-like property names according to JS enumeration rules.
       const keys = Object.keys(v).sort();
       for (let i = 0; i < keys.length; i++) {
         if (i) emit(',');

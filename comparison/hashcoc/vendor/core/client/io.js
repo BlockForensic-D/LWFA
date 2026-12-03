@@ -72,8 +72,8 @@ function fileBytes(file, maximum = 16*1024*1024) {
     return fs.readFileSync(fd);
   } finally { fs.closeSync(fd); }
 }
-// Rejected manifests can exceed the parsing limit. Hashing uses one descriptor,
-// bounded memory, and a hard read limit; digest failures are operational errors.
+// Rejected manifests can exceed the parsing limit. Hash on one descriptor with
+// bounded memory and a hard read limit; inability to obtain a digest is operational.
 function rejectedFileDigest(file, maximum = PACKAGE_LIMITS.totalBytes) {
   const fail=code=>{const e=new Error(code);e.code=code;throw e;};
   if(!Number.isSafeInteger(maximum)||maximum<0||maximum>PACKAGE_LIMITS.totalBytes)fail('REJECTION_DIGEST_LIMIT_INVALID');

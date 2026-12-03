@@ -20,7 +20,7 @@ function assessResearchPackage(options) {
   if (Boolean(packageDir) !== Boolean(packageRecord)) throw new Error('PACKAGE_DIRECTORY_AND_RECORD_REQUIRED_TOGETHER');
   if (packageDir) {
     const assessment = P.assessPackage(packageDir, request, packageRecord, snapshot, anchor.checkpoint);
-    // Serialized output excludes executable bytes and maps and does not attest to tool execution.
+    // Do not serialize executable bytes/maps or imply the forensic tool was run.
     packageResult = Object.fromEntries(['binding','context','contextMeaning','materialResults',
       'reason','failureCodes','observationMode','contextFailure','meaning'].filter(k=>k in assessment)
       .map(k=>[k,assessment[k]]));

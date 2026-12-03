@@ -140,7 +140,7 @@ async function main() {
       contextMeaning:checked.contextMeaning,materialResults:checked.materialResults,history:checked.history,procedure:result.status,
       observationRef:m.recordRef(observation),trustModel:'TRUSTED_ORG3_PEER_VALIDATION_METADATA'});
     outcomes.push({version,procedure:result.status,recordID:observation.recordID});
-    // Deliberately invalid proposals are evaluated without broadcasting.
+    // Evaluate deliberately invalid proposals; these calls are never broadcast.
     const base={schemaVersion:'1.0',caseID,operationID:`negative-v${version}`,recordID:`negative-v${version}`,observation:body};
     const controls=[['wrong-reviewer',fi,p=>p,'UNAUTHORIZED'],
       ['missing-execution',ir,p=>{delete p.observation.checkResults[0].execution;return p;},'SCHEMA_ERROR'],

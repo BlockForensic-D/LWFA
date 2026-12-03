@@ -1,0 +1,20 @@
+[
+  {
+    "profileKind": "ADMISSION",
+    "profileID": "alpha0",
+    "version": 3,
+    "sha256": "cee6ecbde88051c2be64c2b9f9cf43f0e4a28541d78f3dc13c80b110e155967a"
+  },
+  {
+    "profileKind": "POLICY",
+    "profileID": "pi0-m2",
+    "version": 3,
+    "sha256": "4d5bb716ad120be69d5d5d0ed8d1be2aea32b97ec14104bd343740c9f09506f6"
+  },
+  {
+    "profileKind": "VERIFIER",
+    "profileID": "nu0-m2",
+    "version": 3,
+    "sha256": "60bc63880678b340ab31b5e588eab1499e9fed2de9c5d0053ed15c32d29a83c0"
+  }
+]

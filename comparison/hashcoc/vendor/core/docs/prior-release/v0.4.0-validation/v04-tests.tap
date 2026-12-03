@@ -1,0 +1,230 @@
+(node:1447) Warning: SDK_ISOLATION: local business-logic tests; no SDK or network validation.
+(Use `node --trace-warnings ...` to show where the warning was created)
+TAP version 13
+# (node:1453) Warning: SDK_ISOLATION: local business-logic tests; no SDK or network validation.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: v04 native host tool produces real JSON and attributed EXECUTED_MATCH passes local admission
+ok 1 - v04 native host tool produces real JSON and attributed EXECUTED_MATCH passes local admission
+  ---
+  duration_ms: 378.105553
+  type: 'test'
+  ...
+# Subtest: v04 false expected output at registration is exposed by actual host rerun
+ok 2 - v04 false expected output at registration is exposed by actual host rerun
+  ---
+  duration_ms: 246.192198
+  type: 'test'
+  ...
+# Subtest: v04 rejects missing evidence without state change
+ok 3 - v04 rejects missing evidence without state change
+  ---
+  duration_ms: 241.728911
+  type: 'test'
+  ...
+# Subtest: v04 rejects wrong tool without state change
+ok 4 - v04 rejects wrong tool without state change
+  ---
+  duration_ms: 264.869443
+  type: 'test'
+  ...
+# Subtest: v04 rejects wrong input digest without state change
+ok 5 - v04 rejects wrong input digest without state change
+  ---
+  duration_ms: 221.657944
+  type: 'test'
+  ...
+# Subtest: v04 rejects wrong process without state change
+ok 6 - v04 rejects wrong process without state change
+  ---
+  duration_ms: 259.342288
+  type: 'test'
+  ...
+# Subtest: v04 rejects wrong environment without state change
+ok 7 - v04 rejects wrong environment without state change
+  ---
+  duration_ms: 239.826202
+  type: 'test'
+  ...
+# Subtest: v04 rejects wrong parameters without state change
+ok 8 - v04 rejects wrong parameters without state change
+  ---
+  duration_ms: 225.073287
+  type: 'test'
+  ...
+# Subtest: v04 rejects wrong expected output without state change
+ok 9 - v04 rejects wrong expected output without state change
+  ---
+  duration_ms: 233.749854
+  type: 'test'
+  ...
+# Subtest: v04 rejects missing actual output without state change
+ok 10 - v04 rejects missing actual output without state change
+  ---
+  duration_ms: 271.54485
+  type: 'test'
+  ...
+# Subtest: v04 rejects wrong raw stdout without state change
+ok 11 - v04 rejects wrong raw stdout without state change
+  ---
+  duration_ms: 244.069319
+  type: 'test'
+  ...
+# Subtest: v04 rejects contradictory result without state change
+ok 12 - v04 rejects contradictory result without state change
+  ---
+  duration_ms: 226.488557
+  type: 'test'
+  ...
+# Subtest: v04 rejects contradictory digest comparison without state change
+ok 13 - v04 rejects contradictory digest comparison without state change
+  ---
+  duration_ms: 237.282546
+  type: 'test'
+  ...
+# Subtest: v04 rejects unknown comparator without state change
+ok 14 - v04 rejects unknown comparator without state change
+  ---
+  duration_ms: 223.362569
+  type: 'test'
+  ...
+# Subtest: v04 rejects unknown comparator version without state change
+ok 15 - v04 rejects unknown comparator version without state change
+  ---
+  duration_ms: 248.785744
+  type: 'test'
+  ...
+# Subtest: v04 rejects missing comparisons without state change
+ok 16 - v04 rejects missing comparisons without state change
+  ---
+  duration_ms: 225.039218
+  type: 'test'
+  ...
+# Subtest: v04 rejects wrong runner without state change
+ok 17 - v04 rejects wrong runner without state change
+  ---
+  duration_ms: 252.79442
+  type: 'test'
+  ...
+# Subtest: v04 rejects unknown evidence field without state change
+ok 18 - v04 rejects unknown evidence field without state change
+  ---
+  duration_ms: 242.144544
+  type: 'test'
+  ...
+# Subtest: v04 rejects invalid start time without state change
+ok 19 - v04 rejects invalid start time without state change
+  ---
+  duration_ms: 287.947652
+  type: 'test'
+  ...
+# Subtest: v04 rejects finish before start without state change
+ok 20 - v04 rejects finish before start without state change
+  ---
+  duration_ms: 241.293158
+  type: 'test'
+  ...
+# Subtest: v04 rejects successful outcome with exit error without state change
+ok 21 - v04 rejects successful outcome with exit error without state change
+  ---
+  duration_ms: 251.536526
+  type: 'test'
+  ...
+# Subtest: v04 rejects successful outcome with signal without state change
+ok 22 - v04 rejects successful outcome with signal without state change
+  ---
+  duration_ms: 222.008194
+  type: 'test'
+  ...
+# Subtest: v04 rejects foreign check without state change
+ok 23 - v04 rejects foreign check without state change
+  ---
+  duration_ms: 255.076072
+  type: 'test'
+  ...
+# Subtest: v04 rejects missing check without state change
+ok 24 - v04 rejects missing check without state change
+  ---
+  duration_ms: 267.176497
+  type: 'test'
+  ...
+# Subtest: v04 rejects duplicate check without state change
+ok 25 - v04 rejects duplicate check without state change
+  ---
+  duration_ms: 226.014029
+  type: 'test'
+  ...
+# Subtest: v04 rejects NOT_RUN with evidence without state change
+ok 26 - v04 rejects NOT_RUN with evidence without state change
+  ---
+  duration_ms: 237.964209
+  type: 'test'
+  ...
+# Subtest: v04 rejects unavailable executed environment without state change
+ok 27 - v04 rejects unavailable executed environment without state change
+  ---
+  duration_ms: 243.532332
+  type: 'test'
+  ...
+# Subtest: v04 rejects JSON comparator with non JSON output without state change
+ok 28 - v04 rejects JSON comparator with non JSON output without state change
+  ---
+  duration_ms: 242.256301
+  type: 'test'
+  ...
+# Subtest: v04 nonzero has EXECUTION_ERROR and no comparison verdict
+ok 29 - v04 nonzero has EXECUTION_ERROR and no comparison verdict
+  ---
+  duration_ms: 250.67651
+  type: 'test'
+  ...
+# Subtest: v04 timeout has EXECUTION_ERROR and no comparison verdict
+ok 30 - v04 timeout has EXECUTION_ERROR and no comparison verdict
+  ---
+  duration_ms: 256.733548
+  type: 'test'
+  ...
+# Subtest: v04 invalid-json has EXECUTION_ERROR and no comparison verdict
+ok 31 - v04 invalid-json has EXECUTION_ERROR and no comparison verdict
+  ---
+  duration_ms: 236.347948
+  type: 'test'
+  ...
+# Subtest: v04 preflight input mismatch does not execute
+ok 32 - v04 preflight input mismatch does not execute
+  ---
+  duration_ms: 225.703466
+  type: 'test'
+  ...
+# Subtest: v04 preflight expected mismatch does not execute
+ok 33 - v04 preflight expected mismatch does not execute
+  ---
+  duration_ms: 239.242223
+  type: 'test'
+  ...
+# Subtest: v04 preflight tool mismatch does not execute
+ok 34 - v04 preflight tool mismatch does not execute
+  ---
+  duration_ms: 272.499375
+  type: 'test'
+  ...
+# Subtest: v04 canonical JSON permits formatting/key order differences but preserves arrays and values
+ok 35 - v04 canonical JSON permits formatting/key order differences but preserves arrays and values
+  ---
+  duration_ms: 1.409847
+  type: 'test'
+  ...
+# Subtest: v04 docker argument builder isolates tool/input without host credentials or shell interpolation
+ok 36 - v04 docker argument builder isolates tool/input without host credentials or shell interpolation
+  ---
+  duration_ms: 0.942721
+  type: 'test'
+  ...
+1..36
+# tests 36
+# suites 0
+# pass 36
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8763.880734

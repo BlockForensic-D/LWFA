@@ -1,0 +1,11 @@
+{
+  "sourceArchive": "LWFA_Code_Update_v0_3_1.zip",
+  "sha256": "ff937c52fb1e09d42d291936f6fb39a09af3d6da2931e979510112f3990fa049",
+  "unchangedFiles": [
+    "chaincode/state.js",
+    "chaincode/index.js"
+  ],
+  "baselineNativeTestsReportedByLab": 127,
+  "sourceGateLogCitation": "turn77file0 lines 700-708",
+  "note": "The existing lab runtime archive is verified by run-all.sh locally; it is not bundled or claimed accessible here."
+}

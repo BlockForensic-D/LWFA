@@ -1,0 +1,37 @@
+{
+  "format": "HASH_COC_REFERENCE_1",
+  "label": "Hash-CoC reference baseline: integrity, version binding and registration trace",
+  "authorship": "Authored reduced-obligation checker using the same LWFA record format; not a reproduction of B-CoC or any other published implementation.",
+  "pairedInputs": ["raw Fabric blocks", "recorded reviewer checkpoint", "request record", "package record", "package files", "presented disclosure when supplied"],
+  "commonTrust": "Original captured Org3 TLS acquisition and peer validation flags; no independent signature/MSP/consensus verification and no fresh peer connection.",
+  "evaluates": [
+    "Raw block data hash, block ordering, previous hash and expected endpoint through the shared loader",
+    "Record envelope commitments and immutable record replay through the shared loader",
+    "Creator-to-declared-actor binding for all replayed case records using Fabric ClientIdentity",
+    "Request/package/manifest binding; intended target, version, basis, scope and check-plan identity",
+    "Request and package chronology relative to the committed basis checkpoint",
+    "All supplied metadata records match the ledger and occur at or before the basis",
+    "The requested target material version is present",
+    "All declared blobs of supplied materials have exactly one matching descriptor; SHA-256 and byte length recomputed for available files",
+    "Declared check-plan tool coverage and digest binding; available tool file hashes",
+    "Included presented-history record envelopes and transaction positions match replay",
+    "Registration trail: record/version commitment, actor, transaction ID, block and index"
+  ],
+  "doesNotEvaluate": [
+    "Transitive material dependency completeness",
+    "Which limitations, challenges or issue events must be supplied for a review",
+    "Completeness of presented review/disclosure history",
+    "Meaning of stale basis, predecessor or prior-review challenges and their dispositions",
+    "Scoped actor authorization and authority transitions",
+    "Actual custody transfers; those events are not modeled by the available experiment",
+    "Forensic procedure execution, ground truth or legal admissibility"
+  ],
+  "statuses": {
+    "NOT_EVALUATED": "Outside this reference profile; never recode as acceptance, failure or false negative.",
+    "NOT_OBTAINED": "Required declared bytes unavailable; distinct from a hash mismatch.",
+    "MATCH": "Only the named binding or integrity dimension matches.",
+    "VALID": "Package input structure and bindings were processed; this is not a global evidence verdict. Check materialResults separately."
+  },
+  "fullComparator": "Unmodified v081 disclosure/lib/assurance.js and embedded core client. Forensic rerun remains NOT_RUN in this entrypoint.",
+  "backgroundOnly": "https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.Tokenomics.2019.12"
+}

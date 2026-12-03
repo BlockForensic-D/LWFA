@@ -203,7 +203,7 @@ function assertReceipt(receipt) {
   }
 }
 
-/** Receipt lookup after authentication and case access, before mutable business checks. */
+/** Call after authentication/case access and before mutable business checks. */
 async function readReceipt(uow, caseID, actor, operationID, inputHash, operationName) {
   receiptArguments(caseID, actor, operationID, inputHash, operationName);
   const receipt = await uow.read('operation', [caseID, actor.mspID, actor.clientID, operationID]);
@@ -216,7 +216,7 @@ async function readReceipt(uow, caseID, actor, operationID, inputHash, operation
   return clone(receipt);
 }
 
-/** Stages the head, immutable journal event, and immutable receipt without flushing writes. */
+/** Stage head, immutable journal event and immutable receipt; never flush here. */
 async function stageMutation(uow, { caseID, actor, operationID, operationName,
   inputHash, resultRef, recordID, txID, initialize = false }) {
   receiptArguments(caseID, actor, operationID, inputHash, operationName);
