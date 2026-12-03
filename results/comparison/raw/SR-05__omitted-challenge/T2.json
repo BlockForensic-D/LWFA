@@ -1,0 +1,27 @@
+{
+ "format": "LWFA_RAW_OUTPUT_2",
+ "runID": "lwfa-v2.2-20261005T185348Z-840a665b",
+ "rowID": "SR-05/omitted-challenge",
+ "checker": "T2",
+ "checkerVersion": "kit-RELEASE_SHA256:45ce4ed4d77d45a68c928538d801deb7fb3a3a75fb4a1c7fcbcd88a37b67ec4d",
+ "serialization": "CANON_VALUE_1: object keys sorted; Map -> {$map}, Buffer -> {$bytes:{sha256,length}}, BigInt -> {$bigint}; field values otherwise unchanged",
+ "execution": "COMPLETED",
+ "error": null,
+ "output": {
+  "binding": "MATCH",
+  "context": "UNSATISFIED",
+  "contextFailure": {
+   "changed": [],
+   "missing": [
+    "challenge-runtime"
+   ],
+   "reasonPaths": [
+    "manifest.issues:challenge-runtime"
+   ],
+   "unexpected": []
+  },
+  "materialResults": [],
+  "meaning": "Required registered context was not supplied exactly; no backfill or rerun",
+  "reason": "PACKAGE_ISSUE_CONTEXT_MISSING_OR_DIFFERENT"
+ }
+}

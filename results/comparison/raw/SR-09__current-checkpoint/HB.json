@@ -1,0 +1,647 @@
+{
+ "format": "LWFA_RAW_OUTPUT_2",
+ "runID": "lwfa-v2.2-20261005T185348Z-840a665b",
+ "rowID": "SR-09/current-checkpoint",
+ "checker": "HB",
+ "checkerVersion": "hashcoc-release-files:5135cc4e0108c9e2e0af3434a00638a971ca9b212a73282b206c72a73f45846d",
+ "serialization": "CANON_VALUE_1: object keys sorted; Map -> {$map}, Buffer -> {$bytes:{sha256,length}}, BigInt -> {$bigint}; field values otherwise unchanged",
+ "execution": "COMPLETED",
+ "error": null,
+ "output": {
+  "binding": "MATCH",
+  "checkpoint": {
+   "blockHeaderHash": "301f7b07e7186c7df21b49478c5cc869aeaf0ddd25779256a5d6e7a9f6b81c6c",
+   "blockNumber": "223",
+   "channelID": "forensic-channel"
+  },
+  "creatorBinding": "BOUND",
+  "format": "HASH_COC_REFERENCE_1",
+  "input": "VALID",
+  "materialResults": [
+   {
+    "blobRef": {
+     "ownerVersionRef": {
+      "caseID": "SR-pc20261002T014736-SR-09",
+      "commitment": "41e22eb925e3064a83cfc0bb3936abe31ad4c71e2e40ea3b47aa752c39e8e972",
+      "objectID": "artifact-bashrc",
+      "version": 1
+     },
+     "sha256": "d7e9b8beb94ff9f73771ac565847ba029bc97f5dcf97ad0520b632cd33207943",
+     "slotID": "source"
+    },
+    "expectedByteLength": 301,
+    "expectedSHA256": "d7e9b8beb94ff9f73771ac565847ba029bc97f5dcf97ad0520b632cd33207943",
+    "observedByteLength": 301,
+    "observedSHA256": "d7e9b8beb94ff9f73771ac565847ba029bc97f5dcf97ad0520b632cd33207943",
+    "relativePath": "files/blob-0.bin",
+    "status": "HASH_MATCH"
+   },
+   {
+    "blobRef": {
+     "ownerVersionRef": {
+      "caseID": "SR-pc20261002T014736-SR-09",
+      "commitment": "7007f7183a227e7a6546249641872898e43cf7200ca3f4698f34a12b528ec60b",
+      "objectID": "artifact-cron",
+      "version": 1
+     },
+     "sha256": "159ea317ea7585c4c308478a4cb1653f9597e995770ca963562d2a0784169e73",
+     "slotID": "source"
+    },
+    "expectedByteLength": 49,
+    "expectedSHA256": "159ea317ea7585c4c308478a4cb1653f9597e995770ca963562d2a0784169e73",
+    "observedByteLength": 49,
+    "observedSHA256": "159ea317ea7585c4c308478a4cb1653f9597e995770ca963562d2a0784169e73",
+    "relativePath": "files/blob-1.bin",
+    "status": "HASH_MATCH"
+   },
+   {
+    "blobRef": {
+     "ownerVersionRef": {
+      "caseID": "SR-pc20261002T014736-SR-09",
+      "commitment": "851c564599cdcabc1bace3591e9ea9c7eb7e448feda7c939fa548bb1cb62fce6",
+      "objectID": "artifact-systemd",
+      "version": 1
+     },
+     "sha256": "d6e81e92755cac6fea74bfea12695079667fb72905cd15aa010dda0f9a0c0574",
+     "slotID": "source"
+    },
+    "expectedByteLength": 259,
+    "expectedSHA256": "d6e81e92755cac6fea74bfea12695079667fb72905cd15aa010dda0f9a0c0574",
+    "observedByteLength": 259,
+    "observedSHA256": "d6e81e92755cac6fea74bfea12695079667fb72905cd15aa010dda0f9a0c0574",
+    "relativePath": "files/blob-2.bin",
+    "status": "HASH_MATCH"
+   },
+   {
+    "blobRef": {
+     "ownerVersionRef": {
+      "caseID": "SR-pc20261002T014736-SR-09",
+      "commitment": "6f18aa54463c0feee1ecb5678d639829e9a5e5a42251e918780671bac44b81a5",
+      "objectID": "exam-bashrc",
+      "version": 1
+     },
+     "sha256": "7461f444de90ed75ec312a7403dc21ca685d06ea747ce77e05f2620bc29bf5b3",
+     "slotID": "parsed"
+    },
+    "expectedByteLength": 352,
+    "expectedSHA256": "7461f444de90ed75ec312a7403dc21ca685d06ea747ce77e05f2620bc29bf5b3",
+    "observedByteLength": 352,
+    "observedSHA256": "7461f444de90ed75ec312a7403dc21ca685d06ea747ce77e05f2620bc29bf5b3",
+    "relativePath": "files/blob-3.bin",
+    "status": "HASH_MATCH"
+   },
+   {
+    "blobRef": {
+     "ownerVersionRef": {
+      "caseID": "SR-pc20261002T014736-SR-09",
+      "commitment": "5939181cb4408f48c218a1e51d6aa372d0e76d520cbcfb147d1ae2d5b7ca32f5",
+      "objectID": "exam-cron",
+      "version": 1
+     },
+     "sha256": "9c35b5bb90c23811ee551bd94c2ee642eb1f2f1c24704f5babe90564ccbf9319",
+     "slotID": "parsed"
+    },
+    "expectedByteLength": 308,
+    "expectedSHA256": "9c35b5bb90c23811ee551bd94c2ee642eb1f2f1c24704f5babe90564ccbf9319",
+    "observedByteLength": 308,
+    "observedSHA256": "9c35b5bb90c23811ee551bd94c2ee642eb1f2f1c24704f5babe90564ccbf9319",
+    "relativePath": "files/blob-4.bin",
+    "status": "HASH_MATCH"
+   },
+   {
+    "blobRef": {
+     "ownerVersionRef": {
+      "caseID": "SR-pc20261002T014736-SR-09",
+      "commitment": "1891786a809f897ffc94b651ab672a38a9c85ec4ad323cc585dc283a77684a92",
+      "objectID": "exam-systemd",
+      "version": 1
+     },
+     "sha256": "e0f1b630759df6f438eb90213705cc110e7268476296465b74cbc11743f08d85",
+     "slotID": "parsed"
+    },
+    "expectedByteLength": 507,
+    "expectedSHA256": "e0f1b630759df6f438eb90213705cc110e7268476296465b74cbc11743f08d85",
+    "observedByteLength": 507,
+    "observedSHA256": "e0f1b630759df6f438eb90213705cc110e7268476296465b74cbc11743f08d85",
+    "relativePath": "files/blob-5.bin",
+    "status": "HASH_MATCH"
+   },
+   {
+    "blobRef": {
+     "ownerVersionRef": {
+      "caseID": "SR-pc20261002T014736-SR-09",
+      "commitment": "266e29baac75fe72ce0eed6ca4b59ff1fd7efe88104f2610b48b01e84ee4cdb8",
+      "objectID": "report-v1",
+      "version": 1
+     },
+     "sha256": "232ac9e51d2196f0a6e04cfac8c42556371e1ccf1de4676eb73c663d3bcdc8d1",
+     "slotID": "report"
+    },
+    "expectedByteLength": 553,
+    "expectedSHA256": "232ac9e51d2196f0a6e04cfac8c42556371e1ccf1de4676eb73c663d3bcdc8d1",
+    "observedByteLength": 553,
+    "observedSHA256": "232ac9e51d2196f0a6e04cfac8c42556371e1ccf1de4676eb73c663d3bcdc8d1",
+    "relativePath": "files/blob-6.bin",
+    "status": "HASH_MATCH"
+   }
+  ],
+  "meaning": "Dimension-specific checks only; no global evidence acceptance, truth, or legal-admissibility verdict.",
+  "obligations": {
+   "basisContextCompleteness": "NOT_EVALUATED",
+   "challengeSemantics": "NOT_EVALUATED",
+   "custodyTransferContinuity": "NOT_EVALUATED_NO_TRANSFER_RECORDS",
+   "forensicProcedure": "NOT_RUN",
+   "materialDependencyCompleteness": "NOT_EVALUATED",
+   "presentedHistoryCompleteness": "NOT_EVALUATED",
+   "scopedAuthority": "NOT_EVALUATED"
+  },
+  "presentedRecordsIntegrity": "NOT_PRESENTED",
+  "registrationTrail": [
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=AssuranceReviewer::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org2MSP"
+    },
+    "position": {
+     "block": "202",
+     "index": 0,
+     "txID": "5c9c621c893e16b002b1efefeace624c0b89bcbe7e9dd24da4f6689f37f510a4"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "e875d2598454e0dcfaa422ad487f817bde3982e0b16587a347ff15326a6a11bf",
+     "kind": "CASE_CONFIG",
+     "recordID": "case-config"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=AcquisitionOperator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "materialRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "40e83dcbb5d1ee46a0ed3d865d52d4bbfad5edce4a6386c5219ec1b1e4322cf8",
+     "objectID": "incident-v1",
+     "version": 1
+    },
+    "materialType": "CONTEXT",
+    "position": {
+     "block": "203",
+     "index": 0,
+     "txID": "a2611df01d9874776800df61742c0513f18672a67d8577b15e1316a71c0fb5ef"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "40e83dcbb5d1ee46a0ed3d865d52d4bbfad5edce4a6386c5219ec1b1e4322cf8",
+     "kind": "MATERIAL_VERSION",
+     "recordID": "incident-v1"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=AcquisitionOperator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "position": {
+     "block": "204",
+     "index": 0,
+     "txID": "d5a33ef58f093d8f0a60f5fb58d1c37238aa740337665c30f86179c97733321b"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "193978d565fbac0364f6f74a6d1cc42f44f92de24145deebc69c3b092b73f5b9",
+     "kind": "ISSUE",
+     "recordID": "limit-acquisition"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=AcquisitionOperator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "position": {
+     "block": "205",
+     "index": 0,
+     "txID": "acae49f30cbd47cfdd47eb79e1ca530b1117bc49ab993a8679795c6bd0db7014"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "d314d83ec648681b09c44859a39095f573329692ddc99a7616ac31e55d8ac99d",
+     "kind": "ISSUE",
+     "recordID": "limit-auth-logs"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=AcquisitionOperator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "materialRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "7007f7183a227e7a6546249641872898e43cf7200ca3f4698f34a12b528ec60b",
+     "objectID": "artifact-cron",
+     "version": 1
+    },
+    "materialType": "ARTIFACT",
+    "position": {
+     "block": "206",
+     "index": 0,
+     "txID": "3f72d48d26485c1cd08c59e677ea5fdb107d02c1a9c4b4bff7b8a449e6aef68f"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "7007f7183a227e7a6546249641872898e43cf7200ca3f4698f34a12b528ec60b",
+     "kind": "MATERIAL_VERSION",
+     "recordID": "artifact-cron"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=ForensicInvestigator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "materialRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "5939181cb4408f48c218a1e51d6aa372d0e76d520cbcfb147d1ae2d5b7ca32f5",
+     "objectID": "exam-cron",
+     "version": 1
+    },
+    "materialType": "PROCESS",
+    "position": {
+     "block": "207",
+     "index": 0,
+     "txID": "1ae05edc1a3e937eb64be1f8f9baa3838aad99ec788720117bc58fdfe619f987"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "5939181cb4408f48c218a1e51d6aa372d0e76d520cbcfb147d1ae2d5b7ca32f5",
+     "kind": "MATERIAL_VERSION",
+     "recordID": "exam-cron"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=AcquisitionOperator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "materialRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "41e22eb925e3064a83cfc0bb3936abe31ad4c71e2e40ea3b47aa752c39e8e972",
+     "objectID": "artifact-bashrc",
+     "version": 1
+    },
+    "materialType": "ARTIFACT",
+    "position": {
+     "block": "208",
+     "index": 0,
+     "txID": "54888d67aecaed91016bb00db65de17c84fc7924f3785758fec08345819f4dc7"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "41e22eb925e3064a83cfc0bb3936abe31ad4c71e2e40ea3b47aa752c39e8e972",
+     "kind": "MATERIAL_VERSION",
+     "recordID": "artifact-bashrc"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=ForensicInvestigator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "materialRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "6f18aa54463c0feee1ecb5678d639829e9a5e5a42251e918780671bac44b81a5",
+     "objectID": "exam-bashrc",
+     "version": 1
+    },
+    "materialType": "PROCESS",
+    "position": {
+     "block": "209",
+     "index": 0,
+     "txID": "df2fc68509334880a8ecfcb7893b0d7fdad14ed5920fb04aa3fcb504c277bfb2"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "6f18aa54463c0feee1ecb5678d639829e9a5e5a42251e918780671bac44b81a5",
+     "kind": "MATERIAL_VERSION",
+     "recordID": "exam-bashrc"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=AcquisitionOperator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "materialRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "851c564599cdcabc1bace3591e9ea9c7eb7e448feda7c939fa548bb1cb62fce6",
+     "objectID": "artifact-systemd",
+     "version": 1
+    },
+    "materialType": "ARTIFACT",
+    "position": {
+     "block": "210",
+     "index": 0,
+     "txID": "6138d3ce47038fb4e5f96d24743212239bb76deb160ed07b2f69942c24ee4d3e"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "851c564599cdcabc1bace3591e9ea9c7eb7e448feda7c939fa548bb1cb62fce6",
+     "kind": "MATERIAL_VERSION",
+     "recordID": "artifact-systemd"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=ForensicInvestigator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "materialRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "1891786a809f897ffc94b651ab672a38a9c85ec4ad323cc585dc283a77684a92",
+     "objectID": "exam-systemd",
+     "version": 1
+    },
+    "materialType": "PROCESS",
+    "position": {
+     "block": "211",
+     "index": 0,
+     "txID": "b53415772c688570180697a1e143d16de5ca77b1a36e92129bbafcdf8a28ce84"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "1891786a809f897ffc94b651ab672a38a9c85ec4ad323cc585dc283a77684a92",
+     "kind": "MATERIAL_VERSION",
+     "recordID": "exam-systemd"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=ForensicInvestigator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "materialRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "096c11e8bc010913ab7adcf7e2e59b99ef7659dae32c95064d015c3ad0d56f2a",
+     "objectID": "analysis-v1",
+     "version": 1
+    },
+    "materialType": "PROCESS",
+    "position": {
+     "block": "212",
+     "index": 0,
+     "txID": "a18b1de0cce5afa721da67bb3a09f7ea44b0de16922b822f3218c6d7538bfc28"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "096c11e8bc010913ab7adcf7e2e59b99ef7659dae32c95064d015c3ad0d56f2a",
+     "kind": "MATERIAL_VERSION",
+     "recordID": "analysis-v1"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=ForensicInvestigator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "materialRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "954abcc8c7c453d515f1c6f086590242012763d18f5dec310ee6ca0176e7c3f1",
+     "objectID": "finding-v1",
+     "version": 1
+    },
+    "materialType": "FINDING",
+    "position": {
+     "block": "213",
+     "index": 0,
+     "txID": "2a8a40e84d7571f6b6cf34bd34803c92c67ba13224cd226a5c4a7a06002e6d86"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "954abcc8c7c453d515f1c6f086590242012763d18f5dec310ee6ca0176e7c3f1",
+     "kind": "MATERIAL_VERSION",
+     "recordID": "finding-v1"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=ForensicInvestigator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "materialRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "266e29baac75fe72ce0eed6ca4b59ff1fd7efe88104f2610b48b01e84ee4cdb8",
+     "objectID": "report-v1",
+     "version": 1
+    },
+    "materialType": "REPORT",
+    "position": {
+     "block": "214",
+     "index": 0,
+     "txID": "6caf3c53ee28fe71c0f70df90e0a0af5fa75010de557a212c7b4381ed9dd33e7"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "266e29baac75fe72ce0eed6ca4b59ff1fd7efe88104f2610b48b01e84ee4cdb8",
+     "kind": "MATERIAL_VERSION",
+     "recordID": "report-v1"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=IndependentReviewer::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org3MSP"
+    },
+    "position": {
+     "block": "215",
+     "index": 0,
+     "txID": "361b6fec52e6ef5d3faa7a367f946cea894f6fef3c15c5c4740543b2a0964745"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "cda31a7424c7add7c89877abd6528b9eeaf1acd7a9bf2dd04a480aebbf5a7403",
+     "kind": "ISSUE",
+     "recordID": "challenge-runtime"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=AssuranceReviewer::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org2MSP"
+    },
+    "position": {
+     "block": "216",
+     "index": 0,
+     "txID": "1baa60a3298058fd5350cb2d3e496868c6c08fb384f09ccd07b076b50e745620"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "3158db4b482f86494c88df37786429c33476a6bd9f820ec32907a90a12b02df3",
+     "kind": "REVIEW_REQUEST",
+     "recordID": "review-request"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=ForensicInvestigator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "position": {
+     "block": "217",
+     "index": 0,
+     "txID": "b6e82cf34c11c1dc4dcc3c4c8f8a8a30cfeb920d39c685719ca86023bde7f86b"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "41ef0a983382586405a4b952a97208048b8d68b691bc4186bd71e8cd388e137a",
+     "kind": "PACKAGE_RECORD",
+     "recordID": "review-package"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=IndependentReviewer::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org3MSP"
+    },
+    "position": {
+     "block": "218",
+     "index": 0,
+     "txID": "70b618fcf2842e48148b95739b3c38d6b7549dd52d5f973813de6f384e205331"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "25211c48be95ffd05eb97c341c260927995357fb3087dbb0f9a03359110f0ac2",
+     "kind": "OBSERVATION",
+     "recordID": "review-observation"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=ForensicInvestigator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "position": {
+     "block": "219",
+     "index": 0,
+     "txID": "f9b5a844edea699ab39c796b465b537ea394e0066fd91941c4d62a0f171c70ae"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "7d708626d72f44e1818303d946fad41742571fce65d752f1193e66e14b4754bd",
+     "kind": "ISSUE_RESPONSE",
+     "recordID": "response-runtime"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=IndependentReviewer::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org3MSP"
+    },
+    "position": {
+     "block": "220",
+     "index": 0,
+     "txID": "00d9b067d75c1e9f064232a59e9c9aa71ae1dd5b93ce2c86384cbe7fdc195307"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "d479cb530cd2e4edba2c24de58cbee35d492a4b989120570c5e1b2e6d0ff1160",
+     "kind": "ISSUE",
+     "recordID": "new-basis-challenge"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=AssuranceReviewer::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org2MSP"
+    },
+    "position": {
+     "block": "221",
+     "index": 0,
+     "txID": "b9cddb6a7e65d46bb244d6c41c2052583eb7a8fe28f4f95ab6549881a803f755"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "f28ae91d9ad74a5f9bd2ccdfd257d96348b082fd3fc77438f521e3cd38329fde",
+     "kind": "REVIEW_REQUEST",
+     "recordID": "later-review"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=ForensicInvestigator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "position": {
+     "block": "222",
+     "index": 0,
+     "txID": "ac9cfcdf7a27d971124f2c9977d3bcbb73486154bfcb9cd638e19732e66cd21d"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "354c3df688fdf7a826f5f20d313642292bf0668e2228e652421a0629655f2f8a",
+     "kind": "PACKAGE_RECORD",
+     "recordID": "rebound-stale-checkpoint-record"
+    }
+   },
+   {
+    "actor": {
+     "clientID": "x509::/C=US/ST=North Carolina/O=Hyperledger/OU=client/CN=ForensicInvestigator::/C=US/ST=North Carolina/O=Hyperledger/OU=Fabric/CN=fabric-ca-server",
+     "mspID": "Org1MSP"
+    },
+    "position": {
+     "block": "223",
+     "index": 0,
+     "txID": "91567137576a4518987b17eec9683316603b930f47ea2d387f390d8d703535e4"
+    },
+    "recordRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "cd6f4163285ae1a9bf268579702cafb2c496998e32a31ed26725fa4792d6e7fa",
+     "kind": "PACKAGE_RECORD",
+     "recordID": "current-checkpoint-package"
+    }
+   }
+  ],
+  "toolResults": [
+   {
+    "expectedSHA256": "178f6d6319905e2b2146f8d09e22feee55c4381f5e34658e3ac9754eb940839c",
+    "observedByteLength": 1589,
+    "observedSHA256": "178f6d6319905e2b2146f8d09e22feee55c4381f5e34658e3ac9754eb940839c",
+    "processRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "5939181cb4408f48c218a1e51d6aa372d0e76d520cbcfb147d1ae2d5b7ca32f5",
+     "objectID": "exam-cron",
+     "version": 1
+    },
+    "relativePath": "files/tool-0.js",
+    "status": "HASH_MATCH"
+   },
+   {
+    "expectedSHA256": "178f6d6319905e2b2146f8d09e22feee55c4381f5e34658e3ac9754eb940839c",
+    "observedByteLength": 1589,
+    "observedSHA256": "178f6d6319905e2b2146f8d09e22feee55c4381f5e34658e3ac9754eb940839c",
+    "processRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "6f18aa54463c0feee1ecb5678d639829e9a5e5a42251e918780671bac44b81a5",
+     "objectID": "exam-bashrc",
+     "version": 1
+    },
+    "relativePath": "files/tool-1.js",
+    "status": "HASH_MATCH"
+   },
+   {
+    "expectedSHA256": "178f6d6319905e2b2146f8d09e22feee55c4381f5e34658e3ac9754eb940839c",
+    "observedByteLength": 1589,
+    "observedSHA256": "178f6d6319905e2b2146f8d09e22feee55c4381f5e34658e3ac9754eb940839c",
+    "processRef": {
+     "caseID": "SR-pc20261002T014736-SR-09",
+     "commitment": "1891786a809f897ffc94b651ab672a38a9c85ec4ad323cc585dc283a77684a92",
+     "objectID": "exam-systemd",
+     "version": 1
+    },
+    "relativePath": "files/tool-2.js",
+    "status": "HASH_MATCH"
+   }
+  ]
+ }
+}
